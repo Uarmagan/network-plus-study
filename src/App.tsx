@@ -1,5 +1,5 @@
 import { useState, useCallback } from 'react'
-import type { AppView } from './types'
+import type { AppView, QuizSelection } from './types'
 import { sampleQuestions } from './data/sample-questions'
 import { useProgress } from './hooks/useProgress'
 import { Layout } from './components/Layout'
@@ -10,22 +10,27 @@ import { ImportPage } from './components/ImportPage'
 
 export default function App() {
   const [view, setView] = useState<AppView>('home')
-  const [quizTopic, setQuizTopic] = useState<{ id: string; title: string } | null>(null)
+  const [quizSelection, setQuizSelection] = useState<QuizSelection | null>(null)
   const { progress, answer, reset, reload } = useProgress()
 
   const handleSelectTopic = useCallback((topicId: string, topicTitle: string) => {
-    setQuizTopic({ id: topicId, title: topicTitle })
+    setQuizSelection({ mode: 'topic', id: topicId, title: topicTitle })
+    setView('quiz')
+  }, [])
+
+  const handleSelectDomain = useCallback((domainId: string, domainTitle: string) => {
+    setQuizSelection({ mode: 'domain', id: domainId, title: domainTitle })
     setView('quiz')
   }, [])
 
   const handleExitQuiz = useCallback(() => {
-    setQuizTopic(null)
+    setQuizSelection(null)
     setView('home')
   }, [])
 
   const handleNavigate = useCallback((newView: AppView) => {
     if (newView !== 'quiz') {
-      setQuizTopic(null)
+      setQuizSelection(null)
     }
     setView(newView)
   }, [])
@@ -37,12 +42,14 @@ export default function App() {
           progress={progress}
           questions={sampleQuestions}
           onSelectTopic={handleSelectTopic}
+          onSelectDomain={handleSelectDomain}
         />
       )}
-      {view === 'quiz' && quizTopic && (
+      {view === 'quiz' && quizSelection && (
         <Quiz
-          topicId={quizTopic.id}
-          topicTitle={quizTopic.title}
+          mode={quizSelection.mode}
+          selectionId={quizSelection.id}
+          selectionTitle={quizSelection.title}
           questions={sampleQuestions}
           progress={progress}
           onAnswer={answer}

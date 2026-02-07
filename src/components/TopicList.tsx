@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useMemo } from 'react'
 import type { StudyProgress, Question } from '../types'
 import { syllabus } from '../data/syllabus'
 
@@ -6,13 +6,36 @@ interface TopicListProps {
   progress: StudyProgress
   questions: Question[]
   onSelectTopic: (topicId: string, topicTitle: string) => void
+  onSelectDomain?: (domainId: string, domainTitle: string) => void
 }
 
-export function TopicList({ progress, questions, onSelectTopic }: TopicListProps) {
+export function TopicList({ progress, questions, onSelectTopic, onSelectDomain }: TopicListProps) {
   const [expandedDomain, setExpandedDomain] = useState<number | null>(1)
 
+  // Fix #5: memoize question-by-topic and question-by-domain maps
+  const questionsByTopic = useMemo(() => {
+    const map = new Map<string, Question[]>()
+    for (const q of questions) {
+      const existing = map.get(q.topic) ?? []
+      existing.push(q)
+      map.set(q.topic, existing)
+    }
+    return map
+  }, [questions])
+
+  const questionsByDomain = useMemo(() => {
+    const map = new Map<number, Question[]>()
+    for (const q of questions) {
+      const domainId = parseInt(q.topic.split('.')[0], 10)
+      const existing = map.get(domainId) ?? []
+      existing.push(q)
+      map.set(domainId, existing)
+    }
+    return map
+  }, [questions])
+
   function getTopicStats(topicId: string) {
-    const topicQuestions = questions.filter((q) => q.topic === topicId)
+    const topicQuestions = questionsByTopic.get(topicId) ?? []
     let attempted = 0
     let totalCorrect = 0
     let totalSeen = 0
@@ -29,9 +52,7 @@ export function TopicList({ progress, questions, onSelectTopic }: TopicListProps
   }
 
   function getDomainStats(domainId: number) {
-    const domainQuestions = questions.filter(
-      (q) => q.topic.startsWith(domainId + '.')
-    )
+    const domainQuestions = questionsByDomain.get(domainId) ?? []
     let attempted = 0
     let totalCorrect = 0
     let totalSeen = 0
@@ -66,7 +87,7 @@ export function TopicList({ progress, questions, onSelectTopic }: TopicListProps
       <div className="mb-8">
         <h2 className="text-2xl font-bold text-white mb-1">Study Topics</h2>
         <p className="text-gray-400 text-sm">
-          Select a domain to practice. Questions are prioritized by spaced repetition.
+          Select a topic or quiz an entire domain. Questions are scheduled by spaced repetition.
         </p>
       </div>
 
@@ -126,11 +147,26 @@ export function TopicList({ progress, questions, onSelectTopic }: TopicListProps
 
               {isExpanded && (
                 <div className="border-t border-gray-800 animate-fade-in">
+                  {/* Domain Quiz button */}
+                  {onSelectDomain && stats.total > 0 && (
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation()
+                        onSelectDomain(String(domain.id), domain.title)
+                      }}
+                      className="w-full text-left px-5 py-3 flex items-center gap-3 bg-brand-600/10 hover:bg-brand-600/20 transition-colors border-b border-gray-800/50"
+                    >
+                      <span className="text-sm">🎯</span>
+                      <span className="flex-1 text-sm font-medium text-brand-400">
+                        Quiz All of Domain {domain.id}
+                      </span>
+                      <span className="text-xs text-gray-500">{stats.total}q</span>
+                      <span className="text-brand-400">›</span>
+                    </button>
+                  )}
                   {domain.topics.map((topic) => {
                     const topicStats = getTopicStats(topic.id)
-                    const questionCount = questions.filter(
-                      (q) => q.topic === topic.id
-                    ).length
+                    const questionCount = (questionsByTopic.get(topic.id) ?? []).length
                     return (
                       <button
                         key={topic.id}

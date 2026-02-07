@@ -1,11 +1,12 @@
 import { useState, useMemo, useCallback } from 'react'
-import type { Question, StudyProgress } from '../types'
+import type { Question, StudyProgress, QuizMode } from '../types'
 import { useSpacedRepetition } from '../hooks/useSpacedRepetition'
 import { QuestionCard } from './QuestionCard'
 
 interface QuizProps {
-  topicId: string
-  topicTitle: string
+  mode: QuizMode
+  selectionId: string
+  selectionTitle: string
   questions: Question[]
   progress: StudyProgress
   onAnswer: (questionId: string, correct: boolean) => void
@@ -13,8 +14,9 @@ interface QuizProps {
 }
 
 export function Quiz({
-  topicId,
-  topicTitle,
+  mode,
+  selectionId,
+  selectionTitle,
   questions,
   progress,
   onAnswer,
@@ -25,12 +27,18 @@ export function Quiz({
   const [sessionTotal, setSessionTotal] = useState(0)
   const [finished, setFinished] = useState(false)
 
-  const topicQuestions = useMemo(
-    () => questions.filter((q) => q.topic === topicId || q.topic.startsWith(topicId.split('.')[0] + '.')),
-    [questions, topicId]
-  )
+  // Fix #1: exact topic match vs domain prefix match
+  const selectedQuestions = useMemo(() => {
+    if (mode === 'domain') {
+      const prefix = `${selectionId}.`
+      return questions.filter((q) => q.topic.startsWith(prefix))
+    }
+    return questions.filter((q) => q.topic === selectionId)
+  }, [questions, mode, selectionId])
 
-  const sorted = useSpacedRepetition(topicQuestions, progress)
+  const sorted = useSpacedRepetition(selectedQuestions, progress)
+  const label = mode === 'domain' ? `Domain ${selectionId}` : selectionId
+  const summary = `${label} — ${selectionTitle}`
 
   const handleAnswer = useCallback(
     (correct: boolean) => {
@@ -55,7 +63,7 @@ export function Quiz({
       <div className="text-center py-16">
         <p className="text-6xl mb-4">📭</p>
         <p className="text-gray-400 text-lg mb-6">
-          No questions available for this topic yet.
+          No questions available for this {mode === 'domain' ? 'domain' : 'topic'} yet.
         </p>
         <button
           onClick={onExit}
@@ -75,7 +83,7 @@ export function Quiz({
           {accuracy >= 80 ? '🏆' : accuracy >= 50 ? '💪' : '📖'}
         </p>
         <h2 className="text-2xl font-bold text-white mb-2">Quiz Complete!</h2>
-        <p className="text-gray-400 mb-6">{topicTitle}</p>
+        <p className="text-gray-400 mb-6">{summary}</p>
         <div className="inline-flex items-center gap-8 bg-gray-900 rounded-2xl p-6 mb-8">
           <div className="text-center">
             <p className="text-3xl font-bold text-white">{accuracy}%</p>
@@ -104,7 +112,7 @@ export function Quiz({
             }}
             className="px-6 py-3 bg-brand-600 text-white rounded-xl font-semibold hover:bg-brand-500 transition-colors"
           >
-            Retry Topic
+            Retry {mode === 'domain' ? 'Domain' : 'Topic'}
           </button>
           <button
             onClick={onExit}
@@ -115,7 +123,7 @@ export function Quiz({
         </div>
         {accuracy >= 80 && (
           <p className="mt-6 text-sm text-green-400">
-            🎯 Excellent! You're mastering this topic.
+            🎯 Excellent! You're mastering this {mode === 'domain' ? 'domain' : 'topic'}.
           </p>
         )}
         {accuracy < 50 && (
@@ -137,7 +145,7 @@ export function Quiz({
           ← Back
         </button>
         <h2 className="text-sm font-medium text-gray-400 truncate ml-4">
-          {topicId} — {topicTitle}
+          {summary}
         </h2>
         {sessionTotal > 0 && (
           <span className="text-xs bg-gray-800 text-gray-400 px-2 py-1 rounded-lg">

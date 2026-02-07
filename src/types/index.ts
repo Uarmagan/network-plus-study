@@ -28,6 +28,11 @@ export interface QuestionProgress {
   timesSeen: number
   timesCorrect: number
   lastSeen: number
+  // SM-2 fields
+  interval: number    // days until next review
+  ease: number        // easiness factor (min 1.3)
+  dueAt: number       // timestamp when question is due
+  lapses: number      // number of times answered wrong after learning
 }
 
 export interface StudyProgress {
@@ -35,6 +40,14 @@ export interface StudyProgress {
   studyStreak: number
   lastStudyDate: string | null
   totalSessions: number
+}
+
+export type QuizMode = 'topic' | 'domain'
+
+export interface QuizSelection {
+  mode: QuizMode
+  id: string
+  title: string
 }
 
 export type AppView = 'home' | 'quiz' | 'progress' | 'import'

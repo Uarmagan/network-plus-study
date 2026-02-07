@@ -1,4 +1,4 @@
-import { useRef } from 'react'
+import { useRef, useMemo } from 'react'
 import type { StudyProgress, Question } from '../types'
 import { syllabus } from '../data/syllabus'
 import { exportProgress, importProgress } from '../utils/storage'
@@ -18,41 +18,53 @@ export function ProgressDashboard({
 }: ProgressDashboardProps) {
   const fileInputRef = useRef<HTMLInputElement>(null)
 
-  const totalQuestions = questions.length
-  const attempted = Object.values(progress.questions).filter(
-    (p) => p.timesSeen > 0
-  ).length
-  const totalCorrect = Object.values(progress.questions).reduce(
-    (sum, p) => sum + p.timesCorrect,
-    0
-  )
-  const totalSeen = Object.values(progress.questions).reduce(
-    (sum, p) => sum + p.timesSeen,
-    0
-  )
-  const overallAccuracy = totalSeen > 0 ? Math.round((totalCorrect / totalSeen) * 100) : 0
+  // Fix #5: memoize aggregate stats
+  const { totalQuestions, attempted, totalSeen, overallAccuracy } = useMemo(() => {
+    const total = questions.length
+    const progressValues = Object.values(progress.questions)
+    const att = progressValues.filter((p) => p.timesSeen > 0).length
+    const correct = progressValues.reduce((sum, p) => sum + (p.timesCorrect || 0), 0)
+    const seen = progressValues.reduce((sum, p) => sum + (p.timesSeen || 0), 0)
+    const accuracy = seen > 0 ? Math.round((correct / seen) * 100) : 0
+    return { totalQuestions: total, attempted: att, totalCorrect: correct, totalSeen: seen, overallAccuracy: accuracy }
+  }, [questions, progress])
 
-  function getDomainProgress(domainId: number) {
-    const domainQuestions = questions.filter((q) =>
-      q.topic.startsWith(domainId + '.')
-    )
-    let seen = 0
-    let correct = 0
-    let total = 0
-    for (const q of domainQuestions) {
-      const p = progress.questions[q.id]
-      if (p && p.timesSeen > 0) {
-        seen += p.timesSeen
-        correct += p.timesCorrect
-        total++
+  // Fix #5: memoize domain question map
+  const questionsByDomain = useMemo(() => {
+    const map = new Map<number, Question[]>()
+    for (const q of questions) {
+      const domainId = parseInt(q.topic.split('.')[0], 10)
+      const existing = map.get(domainId) ?? []
+      existing.push(q)
+      map.set(domainId, existing)
+    }
+    return map
+  }, [questions])
+
+  // Fix #5: memoize domain progress
+  const domainProgressMap = useMemo(() => {
+    const result = new Map<number, { total: number; attempted: number; accuracy: number }>()
+    for (const domain of syllabus) {
+      const domainQuestions = questionsByDomain.get(domain.id) ?? []
+      let seen = 0
+      let correct = 0
+      let total = 0
+      for (const q of domainQuestions) {
+        const p = progress.questions[q.id]
+        if (p && p.timesSeen > 0) {
+          seen += p.timesSeen
+          correct += p.timesCorrect
+          total++
+        }
       }
+      result.set(domain.id, {
+        total: domainQuestions.length,
+        attempted: total,
+        accuracy: seen > 0 ? Math.round((correct / seen) * 100) : -1,
+      })
     }
-    return {
-      total: domainQuestions.length,
-      attempted: total,
-      accuracy: seen > 0 ? Math.round((correct / seen) * 100) : -1,
-    }
-  }
+    return result
+  }, [questionsByDomain, progress])
 
   function handleExport() {
     const json = exportProgress()
@@ -121,7 +133,7 @@ export function ProgressDashboard({
       <h3 className="text-lg font-semibold text-white mb-4">Domain Breakdown</h3>
       <div className="space-y-3 mb-8">
         {syllabus.map((domain) => {
-          const stats = getDomainProgress(domain.id)
+          const stats = domainProgressMap.get(domain.id) ?? { total: 0, attempted: 0, accuracy: -1 }
           return (
             <div
               key={domain.id}
