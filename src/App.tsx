@@ -1,12 +1,16 @@
 import { useState, useCallback } from 'react'
 import type { AppView, QuizSelection } from './types'
 import { sampleQuestions } from './data/sample-questions'
+import { pdfQuestions } from './data/pdf-questions'
 import { useProgress } from './hooks/useProgress'
 import { Layout } from './components/Layout'
 import { TopicList } from './components/TopicList'
 import { Quiz } from './components/Quiz'
 import { ProgressDashboard } from './components/ProgressDashboard'
 import { ImportPage } from './components/ImportPage'
+
+// Combine sample + PDF questions
+const allQuestions = [...sampleQuestions, ...pdfQuestions]
 
 export default function App() {
   const [view, setView] = useState<AppView>('home')
@@ -40,7 +44,7 @@ export default function App() {
       {view === 'home' && (
         <TopicList
           progress={progress}
-          questions={sampleQuestions}
+          questions={allQuestions}
           onSelectTopic={handleSelectTopic}
           onSelectDomain={handleSelectDomain}
         />
@@ -50,7 +54,7 @@ export default function App() {
           mode={quizSelection.mode}
           selectionId={quizSelection.id}
           selectionTitle={quizSelection.title}
-          questions={sampleQuestions}
+          questions={allQuestions}
           progress={progress}
           onAnswer={answer}
           onExit={handleExitQuiz}
@@ -59,7 +63,7 @@ export default function App() {
       {view === 'progress' && (
         <ProgressDashboard
           progress={progress}
-          questions={sampleQuestions}
+          questions={allQuestions}
           onReset={reset}
           onReload={reload}
         />

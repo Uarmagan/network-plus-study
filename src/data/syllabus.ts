@@ -14,6 +14,7 @@ export const syllabus: DomainInfo[] = [
       { id: '1.6', title: 'Compare and contrast network topologies, architectures, and types', domain: 1 },
       { id: '1.7', title: 'Given a scenario, use appropriate IPv4 network addressing', domain: 1 },
       { id: '1.8', title: 'Summarize evolving networking technologies', domain: 1 },
+      { id: '1.0', title: 'General Networking Concepts (from PDF dumps)', domain: 1 },
     ],
   },
   {
@@ -25,6 +26,7 @@ export const syllabus: DomainInfo[] = [
       { id: '2.2', title: 'Given a scenario, configure switching technologies', domain: 2 },
       { id: '2.3', title: 'Given a scenario, select and configure wireless technologies', domain: 2 },
       { id: '2.4', title: 'Explain the purpose of network services', domain: 2 },
+      { id: '2.0', title: 'General Network Implementation (from PDF dumps)', domain: 2 },
     ],
   },
   {
@@ -36,6 +38,7 @@ export const syllabus: DomainInfo[] = [
       { id: '3.2', title: 'Given a scenario, use network monitoring technologies', domain: 3 },
       { id: '3.3', title: 'Explain disaster recovery and business continuity concepts', domain: 3 },
       { id: '3.4', title: 'Given a scenario, implement network hardening techniques', domain: 3 },
+      { id: '3.0', title: 'General Network Ops / Security / Troubleshooting (from PDF dumps)', domain: 3 },
     ],
   },
   {
