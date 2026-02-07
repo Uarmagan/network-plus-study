@@ -85,63 +85,90 @@ export function QuestionCard({
     setSubmitted(false)
   }, [question.id])
 
+  const choiceLabels = ['A', 'B', 'C', 'D', 'E', 'F']
+
   const getChoiceStyle = (index: number) => {
     if (!submitted) {
       return selected.has(index)
-        ? 'border-brand-500 bg-brand-500/10 text-white'
-        : 'border-gray-700 bg-gray-900 text-gray-300 hover:border-gray-500 hover:bg-gray-800'
+        ? 'border-brand-500/60 bg-brand-500/8 text-text-primary ring-1 ring-brand-500/20'
+        : 'border-border-default bg-surface-raised text-text-secondary hover:border-brand-500/30 hover:bg-surface-overlay hover:text-text-primary'
     }
     const isCorrectChoice = question.correctAnswers.includes(index)
     const wasSelected = selected.has(index)
-    if (isCorrectChoice) return 'border-green-500 bg-green-500/10 text-green-300'
+    if (isCorrectChoice) return 'border-success/50 bg-success/8 text-success ring-1 ring-success/20'
     if (wasSelected && !isCorrectChoice)
-      return 'border-red-500 bg-red-500/10 text-red-300'
-    return 'border-gray-800 bg-gray-900/50 text-gray-500'
+      return 'border-danger/50 bg-danger/8 text-danger ring-1 ring-danger/20'
+    return 'border-border-subtle bg-surface/50 text-text-muted'
   }
+
+  const getLabelStyle = (index: number) => {
+    if (!submitted) {
+      return selected.has(index)
+        ? 'bg-brand-500/20 text-brand-400 border-brand-500/30'
+        : 'bg-surface-overlay text-text-muted border-border-subtle'
+    }
+    const isCorrectChoice = question.correctAnswers.includes(index)
+    const wasSelected = selected.has(index)
+    if (isCorrectChoice) return 'bg-success/20 text-success border-success/30'
+    if (wasSelected && !isCorrectChoice) return 'bg-danger/20 text-danger border-danger/30'
+    return 'bg-surface text-text-muted border-border-subtle'
+  }
+
+  const progressPercent = (questionNumber / totalQuestions) * 100
 
   return (
     <div className="animate-fade-in">
-      {/* Progress bar */}
-      <div className="flex items-center justify-between mb-4 text-sm text-gray-400">
-        <span>
-          Question {questionNumber} of {totalQuestions}
+      {/* Progress header */}
+      <div className="flex items-center justify-between mb-3">
+        <span className="font-mono text-xs text-text-muted tracking-wide">
+          <span className="text-text-secondary">{questionNumber}</span>
+          <span className="text-text-muted/50 mx-1">/</span>
+          <span>{totalQuestions}</span>
         </span>
-        <span className="text-xs bg-gray-800 px-2 py-1 rounded">
-          {question.type === 'multiple' ? 'Select all that apply' : 'Single answer'}
+        <span className={`font-mono text-[10px] tracking-wider uppercase px-2.5 py-1 rounded-md border ${
+          question.type === 'multiple'
+            ? 'bg-warning/8 text-warning border-warning/20'
+            : 'bg-surface-overlay text-text-muted border-border-subtle'
+        }`}>
+          {question.type === 'multiple' ? 'Multi-select' : 'Single'}
         </span>
-      </div>
-      <div className="w-full bg-gray-800 rounded-full h-1.5 mb-6">
-        <div
-          className="bg-brand-500 h-1.5 rounded-full transition-all duration-300"
-          style={{ width: `${(questionNumber / totalQuestions) * 100}%` }}
-        />
       </div>
 
-      {/* Question */}
-      <h2 className="text-lg sm:text-xl font-semibold text-white mb-6 leading-relaxed">
+      {/* Progress bar */}
+      <div className="w-full bg-surface-overlay rounded-full h-1 mb-8 overflow-hidden">
+        <div
+          className="bg-gradient-to-r from-brand-700 via-brand-500 to-brand-400 h-full rounded-full transition-all duration-500 ease-out relative"
+          style={{ width: `${progressPercent}%` }}
+        >
+          <div className="absolute right-0 top-0 w-2 h-full bg-brand-300/60 blur-sm" />
+        </div>
+      </div>
+
+      {/* Question text */}
+      <h2 className="text-lg sm:text-xl font-semibold text-text-primary mb-8 leading-relaxed tracking-tight">
         {question.question}
       </h2>
 
       {/* Choices */}
-      <div className="space-y-3 mb-6">
+      <div className="space-y-3 mb-8">
         {question.choices.map((choice, index) => (
           <button
             key={index}
             onClick={() => handleToggle(index)}
             disabled={submitted}
-            className={`w-full text-left p-4 rounded-xl border-2 transition-all duration-200 flex items-start gap-3 ${getChoiceStyle(index)} ${!submitted ? 'cursor-pointer active:scale-[0.98]' : ''}`}
+            className={`group w-full text-left p-4 rounded-xl border transition-all duration-200 flex items-start gap-4 ${getChoiceStyle(index)} ${!submitted ? 'cursor-pointer active:scale-[0.99]' : ''}`}
           >
-            <span className="flex-shrink-0 w-7 h-7 rounded-lg bg-gray-800 flex items-center justify-center text-xs font-bold text-gray-400 mt-0.5">
-              {index + 1}
+            <span className={`flex-shrink-0 w-8 h-8 rounded-lg border flex items-center justify-center font-mono text-xs font-bold mt-0.5 transition-all duration-200 ${getLabelStyle(index)}`}>
+              {choiceLabels[index]}
             </span>
-            <span className="flex-1 text-sm sm:text-base">{choice}</span>
+            <span className="flex-1 text-sm sm:text-[15px] leading-relaxed pt-1">{choice}</span>
             {submitted && question.correctAnswers.includes(index) && (
-              <span className="text-green-400 flex-shrink-0 mt-0.5">✓</span>
+              <span className="text-success flex-shrink-0 mt-1 text-lg">&#10003;</span>
             )}
             {submitted &&
               selected.has(index) &&
               !question.correctAnswers.includes(index) && (
-                <span className="text-red-400 flex-shrink-0 mt-0.5">✗</span>
+                <span className="text-danger flex-shrink-0 mt-1 text-lg">&#10007;</span>
               )}
           </button>
         ))}
@@ -152,46 +179,66 @@ export function QuestionCard({
         <button
           onClick={handleSubmit}
           disabled={selected.size === 0}
-          className="w-full py-3 px-6 rounded-xl font-semibold transition-all duration-200 bg-brand-600 text-white hover:bg-brand-500 disabled:opacity-30 disabled:cursor-not-allowed"
+          className="group w-full py-3.5 px-6 rounded-xl font-semibold transition-all duration-200 bg-brand-600 text-white hover:bg-brand-500 disabled:opacity-20 disabled:cursor-not-allowed relative overflow-hidden"
         >
-          Submit Answer
-          <span className="text-xs ml-2 opacity-60">↵</span>
+          <span className="relative z-10 flex items-center justify-center gap-2">
+            Submit Answer
+            <span className="font-mono text-xs opacity-50 border border-white/20 rounded px-1.5 py-0.5">
+              ↵
+            </span>
+          </span>
+          {selected.size > 0 && (
+            <div className="absolute inset-0 bg-gradient-to-r from-brand-600 via-brand-500 to-brand-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+          )}
         </button>
       ) : (
-        <div className={`rounded-xl p-5 mb-4 ${isCorrect ? 'bg-green-950/50 border border-green-800' : 'bg-red-950/50 border border-red-800'}`}>
-          <div className={`flex items-center gap-2 mb-3 font-bold text-lg ${isCorrect ? 'text-green-400' : 'text-red-400'}`}>
+        <div className={`rounded-xl p-6 mb-4 border animate-slide-up ${
+          isCorrect
+            ? 'bg-success/5 border-success/20 glow-green'
+            : 'bg-danger/5 border-danger/20 glow-red'
+        }`}>
+          <div className={`flex items-center gap-2.5 mb-4 font-bold text-lg ${isCorrect ? 'text-success' : 'text-danger'}`}>
             {isCorrect ? (
               <>
-                <span className={submitted ? 'animate-pulse-success' : ''}>✓</span> Correct!
+                <span className={`text-xl ${submitted ? 'animate-pulse-success' : ''}`}>&#10003;</span>
+                <span className="font-display tracking-tight">Correct</span>
               </>
             ) : (
               <>
-                <span className={submitted ? 'animate-shake' : ''}>✗</span> Incorrect
+                <span className={`text-xl ${submitted ? 'animate-shake' : ''}`}>&#10007;</span>
+                <span className="font-display tracking-tight">Incorrect</span>
               </>
             )}
           </div>
-          <p className="text-gray-300 text-sm leading-relaxed">
+          <p className="text-text-secondary text-sm leading-relaxed">
             {question.explanation}
           </p>
           {question.corrected && question.correctionNote && (
-            <p className="mt-3 text-xs text-amber-400 bg-amber-950/30 p-2 rounded-lg">
-              📝 AI Correction: {question.correctionNote}
-            </p>
+            <div className="mt-4 flex items-start gap-2 text-xs text-warning bg-warning/8 border border-warning/15 p-3 rounded-lg">
+              <span className="flex-shrink-0 mt-0.5">&#9998;</span>
+              <span className="leading-relaxed">{question.correctionNote}</span>
+            </div>
           )}
           <button
             onClick={onNext}
-            className="mt-4 w-full py-3 px-6 rounded-xl font-semibold bg-brand-600 text-white hover:bg-brand-500 transition-colors"
+            className="mt-5 w-full py-3.5 px-6 rounded-xl font-semibold bg-brand-600 text-white hover:bg-brand-500 transition-all duration-200 flex items-center justify-center gap-2"
           >
             Next Question
-            <span className="text-xs ml-2 opacity-60">↵</span>
+            <span className="font-mono text-xs opacity-50 border border-white/20 rounded px-1.5 py-0.5">
+              ↵
+            </span>
           </button>
         </div>
       )}
 
       {/* Keyboard hint */}
-      <p className="text-center text-xs text-gray-600 mt-4 hidden sm:block">
-        Press 1-{question.choices.length} to select · Enter to{' '}
-        {submitted ? 'continue' : 'submit'}
+      <p className="text-center font-mono text-[10px] text-text-muted mt-5 hidden sm:block tracking-wider">
+        <span className="border border-border-default rounded px-1.5 py-0.5 mr-1">1</span>
+        -
+        <span className="border border-border-default rounded px-1.5 py-0.5 mx-1">{question.choices.length}</span>
+        select &middot;
+        <span className="border border-border-default rounded px-1.5 py-0.5 mx-1">↵</span>
+        {submitted ? 'next' : 'submit'}
       </p>
     </div>
   )
