@@ -1,6 +1,5 @@
 import { useState, useCallback } from 'react'
 import type { AppView, QuizSelection } from './types'
-import { sampleQuestions } from './data/sample-questions'
 import { pdfQuestions } from './data/pdf-questions'
 import { useProgress } from './hooks/useProgress'
 import { Layout } from './components/Layout'
@@ -9,8 +8,7 @@ import { Quiz } from './components/Quiz'
 import { ProgressDashboard } from './components/ProgressDashboard'
 import { ImportPage } from './components/ImportPage'
 
-// Combine sample + PDF questions
-const allQuestions = [...sampleQuestions, ...pdfQuestions]
+const allQuestions = pdfQuestions
 
 export default function App() {
   const [view, setView] = useState<AppView>('home')
