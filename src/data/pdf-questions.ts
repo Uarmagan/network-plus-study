@@ -1,5 +1,5 @@
-// Auto-generated from PDF dumps — 2026-02-07
-// 563 unique questions from 10 PDFs, classified by N10-009 objectives
+// Auto-generated from PDF dumps — 2026-02-08
+// 524 unique questions from 10 PDFs, classified by N10-009 objectives
 import type { Question } from '../types'
 
 export const pdfQuestions: Question[] = [
@@ -16,7 +16,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "TCP port 445 is used by the Windows OS for file sharing. It is also known as SMB (Server Message Block) or CIFS (Common Internet File System) and allows users to access files, printers, and other shared resources on a network.",
+    explanation: "TCP port 445 is used by the Windows OS for file sharing. It is also known as SMB (Server Message Block) or CIFS (Common Internet File System) and allows users to access files, printers, and other shared resources on a network. References: https://docs.microsoft.com/en-us/windows-server/storage/file-server/troubleshoot/detect-enable-and-disable-smb",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -34,7 +34,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Short explanation The switch feature that is most likely to be used to assist with logging IPv6 and MAC addresses of devices on a network segment is Neighbor Discovery Protocol (NDP). NDP is used by IPv6 to discover and maintain information about other nodes on the network, including their IPv6 and MAC addresses. By periodically querying NDP, the administrator can log this information for auditing purposes. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 2: The OSI Model and Networking Protocols, Objective 2.1: Compare and contrast TCP and UDP ports, protocols, and their purposes.",
+    explanation: "Short explanation The switch feature that is most likely to be used to assist with logging IPv6 and MAC addresses of devices on a network segment is Neighbor Discovery Protocol (NDP). NDP is used by IPv6 to discover and maintain information about other nodes on the network, including their IPv6 and MAC addresses. By periodically querying NDP, the administrator can log this information for auditing purposes. References: CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 2: The OSI Model and Networking Protocols, Objective 2.1: Compare and contrast TCP and UDP ports, protocols, and their purposes.",
     topic: "1.8",
     corrected: false,
     correctionNote: null
@@ -53,7 +53,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "To improve performance for videoconferencing, the company should configure Quality of Service (QoS). This technology allows for the prioritization of network traffic, ensuring that videoconferencing traffic is given higher priority and therefore better performance. Link Aggregation Control Protocol (LACP), Dynamic routing, Network load balancer, and Static IP addresses are not directly related to improving performance for videoconferencing. Network+ N10-007 Certification Exam Objectives, Objective 2.6: Given a scenario, implement and configure the appropriate wireless security and implement the appropriate QoS concepts.",
+    explanation: "To improve performance for videoconferencing, the company should configure Quality of Service (QoS). This technology allows for the prioritization of network traffic, ensuring that videoconferencing traffic is given higher priority and therefore better performance. Link Aggregation Control Protocol (LACP), Dynamic routing, Network load balancer, and Static IP addresses are not directly related to improving performance for videoconferencing. References: Network+ N10-007 Certification Exam Objectives, Objective 2.6: Given a scenario, implement and configure the appropriate wireless security and implement the appropriate QoS concepts.",
     topic: "1.2",
     corrected: false,
     correctionNote: null
@@ -78,7 +78,7 @@ export const pdfQuestions: Question[] = [
   },
   {
     id: "pdf-0005",
-    question: "Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions) Which of the following is used to prioritize Internet usage per application and per user on the network?",
+    question: "Which of the following is used to prioritize Internet usage per application and per user on the network?",
     type: "single",
     choices: [
       "Bandwidth management",
@@ -90,7 +90,7 @@ export const pdfQuestions: Question[] = [
       0
     ],
     explanation: "Bandwidth management is used to prioritize Internet usage per application and per user on the network. This allows an organization to allocate network resources to mission-critical applications and users, while limiting the bandwidth available to non-business-critical applications. References: Network+ Certification Study Guide, Chapter 2: Network Operations",
-    topic: "1.8",
+    topic: "5.4",
     corrected: false,
     correctionNote: null
   },
@@ -107,7 +107,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance) is an IEEE 802.11 standard that would be best to use for multiple simultaneous client access on a wireless network. CSMA/CA is a media access control method that allows multiple devices to share the same wireless channel without causing collisions or interference. It works by having each device sense the channel before transmitting data and waiting for an acknowledgment from the receiver after each transmission. If the channel is busy or no acknowledgment is received, the device will back off and retry later with a random delay.",
+    explanation: "CSMA/CA (Carrier Sense Multiple Access with Collision Avoidance) is an IEEE 802.11 standard that would be best to use for multiple simultaneous client access on a wireless network. CSMA/CA is a media access control method that allows multiple devices to share the same wireless channel without causing collisions or interference. It works by having each device sense the channel before transmitting data and waiting for an acknowledgment from the receiver after each transmission. If the channel is busy or no acknowledgment is received, the device will back off and retry later with a random delay. References: https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/82068-csma-ca.html",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -125,7 +125,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A broadcast storm is most likely occurring when connecting multiple unmanaged Layer 2 switches with multiple connections between each pair. A broadcast storm is a situation where broadcast packets flood a network segment and consume all the available bandwidth. It can be caused by loops in the network topology, where broadcast packets are endlessly forwarded by switches without any loop prevention mechanism. Unmanaged switches do not support features such as Spanning Tree Protocol (STP) or Rapid Spanning Tree Protocol (RSTP) that can detect and block loops.",
+    explanation: "A broadcast storm is most likely occurring when connecting multiple unmanaged Layer 2 switches with multiple connections between each pair. A broadcast storm is a situation where broadcast packets flood a network segment and consume all the available bandwidth. It can be caused by loops in the network topology, where broadcast packets are endlessly forwarded by switches without any loop prevention mechanism. Unmanaged switches do not support features such as Spanning Tree Protocol (STP) or Rapid Spanning Tree Protocol (RSTP) that can detect and block loops. References: https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/10556-16.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -143,14 +143,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Asset tags will allow the technician to record changes to new and old equipment when installing multiple UPS units in a major retail store. Asset tags are labels or stickers that are attached to physical assets such as computers, printers, servers, or UPS units. They usually contain information such as asset name, serial number, barcode, QR code, or RFID chip that can be scanned or read by an asset management system or software. Asset tags help track inventory, location, status, maintenance, and ownership of assets.",
+    explanation: "Asset tags will allow the technician to record changes to new and old equipment when installing multiple UPS units in a major retail store. Asset tags are labels or stickers that are attached to physical assets such as computers, printers, servers, or UPS units. They usually contain information such as asset name, serial number, barcode, QR code, or RFID chip that can be scanned or read by an asset management system or software. Asset tags help track inventory, location, status, maintenance, and ownership of assets. References: https://www.camcode.com/asset-tags/asset-tagging-guide/",
     topic: "1.8",
     corrected: false,
     correctionNote: null
   },
   {
     id: "pdf-0009",
-    question: "A technician is installing a new fiber connection to a network device in a datacenter. The connection from the device to the switch also traverses a patch panel connection. The chain of connections is in the following order: Device LC/LC patch cable Patch panel Cross-connect fiber cable Patch panel LC/LC patch cable Switch Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions) The connection is not working. The technician has changed both patch cables with known working patch cables. The device had been tested and was working properly before being installed. Which of the following is the MOST likely cause of the issue?",
+    question: "A technician is installing a new fiber connection to a network device in a datacenter. The connection from the device to the switch also traverses a patch panel connection. The chain of connections is in the following order: Device LC/LC patch cable Patch panel Cross-connect fiber cable Patch panel LC/LC patch cable Switch The connection is not working. The technician has changed both patch cables with known working patch cables. The device had been tested and was working properly before being installed. Which of the following is the MOST likely cause of the issue?",
     type: "single",
     choices: [
       "TX/RX is reversed",
@@ -161,7 +161,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The most likely cause of the issue where the fiber connection from a device to a switch is not working is that the TX/RX (transmit/receive) is reversed. When connecting fiber optic cables, it is important to ensure that the TX of one device is connected to the RX of the other device and vice versa. If the TX/RX is reversed, data cannot be transmitted successfully. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 5: Network Operations, Objective 5.1: Given a scenario, use appropriate documentation and diagrams to manage the network.",
+    explanation: "The most likely cause of the issue where the fiber connection from a device to a switch is not working is that the TX/RX (transmit/receive) is reversed. When connecting fiber optic cables, it is important to ensure that the TX of one device is connected to the RX of the other device and vice versa. If the TX/RX is reversed, data cannot be transmitted successfully. References: CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 5: Network Operations, Objective 5.1: Given a scenario, use appropriate documentation and diagrams to manage the network.",
     topic: "1.5",
     corrected: false,
     correctionNote: null
@@ -215,7 +215,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Port security is a feature that restricts input to a switch port by limiting and identifying MAC addresses of the devices allowed to access the port. This prevents unintended connections from unauthorized devices or spoofed MAC addresses. Port security can also be configured to take actions such as shutting down the port or sending an alert when a violation occurs.",
+    explanation: "Port security is a feature that restricts input to a switch port by limiting and identifying MAC addresses of the devices allowed to access the port. This prevents unintended connections from unauthorized devices or spoofed MAC addresses. Port security can also be configured to take actions such as shutting down the port or sending an alert when a violation occurs. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/16-10/configuration_guide/se",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -225,7 +225,7 @@ export const pdfQuestions: Question[] = [
     question: "A network administrator is configuring a load balancer for two systems. Which of the following must the administrator configure to ensure connectivity during a failover?",
     type: "single",
     choices: [
-      "VIP  Passing Certification Exams Made Easy  visit - https://www.2PassEasy.com  \fWelcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+      "VIP",
       "NAT",
       "APIPA",
       "IPv6 tunneling",
@@ -234,8 +234,8 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A virtual IP (VIP) address must be configured to ensure connectivity during a failover. A VIP address is a single IP address that is assigned to a group of servers or network devices. When one device fails, traffic is automatically rerouted to the remaining devices, and the VIP address is reassigned to the backup device, allowing clients to continue to access the service without interruption. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 6: Network Servers, p. 300",
-    topic: "1.8",
+    explanation: "A virtual IP (VIP) address must be configured to ensure connectivity during a failover. A VIP address is a single IP address that is assigned to a group of servers or network devices. When one device fails, traffic is automatically rerouted to the remaining devices, and the VIP address is reassigned to the backup device, allowing clients to continue to access the service without interruption. References: CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 6: Network Servers, p. 300",
+    topic: "2.1",
     corrected: false,
     correctionNote: null
   },
@@ -253,7 +253,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "TACACS+ (Terminal Access Controller Access Control System Plus) can be used to centrally manage credentials for various types of administrative privileges on configured network devices. This protocol separates authentication, authorization, and accounting (AAA) functions, providing more granular control over access to network resources. Network+ N10-007 Certification Exam Objectives, Objective 4.2: Given a scenario, implement secure network administration principles.",
+    explanation: "TACACS+ (Terminal Access Controller Access Control System Plus) can be used to centrally manage credentials for various types of administrative privileges on configured network devices. This protocol separates authentication, authorization, and accounting (AAA) functions, providing more granular control over access to network resources. References: Network+ N10-007 Certification Exam Objectives, Objective 4.2: Given a scenario, implement secure network administration principles.",
     topic: "4.1",
     corrected: false,
     correctionNote: null
@@ -272,8 +272,8 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "CVE stands for Common Vulnerabilities and Exposures, which is a list of publicly disclosed cybersecurity vulnerabilities that is free to search, use, and incorporate into products and services. CVE provides a standardized identifier and description for each vulnerability, as well as references to related sources of information. CVE helps to track and document various types of known vulnerabilities and facilitates communication and coordination among security professionals.",
-    topic: "2.4",
+    explanation: "CVE stands for Common Vulnerabilities and Exposures, which is a list of publicly disclosed cybersecurity vulnerabilities that is free to search, use, and incorporate into products and services. CVE provides a standardized identifier and description for each vulnerability, as well as references to related sources of information. CVE helps to track and document various types of known vulnerabilities and facilitates communication and coordination among security professionals. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://cve.mitre.org/cve/",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
@@ -308,7 +308,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "According to troubleshooting methodology, after determining the most likely probable cause of an issue, the next step is to establish a plan of action to resolve the issue and identify potential effects. This step involves defining the steps needed to implement a solution, considering the possible consequences of each step, and obtaining approval from relevant stakeholders if necessary.",
+    explanation: "According to troubleshooting methodology, after determining the most likely probable cause of an issue, the next step is to establish a plan of action to resolve the issue and identify potential effects. This step involves defining the steps needed to implement a solution, considering the possible consequences of each step, and obtaining approval from relevant stakeholders if necessary. References: https://partners.comptia.org/docs/default-source/resources/comptia-networkn10-008-exam-objectives-(2-0), https://www.comptia.org/blog/the-comptia-guide-to-it-troubleshooting",
     topic: "5.1",
     corrected: false,
     correctionNote: null
@@ -380,7 +380,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Spanning Tree Protocol (STP) should be enabled when configuring redundant network links between switches. STP ensures that only one active path is used at a time, preventing network loops and stability issues. CompTIA Network+ Certification Study Guide",
+    explanation: "Spanning Tree Protocol (STP) should be enabled when configuring redundant network links between switches. STP ensures that only one active path is used at a time, preventing network loops and stability issues. References: CompTIA Network+ Certification Study Guide",
     topic: "2.2",
     corrected: false,
     correctionNote: null
@@ -434,7 +434,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Using a bottom-to-top approach means starting from the physical layer and moving up the OSI model to troubleshoot a network problem. Checking for a link light is a physical layer check that verifies the connectivity of the network cable and device.",
+    explanation: "Using a bottom-to-top approach means starting from the physical layer and moving up the OSI model to troubleshoot a network problem. Checking for a link light is a physical layer check that verifies the connectivity of the network cable and device. References: https://www.professormesser.com/network-plus/n10-007/troubleshooting-methodologies-2/",
     topic: "1.1",
     corrected: false,
     correctionNote: null
@@ -452,14 +452,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "* 802.11 ax is the latest WiFi standard that improves WiFi performance in densely populated environments and supports both 2.4 GHz and 5 GHz bands. 802.11ac is the previous standard that only supports 5 GHz band. 802.11g and 802.11n are older standards that support 2.4 GHz band only or both bands respectively.",
-    topic: "1.5",
+    explanation: "* 802.11 ax is the latest WiFi standard that improves WiFi performance in densely populated environments and supports both 2.4 GHz and 5 GHz bands. 802.11ac is the previous standard that only supports 5 GHz band. 802.11g and 802.11n are older standards that support 2.4 GHz band only or both bands respectively. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://www.techtarget.com/searchnetworking/tip/Whats-the-difference-between-80211ax-vs-80211ac",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
     id: "pdf-0026",
-    question: "Which of the following service models would MOST likely be used to replace on-premises servers with a cloud solution? Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+    question: "Which of the following service models would MOST likely be used to replace on-premises servers with a cloud solution?",
     type: "single",
     choices: [
       "PaaS",
@@ -488,7 +488,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "FTP (File Transfer Protocol) is a system that would most likely be found in a screened subnet. A screened subnet, or triple-homed firewall, is a network architecture where a single firewall is used with three network interfaces. It provides additional protection from outside cyber attacks by adding a perimeter network to isolate or separate the internal network from the public-facing internet1. A screened subnet typically hosts systems that need to be accessed by both internal and external users, such as web servers, email servers, or FTP servers. 1",
+    explanation: "FTP (File Transfer Protocol) is a system that would most likely be found in a screened subnet. A screened subnet, or triple-homed firewall, is a network architecture where a single firewall is used with three network interfaces. It provides additional protection from outside cyber attacks by adding a perimeter network to isolate or separate the internal network from the public-facing internet1. A screened subnet typically hosts systems that need to be accessed by both internal and external users, such as web servers, email servers, or FTP servers. References: https://www.techtarget.com/searchsecurity/definition/screened-subnet#:~:text=A%20screened%20subnet%2C% 1",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -524,14 +524,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "A honeypot is a decoy system that is intentionally left vulnerable or exposed to attract attackers and divert them from the real targets. A honeypot can also be used to collect information about the attackers’ techniques and motives. In the scenario, the SaaS provider has left an unpatched VM available via a public DMZ port, which could be a honeypot technique to lure attackers and monitor their activities.",
-    topic: "4.2",
+    explanation: "A honeypot is a decoy system that is intentionally left vulnerable or exposed to attract attackers and divert them from the real targets. A honeypot can also be used to collect information about the attackers’ techniques and motives. In the scenario, the SaaS provider has left an unpatched VM available via a public DMZ port, which could be a honeypot technique to lure attackers and monitor their activities. References: https://www.comptia.org/blog/what-is-a-honeypot",
+    topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
     id: "pdf-0030",
-    question: "A network technician was troubleshooting an issue for a user who was being directed to cloned websites that were stealing credentials. The URLs were correct for the websites but an incorrect IP address was revealed when the technician used ping on the user's PC After checking the is setting, the technician found the DNS Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions) server address was incorrect Which of the following describes the issue?",
+    question: "A network technician was troubleshooting an issue for a user who was being directed to cloned websites that were stealing credentials. The URLs were correct for the websites but an incorrect IP address was revealed when the technician used ping on the user's PC After checking the is setting, the technician found the DNS server address was incorrect Which of the following describes the issue?",
     type: "single",
     choices: [
       "Rogue DHCP server",
@@ -542,7 +542,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "DNS poisoning is a type of attack that modifies the DNS records of a domain name to point to a malicious IP address instead of the legitimate one. This can result in users being directed to cloned websites that are stealing credentials, even if they enter the correct URL for the website. The incorrect DNS server address on the user’s PC could be a sign of DNS poisoning, as the attacker could have compromised the DNS server or spoofed its response to redirect the user’s queries.",
+    explanation: "DNS poisoning is a type of attack that modifies the DNS records of a domain name to point to a malicious IP address instead of the legitimate one. This can result in users being directed to cloned websites that are stealing credentials, even if they enter the correct URL for the website. The incorrect DNS server address on the user’s PC could be a sign of DNS poisoning, as the attacker could have compromised the DNS server or spoofed its response to redirect the user’s queries. References: https://www.comptia.org/blog/what-is-dns-poisoning",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -560,7 +560,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A site-to-site VPN is a type of VPN that connects two or more remote offices securely over an untrustworthy network, such as the Internet. A site-to-site VPN allows each office to access network shares and resources at the other site, as if they were on the same local network. A site-to-site VPN encrypts and tunnels the traffic between the offices, ensuring privacy and integrity of the data.",
+    explanation: "A site-to-site VPN is a type of VPN that connects two or more remote offices securely over an untrustworthy network, such as the Internet. A site-to-site VPN allows each office to access network shares and resources at the other site, as if they were on the same local network. A site-to-site VPN encrypts and tunnels the traffic between the offices, ensuring privacy and integrity of the data. References: https://www.comptia.org/blog/what-is-a-site-to-site-vpn",
     topic: "1.2",
     corrected: false,
     correctionNote: null
@@ -578,7 +578,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "An omnidirectional antenna was used instead of a unidirectional antenna, which is most likely the cause of the wireless network issues. An omnidirectional antenna provides wireless coverage in all directions from the antenna, which can cause signal overlap with adjacent offices and interference with other wireless networks. A unidirectional antenna, on the other hand, provides wireless coverage in a specific direction from the antenna, which can reduce signal overlap and interference and increase signal range and quality. A unidirectional antenna would be more suitable for a warehouse environment where users are located on one side of the building1. 1",
+    explanation: "An omnidirectional antenna was used instead of a unidirectional antenna, which is most likely the cause of the wireless network issues. An omnidirectional antenna provides wireless coverage in all directions from the antenna, which can cause signal overlap with adjacent offices and interference with other wireless networks. A unidirectional antenna, on the other hand, provides wireless coverage in a specific direction from the antenna, which can reduce signal overlap and interference and increase signal range and quality. A unidirectional antenna would be more suitable for a warehouse environment where users are located on one side of the building1. References: https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/82068-omni-vs-direct.html 1",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -596,14 +596,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "RADIUS (Remote Authentication Dial-In User Service) is a protocol that should be used by the organization to allow for authentication, authorization, and auditing of network services. RADIUS is an AAA (Authentication, Authorization, and Accounting) protocol that manages network access by verifying user credentials, granting access permissions, and logging user activities. RADIUS uses a client-server model where a RADIUS client (such as a router, switch, or VPN server) sends user information to a RADIUS server (such as an authentication server) for verification and authorization. The RADIUS server can also send accounting information to another server for billing or reporting purposes.",
+    explanation: "RADIUS (Remote Authentication Dial-In User Service) is a protocol that should be used by the organization to allow for authentication, authorization, and auditing of network services. RADIUS is an AAA (Authentication, Authorization, and Accounting) protocol that manages network access by verifying user credentials, granting access permissions, and logging user activities. RADIUS uses a client-server model where a RADIUS client (such as a router, switch, or VPN server) sends user information to a RADIUS server (such as an authentication server) for verification and authorization. The RADIUS server can also send accounting information to another server for billing or reporting purposes. References: https://www.cisco.com/c/en/us/support/docs/security-vpn/remote-authentication-dial-user-service-radius/13838",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
     id: "pdf-0034",
-    question: "A technician is implementing a new wireless network to serve guests at a local office. The network needs to provide Internet access but disallow associated stations from communicating with each other. Which of the following would BEST accomplish this requirement? Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+    question: "A technician is implementing a new wireless network to serve guests at a local office. The network needs to provide Internet access but disallow associated stations from communicating with each other. Which of the following would BEST accomplish this requirement?",
     type: "single",
     choices: [
       "Wireless client isolation",
@@ -614,7 +614,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Wireless client isolation is a feature on wireless routers that limits the connectivity between wireless devices connected to the same network. It prevents them from accessing resources on other wireless or wired devices, as a security measure to reduce attacks and threats. This feature can be useful for guest and BYOD SSIDs, but it can also be disabled on the router’s settings.",
+    explanation: "Wireless client isolation is a feature on wireless routers that limits the connectivity between wireless devices connected to the same network. It prevents them from accessing resources on other wireless or wired devices, as a security measure to reduce attacks and threats. This feature can be useful for guest and BYOD SSIDs, but it can also be disabled on the router’s settings. References: https://www.howtogeek.com/179089/lock-down-your-wi-fi-network-with-your-routers-wireless-isolation-option",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -632,7 +632,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A VLAN mismatch is the most likely reason why an IP phone does not receive the necessary DHCP options for registration. A VLAN mismatch occurs when a device is connected to a switch port that belongs to a different VLAN than the device’s intended VLAN. This can cause communication problems or prevent access to network resources. For example, if an IP phone is connected to a switch port that belongs to the data VLAN instead of the voice VLAN, it may not receive the DHCP options that contain information such as the TFTP server address, the NTP server address, or the default gateway address for the voice VLAN. These DHCP options are essential for the IP phone to register with the VoIP system and function properly.",
+    explanation: "A VLAN mismatch is the most likely reason why an IP phone does not receive the necessary DHCP options for registration. A VLAN mismatch occurs when a device is connected to a switch port that belongs to a different VLAN than the device’s intended VLAN. This can cause communication problems or prevent access to network resources. For example, if an IP phone is connected to a switch port that belongs to the data VLAN instead of the voice VLAN, it may not receive the DHCP options that contain information such as the TFTP server address, the NTP server address, or the default gateway address for the voice VLAN. These DHCP options are essential for the IP phone to register with the VoIP system and function properly. References: https://www.cisco.com/c/en/us/support/docs/voice-unified-communications/unified-communications-manager-c",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -650,7 +650,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "1000BaseSX is an Ethernet standard that should be used to connect the network switch to the existing multimode fiber optic cable. 1000BaseSX is a Gigabit Ethernet standard that uses short-wavelength laser (850 nm) over multimode fiber optic cable. It can support distances up to 550 meters depending on the cable type and quality. It is suitable for short-range network segments such as campus or building backbone networks.",
+    explanation: "1000BaseSX is an Ethernet standard that should be used to connect the network switch to the existing multimode fiber optic cable. 1000BaseSX is a Gigabit Ethernet standard that uses short-wavelength laser (850 nm) over multimode fiber optic cable. It can support distances up to 550 meters depending on the cable type and quality. It is suitable for short-range network segments such as campus or building backbone networks. References: https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/gigabit-ethernet-gbic-sfp-modules/produc",
     topic: "1.5",
     corrected: false,
     correctionNote: null
@@ -668,7 +668,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "NDA stands for Non-Disclosure Agreement, which is a legal contract between two or more parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to by others. A network administrator may need to sign an NDA before sharing information about a new project with different vendors, as the project may involve sensitive or proprietary data that the company wants to protect from competitors or unauthorized use.",
+    explanation: "NDA stands for Non-Disclosure Agreement, which is a legal contract between two or more parties that outlines confidential material, knowledge, or information that the parties wish to share with one another for certain purposes, but wish to restrict access to by others. A network administrator may need to sign an NDA before sharing information about a new project with different vendors, as the project may involve sensitive or proprietary data that the company wants to protect from competitors or unauthorized use. References: https://www.adobe.com/sign/esignature-resources/sign-nda.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -681,12 +681,12 @@ export const pdfQuestions: Question[] = [
       "DB9",
       "RJ11",
       "RJ45",
-      "DB25 Passing Certification Exams Made Easy  visit - https://www.2PassEasy.com  \fWelcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)"
+      "DB25"
     ],
     correctAnswers: [
       1
     ],
-    explanation: "RJ11 is a type of connector that is commonly used for analog phone lines. RJ11 has four wires and six positions, but only two or four of them are used. A technician can crimp an RJ11 connector to a new phone line to install an analog desk phone for a new receptionist.",
+    explanation: "RJ11 is a type of connector that is commonly used for analog phone lines. RJ11 has four wires and six positions, but only two or four of them are used. A technician can crimp an RJ11 connector to a new phone line to install an analog desk phone for a new receptionist. References: https://www.comptia.org/blog/what-is-rj11",
     topic: "1.5",
     corrected: false,
     correctionNote: null
@@ -704,7 +704,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "The power level is a setting that determines how strong the wireless signal is from an access point (AP). If the power level is too high for an AP on the far side of a warehouse, it can cause interference and overlap with other APs on the same channel or frequency. This can result in handheld devices not connecting to the nearest APs, but connecting to the AP on the far side instead. A technician should adjust the power level of the AP on the far side to reduce interference and improve connectivity.",
+    explanation: "The power level is a setting that determines how strong the wireless signal is from an access point (AP). If the power level is too high for an AP on the far side of a warehouse, it can cause interference and overlap with other APs on the same channel or frequency. This can result in handheld devices not connecting to the nearest APs, but connecting to the AP on the far side instead. A technician should adjust the power level of the AP on the far side to reduce interference and improve connectivity. References: https://www.comptia.org/blog/what-is-power-level",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -722,7 +722,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "A door lock would be the best security device to use to provide mechanical access control to the MDF/IDF. A door lock is a device that prevents unauthorized access to a physical area by requiring a key, a code, a card, a biometric scan, or a combination of these factors to open it. A door lock can provide mechanical access control to the MDF/IDF, which are rooms that house network equipment such as switches, routers, servers, or patch panels. A door lock can prevent unauthorized persons from tampering with or stealing the network equipment or data.",
+    explanation: "A door lock would be the best security device to use to provide mechanical access control to the MDF/IDF. A door lock is a device that prevents unauthorized access to a physical area by requiring a key, a code, a card, a biometric scan, or a combination of these factors to open it. A door lock can provide mechanical access control to the MDF/IDF, which are rooms that house network equipment such as switches, routers, servers, or patch panels. A door lock can prevent unauthorized persons from tampering with or stealing the network equipment or data. References: https://www.cisco.com/c/en/us/td/docs/solutions/Enterprise/Data_Center/DC_Infra2_5/DCInfra_6.html",
     topic: "2.4",
     corrected: false,
     correctionNote: null
@@ -741,7 +741,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "A damaged cable is most likely the cause of the desktop not connecting to the network. A damaged cable can cause physical layer issues such as loss of signal, attenuation, interference, or crosstalk. These issues can prevent the desktop from establishing a link with the switch and result in the LED status light on the switchport being off. Other possible causes of physical layer issues are faulty connectors, ports, or transceivers.",
+    explanation: "A damaged cable is most likely the cause of the desktop not connecting to the network. A damaged cable can cause physical layer issues such as loss of signal, attenuation, interference, or crosstalk. These issues can prevent the desktop from establishing a link with the switch and result in the LED status light on the switchport being off. Other possible causes of physical layer issues are faulty connectors, ports, or transceivers. References: https://www.cisco.com/c/en/us/support/docs/lan-switching/ethernet/14119-37.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -759,7 +759,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Passing Certification Exams Made Easy",
+    explanation: "10 additional network connections are needed to transition from a star to a full-mesh topology. A star topology is a network topology where each device is connected to a central device, such as a switch or a hub. A full-mesh topology is a network topology where each device is directly connected to every other device. The number of connections needed for a full-mesh topology can be calculated by the formula n(n-1)/2, where n is the number of devices. In this case, there are six devices (one core and five distribution switches), so the number of connections needed for a full-mesh topology is 6(6-1)/2 = 15. Since there are already five connections in the star topology (one from each distribution switch to the core switch), the number of additional connections needed is 15 - 5 = 10. References: https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html",
     topic: "1.6",
     corrected: false,
     correctionNote: null
@@ -795,7 +795,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Port tagging is a technique that involves adding a tag or identifier to the frames or packets that belong to a certain VLAN. A VLAN is a logical segment of a network that isolates traffic between different groups of devices. Port tagging allows devices on different physical ports or switches to communicate with each other as if they were on the same port or switch. Port tagging can help keep the design simple and efficient by reducing the number of physical ports and switches needed to segment departments into different networks.",
+    explanation: "Port tagging is a technique that involves adding a tag or identifier to the frames or packets that belong to a certain VLAN. A VLAN is a logical segment of a network that isolates traffic between different groups of devices. Port tagging allows devices on different physical ports or switches to communicate with each other as if they were on the same port or switch. Port tagging can help keep the design simple and efficient by reducing the number of physical ports and switches needed to segment departments into different networks. References: https://www.comptia.org/blog/what-is-port-tagging",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -813,7 +813,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The session layer is where conversations between applications are established, coordinated, and terminated. It is responsible for creating, maintaining, and ending sessions between different devices or processes. The physical layer deals with the transmission of bits over a medium. The presentation layer formats and translates data for different applications. The data link layer provides reliable and error-free delivery of frames within a network.",
+    explanation: "Reference: https://www.techtarget.com/searchnetworking/definition/OSI#:~:text=The%20session%20layer,and%20termina The session layer is where conversations between applications are established, coordinated, and terminated. It is responsible for creating, maintaining, and ending sessions between different devices or processes. The physical layer deals with the transmission of bits over a medium. The presentation layer formats and translates data for different applications. The data link layer provides reliable and error-free delivery of frames within a network.",
     topic: "1.1",
     corrected: false,
     correctionNote: null
@@ -867,7 +867,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "* 2.4 GHz is the wireless frequency that would allow for the least signal attenuation when deploying a low-density wireless network with multiple types of building materials. Signal attenuation is the loss of signal strength or quality as it travels through a medium or over a distance. Signal attenuation can be affected by various factors such as distance, interference, reflection, refraction, diffraction, scattering, or absorption. Generally, lower frequencies have less signal attenuation than higher frequencies because they can penetrate obstacles better and travel farther. Therefore, 2.4GHz would have less signal attenuation than 5GHz, 850MHz, or 900MHz.",
+    explanation: "* 2.4 GHz is the wireless frequency that would allow for the least signal attenuation when deploying a low-density wireless network with multiple types of building materials. Signal attenuation is the loss of signal strength or quality as it travels through a medium or over a distance. Signal attenuation can be affected by various factors such as distance, interference, reflection, refraction, diffraction, scattering, or absorption. Generally, lower frequencies have less signal attenuation than higher frequencies because they can penetrate obstacles better and travel farther. Therefore, 2.4GHz would have less signal attenuation than 5GHz, 850MHz, or 900MHz. References: https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/82068-omni-vs-direct.html",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -885,14 +885,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Jitter is most likely causing the issue of intermittent one-way audio and dropped conversations for the company that uses VoIP telephones. Jitter is a variation in delay of packets arriving at the destination. It can cause choppy or distorted audio quality for VoIP applications, especially over WAN links that have limited bandwidth and high latency. The recommended jitter for VoIP is less than 10m1s. The company has recorded ping times that exceed 50ms, which indicates high jitter and latency on their network. 1",
+    explanation: "Jitter is most likely causing the issue of intermittent one-way audio and dropped conversations for the company that uses VoIP telephones. Jitter is a variation in delay of packets arriving at the destination. It can cause choppy or distorted audio quality for VoIP applications, especially over WAN links that have limited bandwidth and high latency. The recommended jitter for VoIP is less than 10m1s. The company has recorded ping times that exceed 50ms, which indicates high jitter and latency on their network. References: https://www.voip-info.org/voip-jitter/ 1",
     topic: "5.4",
     corrected: false,
     correctionNote: null
   },
   {
     id: "pdf-0050",
-    question: "A technician is connecting DSL for a new customer. After installing and connecting the on-premises equipment, the technician verifies DSL synchronization. When connecting to a workstation, however, the link LEDs on the workstation and modem do not light up. Which of the following should the technician perform during troubleshooting? Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+    question: "A technician is connecting DSL for a new customer. After installing and connecting the on-premises equipment, the technician verifies DSL synchronization. When connecting to a workstation, however, the link LEDs on the workstation and modem do not light up. Which of the following should the technician perform during troubleshooting?",
     type: "single",
     choices: [
       "Identify the switching loops between the modem and the workstation.",
@@ -903,8 +903,8 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "If the link LEDs on the workstation and modem do not light up when connecting to a workstation, it could indicate a problem with the cable connecting them. The cable could be damaged, defective, or incompatible with the devices. A technician should replace the cable with a known good one and check if the link LEDs light up. If not, the problem could be with the network interface cards (NICs) on the workstation or modem.",
-    topic: "1.4",
+    explanation: "If the link LEDs on the workstation and modem do not light up when connecting to a workstation, it could indicate a problem with the cable connecting them. The cable could be damaged, defective, or incompatible with the devices. A technician should replace the cable with a known good one and check if the link LEDs light up. If not, the problem could be with the network interface cards (NICs) on the workstation or modem. References: https://www.comptia.org/blog/what-is-link-light",
+    topic: "1.5",
     corrected: false,
     correctionNote: null
   },
@@ -939,7 +939,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "netstat -a is a command that displays information about active TCP connections and listening ports on a system. A network administrator can use netstat -a to check if the database engine is listening on a certain port, as well as verify if there are any connections established to or from that port.",
+    explanation: "netstat -a is a command that displays information about active TCP connections and listening ports on a system. A network administrator can use netstat -a to check if the database engine is listening on a certain port, as well as verify if there are any connections established to or from that port. References: https://www.comptia.org/blog/what-is-netstat",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -957,7 +957,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "The default gateway is the setting that the user most likely misconfigured on the PC that caused it to be unable to access websites by both FQDN and IP. The default gateway is a device, usually a router or a firewall, that connects a local network to other networks such as the Internet. It acts as an intermediary between devices on different networks and forwards packets based on their destination IP addresses. If the default gateway is not configured correctly on a PC, it will not be able to communicate with devices outside its local network, such as web servers or DNS servers.",
+    explanation: "The default gateway is the setting that the user most likely misconfigured on the PC that caused it to be unable to access websites by both FQDN and IP. The default gateway is a device, usually a router or a firewall, that connects a local network to other networks such as the Internet. It acts as an intermediary between devices on different networks and forwards packets based on their destination IP addresses. If the default gateway is not configured correctly on a PC, it will not be able to communicate with devices outside its local network, such as web servers or DNS servers. References: https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/16448-default-gateway.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -975,7 +975,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A wireless controller would be able to handle the requirement of implementing a large number of WAPs throughout the building and allowing users to move around without dropping their connections. A wireless controller is a device that centrally manages and configures multiple wireless access points (WAPs) on a network. It can provide features such as load balancing, roaming, security, QoS, and monitoring for the wireless network. A wireless controller can also support wireless mesh networks, where some WAPs act as relays for other WAPs to extend the wireless coverage.",
+    explanation: "A wireless controller would be able to handle the requirement of implementing a large number of WAPs throughout the building and allowing users to move around without dropping their connections. A wireless controller is a device that centrally manages and configures multiple wireless access points (WAPs) on a network. It can provide features such as load balancing, roaming, security, QoS, and monitoring for the wireless network. A wireless controller can also support wireless mesh networks, where some WAPs act as relays for other WAPs to extend the wireless coverage. References: https://www.cisco.com/c/en/us/products/wireless/wirelesslan-controller/index.html",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -1014,8 +1014,8 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "No explanation provided.",
-    topic: "1.1",
+    explanation: "https://www.practicalnetworking.net/stand-alone/routing-between-vlans/#:~:text=A%20router%20will%20perfo",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
@@ -1107,7 +1107,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "The DHCP client sends broadcast request packets to the network; the DHCP servers respond with broadcast packets that offer IP parameters, such as an IP address for the client. After the client chooses the IP parameters, communication between the client and server is by unicast packets. \"When a DHCP client boots up, it automatically sends out a DHCP Discover UDP datagram to the broadcast address, 255.255.255.255. This DHCP Discover message asks “Are there any DHCP servers out there” The client can’t send unicast traffic yet, as it doesn’t have a valid IP address that can be used.\"",
+    explanation: "The DHCP client sends broadcast request packets to the network; the DHCP servers respond with broadcast packets that offer IP parameters, such as an IP address for the client. After the client chooses the IP parameters, communication between the client and server is by unicast packets. \"When a DHCP client boots up, it automatically sends out a DHCP Discover UDP datagram to the broadcast address, 255.255.255.255. This DHCP Discover message asks “Are there any DHCP servers out there?” The client can’t send unicast traffic yet, as it doesn’t have a valid IP address that can be used.\"",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -1132,7 +1132,7 @@ export const pdfQuestions: Question[] = [
   },
   {
     id: "pdf-0063",
-    question: "A network administrator is installing a new server in the data center. The administrator is concerned the amount of traffic generated will exceed 1GB. and higherthroughput NiCs are not available for installation. Which of the following is the BEST solution for this issue? Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+    question: "A network administrator is installing a new server in the data center. The administrator is concerned the amount of traffic generated will exceed 1GB. and higherthroughput NiCs are not available for installation. Which of the following is the BEST solution for this issue?",
     type: "single",
     choices: [
       "Install an additional NIC and configure LACP.",
@@ -1145,7 +1145,7 @@ export const pdfQuestions: Question[] = [
       0
     ],
     explanation: "No explanation provided.",
-    topic: "1.4",
+    topic: "2.2",
     corrected: false,
     correctionNote: null
   },
@@ -1226,7 +1226,7 @@ export const pdfQuestions: Question[] = [
   },
   {
     id: "pdf-0068",
-    question: "Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions) Which of the following devices Is used to configure and centrally manage access points Installed at different locations?",
+    question: "Which of the following devices Is used to configure and centrally manage access points Installed at different locations?",
     type: "single",
     choices: [
       "Wireless controller",
@@ -1309,7 +1309,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "RTSP stands for Real Time Streaming Protocol and is an application-level network protocol designed for controlling media playback on streaming media servers. RTSP uses the default transport layer port number 554 for both TCP and UDP1. Port 445 is used for SMB (Server Message Block), a protocol for file and printer sharing. Port 587 is used for SMTP (Simple Mail Transfer Protocol), a protocol for sending email messages. Port 5060 is used for SIP (Session Initiation Protocol), a protocol for initiating and managing multimedia sessions. References: 1 Real Time Streaming Protocol - Wikipedia (",
+    explanation: "RTSP stands for Real Time Streaming Protocol and is an application-level network protocol designed for controlling media playback on streaming media servers. RTSP uses the default transport layer port number 554 for both TCP and UDP1. Port 445 is used for SMB (Server Message Block), a protocol for file and printer sharing. Port 587 is used for SMTP (Simple Mail Transfer Protocol), a protocol for sending email messages. Port 5060 is used for SIP (Session Initiation Protocol), a protocol for initiating and managing multimedia sessions. References: 1 Real Time Streaming Protocol - Wikipedia (https://en.wikipedia.org/wiki/Real_Time_Streaming_Protocol)",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -1396,7 +1396,7 @@ export const pdfQuestions: Question[] = [
     type: "single",
     choices: [
       "FCoE",
-      "Fibre Channel  Passing Certification Exams Made Easy  visit - https://www.2PassEasy.com  \fWelcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+      "Fibre Channel",
       "iSCSl",
       "NetBEUI"
     ],
@@ -1404,7 +1404,7 @@ export const pdfQuestions: Question[] = [
       2
     ],
     explanation: "iSCSI (Internet Small Computer System Interface) is a protocol that allows SCSI commands to be transported over IP networks1. iSCSI can be routed because it contains a network address and a device address, as required by a routable protocol2. iSCSI can be used to access block-level storage devices over a network, such as SAN (Storage Area Network). FCoE (Fibre Channel over Ethernet) is a protocol that allows Fibre Channel frames to be encapsulated and transported over Ethernet networks1. FCoE cannot be routed because it does not contain a network address, only a device address. FCoE operates at the data link layer and requires special switches and adapters to support it. FCoE can also be used to access block-level storage devices over a network, such as SAN. Fibre Channel is a protocol that provides high-speed and low-latency communication between servers and storage devices1. Fibre Channel cannot be routed because it does not use IP networks, but rather its own dedicated network infrastructure. Fibre Channel operates at the physical layer and the data link layer and requires special cables, switches, and adapters to support it. Fibre Channel can also be used to access block-level storage devices over a network, such as SAN. NetBEUI (NetBIOS Extended User Interface) is an old protocol that provides session-level communication between devices on a local network1. NetBEUI cannot be routed because it does not contain a network address, only a device address. NetBEUI operates at the transport layer and relies on NetBIOS for name resolution. NetBEUI is obsolete and has been replaced by other protocols, such as TCP/IP.",
-    topic: "1.4",
+    topic: "1.5",
     corrected: false,
     correctionNote: null
   },
@@ -1547,7 +1547,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A colocation service is a service that provides rack space, power, cooling, security, and connectivity for a company’s network equipment in a data center. A colocation service can be used when a company does not have sufficient rack space in its own data center and does not want to invest in building or expanding its own facilities. By using a colocation service, a company can host its new equipment in a professional and reliable environment without a major investment in facilities. References: (page 414)",
+    explanation: "A colocation service is a service that provides rack space, power, cooling, security, and connectivity for a company’s network equipment in a data center. A colocation service can be used when a company does not have sufficient rack space in its own data center and does not want to invest in building or expanding its own facilities. By using a colocation service, a company can host its new equipment in a professional and reliable environment without a major investment in facilities. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 414)",
     topic: "2.4",
     corrected: false,
     correctionNote: null
@@ -1558,7 +1558,7 @@ export const pdfQuestions: Question[] = [
     type: "single",
     choices: [
       "Spanning Tree Protocol is enabled on the switch.",
-      "VLAN trunking is enabled on the switch. Passing Certification Exams Made Easy  visit - https://www.2PassEasy.com  \fWelcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+      "VLAN trunking is enabled on the switch.",
       "Port security is configured on the switch.",
       "Dynamic ARP inspection is configured on the switch."
     ],
@@ -1566,7 +1566,7 @@ export const pdfQuestions: Question[] = [
       2
     ],
     explanation: "No explanation provided.",
-    topic: "1.4",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
@@ -1619,8 +1619,8 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "No explanation provided.",
-    topic: "5.5",
+    explanation: "https://www.cisco.com/c/en/us/td/docs/optical/cpt/r9_3/command/reference/cpt93_cr/cpt93_cr_chapter_01000.h",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
@@ -1651,13 +1651,13 @@ export const pdfQuestions: Question[] = [
       "LTE",
       "Wi-Fi 4",
       "Wi-Fi 5",
-      "Wi-Fi 6  Passing Certification Exams Made Easy  visit - https://www.2PassEasy.com  \fWelcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)"
+      "Wi-Fi 6"
     ],
     correctAnswers: [
       1
     ],
     explanation: "No explanation provided.",
-    topic: "1.4",
+    topic: "2.3",
     corrected: false,
     correctionNote: null
   },
@@ -1801,7 +1801,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A helper address is an IP address that is configured on a router interface to forward DHCP broadcast messages to a DHCP server on another LAN. A DHCP broadcast message is a message that a workstation sends when it needs to obtain an IP address from a DHCP server. Since broadcast messages are not routed across different networks, a helper address is needed to relay the DHCP broadcast message to the DHCP server on another network. study-guide (page 199)",
+    explanation: "A helper address is an IP address that is configured on a router interface to forward DHCP broadcast messages to a DHCP server on another LAN. A DHCP broadcast message is a message that a workstation sends when it needs to obtain an IP address from a DHCP server. Since broadcast messages are not routed across different networks, a helper address is needed to relay the DHCP broadcast message to the DHCP server on another network. References: https://www.comptia.org/training/books/network-n10-008- study-guide (page 199)",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -1830,7 +1830,7 @@ export const pdfQuestions: Question[] = [
     type: "single",
     choices: [
       "Fiber",
-      "Leased line Passing Certification Exams Made Easy  visit - https://www.2PassEasy.com  \fWelcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+      "Leased line",
       "Satellite",
       "Metro optical"
     ],
@@ -1894,7 +1894,7 @@ export const pdfQuestions: Question[] = [
       0,
       2
     ],
-    explanation: "To achieve this, you should do two things: Tag the three VLANs across the uplink port that connects to another switch or router. This will allow data packets from different VLANs to cross over into other networks. Untag an individual VLAN per device port that connects to an end device. This will assign each device to its expected network without additional connections.",
+    explanation: "To achieve this, you should do two things: ? Tag the three VLANs across the uplink port that connects to another switch or router. This will allow data packets from different VLANs to cross over into other networks. ? Untag an individual VLAN per device port that connects to an end device. This will assign each device to its expected network without additional connections.",
     topic: "2.2",
     corrected: false,
     correctionNote: null
@@ -1919,7 +1919,7 @@ export const pdfQuestions: Question[] = [
   },
   {
     id: "pdf-0106",
-    question: "Passing Certification Exams Made Easy visit - https://www.2PassEasy.com Welcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions) A network engineer is concerned about VLAN hopping happening on the network. Which of the following should the engineer do to address this concern?",
+    question: "A network engineer is concerned about VLAN hopping happening on the network. Which of the following should the engineer do to address this concern?",
     type: "single",
     choices: [
       "Configure private VLANS.",
@@ -1930,7 +1930,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "VLAN hopping is a type of attack that allows an attacker to access or manipulate traffic on a different VLAN than the one they are connected to. One way to prevent VLAN hopping is to change the default VLAN on a switch. The default VLAN is the VLAN that is assigned to all ports on a switch by default, usually VLAN 1. If an attacker connects to an unused port on a switch that has not been configured with a specific VLAN, they can access or spoof traffic on the default VLAN. By changing the default VLAN to an unused or isolated VLAN, the network administrator can prevent unauthorized access or interference with legitimate traffic on other VLANs. References: (page 308)",
+    explanation: "VLAN hopping is a type of attack that allows an attacker to access or manipulate traffic on a different VLAN than the one they are connected to. One way to prevent VLAN hopping is to change the default VLAN on a switch. The default VLAN is the VLAN that is assigned to all ports on a switch by default, usually VLAN 1. If an attacker connects to an unused port on a switch that has not been configured with a specific VLAN, they can access or spoof traffic on the default VLAN. By changing the default VLAN to an unused or isolated VLAN, the network administrator can prevent unauthorized access or interference with legitimate traffic on other VLANs. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 308)",
     topic: "2.2",
     corrected: false,
     correctionNote: null
@@ -2002,7 +2002,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Throughput is the actual amount of data that can be transferred over a network in a given time. Throughput can be affected by various factors such as congestion, interference, errors, or hardware limitations. If the throughput is lower than the configured internet connection speed, it can cause a significant delay in data Passing Certification Exams Made Easy",
+    explanation: "Throughput is the actual amount of data that can be transferred over a network in a given time. Throughput can be affected by various factors such as congestion, interference, errors, or hardware limitations. If the throughput is lower than the configured internet connection speed, it can cause a significant delay in data transmission. The ISP should check the throughput and identify the source of the problem. References: Network+ Study Guide Objective 2.2: Explain the concepts and characteristics of routing and switching.",
     topic: "5.4",
     corrected: false,
     correctionNote: null
@@ -2110,7 +2110,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "IP Address: 172.28.85.95/27 Netmask: 255.255.255.224 Network Address: 172.28.85.64 Usable Host Range: 172.28.85.65 - 172.28.85.94 Broadcast Address: 172.28.85.95",
+    explanation: "https://www.tunnelsup.com/subnet-calculator/ IP Address: 172.28.85.95/27 Netmask: 255.255.255.224 Network Address: 172.28.85.64 Usable Host Range: 172.28.85.65 - 172.28.85.94 Broadcast Address: 172.28.85.95",
     topic: "1.7",
     corrected: false,
     correctionNote: null
@@ -2164,7 +2164,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "The most appropriate method to improve the security of the environment would be to implement role-based access control (RBAC). With RBAC, users are granted access to the network based on their role within the organization. This allows for more granular access control, as different roles may require different levels of access. Additionally, this ensures that users only have access to the resources they need and no more. This helps to reduce the risk of unauthorized access or misuse of the network. References and further information can be found in the CompTIA Network+ Study Manual, Chapter 8, Access Control. RBAC is a method of restricting network access based on the roles of individual users within the organization. With RBAC, users are granted access only to the resources they need to perform their specific job functions. This approach reduces the risk of unauthorized access, provides greater visibility into user activity, and simplifies network management. Changing the default permissions to implicit deny may improve security, but it could also cause issues for legitimate users who require access to specific resources. Configuring uniform ACLs and NAC for contractors is a step in the right direction, but it may not be enough to address the overall lack of a formal process for granting network permissions. Deploying an RDP server to centralize access to the network is not a viable solution, as it would not address the root cause of the security incidents. Therefore, the most appropriate option is to implement role-based access control. Reference: CompTIA Network+ Study Guide, Fourth Edition, Chapter 7, section 7.4. Passing Certification Exams Made Easy",
+    explanation: "The most appropriate method to improve the security of the environment would be to implement role-based access control (RBAC). With RBAC, users are granted access to the network based on their role within the organization. This allows for more granular access control, as different roles may require different levels of access. Additionally, this ensures that users only have access to the resources they need and no more. This helps to reduce the risk of unauthorized access or misuse of the network. References and further information can be found in the CompTIA Network+ Study Manual, Chapter 8, Access Control. RBAC is a method of restricting network access based on the roles of individual users within the organization. With RBAC, users are granted access only to the resources they need to perform their specific job functions. This approach reduces the risk of unauthorized access, provides greater visibility into user activity, and simplifies network management. Changing the default permissions to implicit deny may improve security, but it could also cause issues for legitimate users who require access to specific resources. Configuring uniform ACLs and NAC for contractors is a step in the right direction, but it may not be enough to address the overall lack of a formal process for granting network permissions. Deploying an RDP server to centralize access to the network is not a viable solution, as it would not address the root cause of the security incidents. Therefore, the most appropriate option is to implement role-based access control. Reference: CompTIA Network+ Study Guide, Fourth Edition, Chapter 7, section 7.4.",
     topic: "4.1",
     corrected: false,
     correctionNote: null
@@ -2249,7 +2249,7 @@ export const pdfQuestions: Question[] = [
     choices: [
       "Session",
       "Physical",
-      "Transport Passing Certification Exams Made Easy  visit - https://www.2PassEasy.com  \fWelcome to download the Newest 2passeasy N10-009 dumps https://www.2passeasy.com/dumps/N10-009/ (111 New Questions)",
+      "Transport",
       "Data link"
     ],
     correctAnswers: [
@@ -2366,7 +2366,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "OSPF stands for Open Shortest Path First and is a link-state routing protocol that uses Dijkstra’s algorithm to calculate the lowest cost between routers. OSPF assigns a cost value to each link based on factors such as bandwidth, delay, or reliability, and builds a map of the network topology. OSPF then uses Dijkstra’s algorithm to find the shortest path from each router to every other router in the network1. RIP stands for Routing Information Protocol and is a distance-vector routing protocol that uses hop count as the metric to find the best path. BGP stands for Border Gateway Protocol and is a path-vector routing protocol that uses attributes such as AS path, local preference, or origin to select the best route. EIGRP stands for Enhanced Interior Gateway Routing Protocol and is a hybrid routing protocol that uses a composite metric based on bandwidth, delay, load, and reliability. References: 1 Dijkstra’s algorithm - Wikipedia (",
+    explanation: "OSPF stands for Open Shortest Path First and is a link-state routing protocol that uses Dijkstra’s algorithm to calculate the lowest cost between routers. OSPF assigns a cost value to each link based on factors such as bandwidth, delay, or reliability, and builds a map of the network topology. OSPF then uses Dijkstra’s algorithm to find the shortest path from each router to every other router in the network1. RIP stands for Routing Information Protocol and is a distance-vector routing protocol that uses hop count as the metric to find the best path. BGP stands for Border Gateway Protocol and is a path-vector routing protocol that uses attributes such as AS path, local preference, or origin to select the best route. EIGRP stands for Enhanced Interior Gateway Routing Protocol and is a hybrid routing protocol that uses a composite metric based on bandwidth, delay, load, and reliability. References: 1 Dijkstra’s algorithm - Wikipedia (https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)",
     topic: "2.1",
     corrected: false,
     correctionNote: null
@@ -2420,7 +2420,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "MAC filtering is a method of allowing only company-owned devices to associate with the network by using their MAC addresses as identifiers. A MAC address is a unique identifier assigned to each network interface card (NIC) by the manufacturer. MAC filtering can be configured on the wireless access point to allow or deny access based on the MAC address of the device. This way, only devices with known MAC addresses can connect to the network. (page 323)",
+    explanation: "MAC filtering is a method of allowing only company-owned devices to associate with the network by using their MAC addresses as identifiers. A MAC address is a unique identifier assigned to each network interface card (NIC) by the manufacturer. MAC filtering can be configured on the wireless access point to allow or deny access based on the MAC address of the device. This way, only devices with known MAC addresses can connect to the network. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 323)",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -2438,7 +2438,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "If multiple users in a new building are unable to access the company’s intranet site via their web browser but are able to access internet sites, the network administrator can resolve this issue by correcting the DNS server entries in the DHCP scope. The DHCP scope is responsible for assigning IP addresses and DNS server addresses to clients. If the DNS server entries are incorrect, clients will not be able to access intranet sites. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 4: Network Implementations, Objective 4.4: Explain the purpose and properties of DHCP.",
+    explanation: "If multiple users in a new building are unable to access the company’s intranet site via their web browser but are able to access internet sites, the network administrator can resolve this issue by correcting the DNS server entries in the DHCP scope. The DHCP scope is responsible for assigning IP addresses and DNS server addresses to clients. If the DNS server entries are incorrect, clients will not be able to access intranet sites. References: CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 4: Network Implementations, Objective 4.4: Explain the purpose and properties of DHCP.",
     topic: "1.4",
     corrected: false,
     correctionNote: null
@@ -2456,7 +2456,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "An extended service set (ESS) is a wireless network that consists of multiple access points (APs) that share the same SSID and are connected by a wired network. An ESS allows wireless clients to roam seamlessly between different APs without losing connectivity. A basic service set (BSS) is a wireless network that consists of a single AP and its associated clients. An independent basic service set (IBSS) is a wireless network that consists of a group of clients that communicate directly without an AP. A unified service set is not a standard term for a wireless network.",
+    explanation: "An extended service set (ESS) is a wireless network that consists of multiple access points (APs) that share the same SSID and are connected by a wired network. An ESS allows wireless clients to roam seamlessly between different APs without losing connectivity. A basic service set (BSS) is a wireless network that consists of a single AP and its associated clients. An independent basic service set (IBSS) is a wireless network that consists of a group of clients that communicate directly without an AP. A unified service set is not a standard term for a wireless network. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://en.wikipedia.org/wiki/Service_set_(802.11_network)",
     topic: "2.3",
     corrected: false,
     correctionNote: null
@@ -2493,49 +2493,31 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "The software on the workstation should be configured to send the query to 10.1.2.255, which is the local subnet broadcast address. A broadcast address is a special address that allows a device to send a message to all devices on the same subnet. It is usually derived by setting all the host bits to 1 in the network address. In this case, the network address is 10.1.2.0/27, which has 27 network bits and 5 host bits. By setting all the host bits to 1, we get 10.1.2.31 as the broadcast address in decimal notation, or 10.1.2.255 in dotted decimal notation.",
+    explanation: "The software on the workstation should be configured to send the query to 10.1.2.255, which is the local subnet broadcast address. A broadcast address is a special address that allows a device to send a message to all devices on the same subnet. It is usually derived by setting all the host bits to 1 in the network address. In this case, the network address is 10.1.2.0/27, which has 27 network bits and 5 host bits. By setting all the host bits to 1, we get 10.1.2.31 as the broadcast address in decimal notation, or 10.1.2.255 in dotted decimal notation. References: https://www.cisco.com/c/en/us/support/docs/ip/routing-informationprotocol-rip/13788-3.html",
     topic: "1.7",
     corrected: false,
     correctionNote: null
   },
   {
     id: "pdf-0138",
-    question: "A technician is installing a new fiber connection to a network device in a datacenter. The connection from the device to the switch also traverses a patch panel connection. The chain of connections is in the following order: Device LC/LC patch cable Patch panel Cross-connect fiber cable Patch panel LC/LC patch cable Switch The connection is not working. The technician has changed both patch cables with known working patch cables. The device had been tested and was working properly before being installed. Which of the following is the MOST likely cause of the issue?",
-    type: "single",
-    choices: [
-      "TX/RX is reversed",
-      "An incorrect cable was used",
-      "The device failed during installation",
-      "Attenuation is occurring"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "The most likely cause of the issue where the fiber connection from a device to a switch is not working is that the TX/RX (transmit/receive) is reversed. When connecting fiber optic cables, it is important to ensure that the TX of one device is connected to the RX of the other device and vice versa. If the TX/RX is reversed, data cannot be transmitted successfully. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 5: Network Operations, Objective 5.1: Given a scenario, use appropriate documentation and diagrams to manage the network.",
-    topic: "1.5",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0139",
     question: "Which of the following ports is commonly used by VoIP phones?",
     type: "single",
     choices: [
       "20",
       "143",
       "445",
-      "5060  Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)"
+      "5060"
     ],
     correctAnswers: [
       3
     ],
-    explanation: "TCP/UDP port 5060 is commonly used by VoIP phones. It is the default port for SIP (Session Initiation Protocol), which is a signaling protocol that establishes, modifies, and terminates multimedia sessions over IP networks. SIP is widely used for VoIP applications such as voice and video calls.",
+    explanation: "TCP/UDP port 5060 is commonly used by VoIP phones. It is the default port for SIP (Session Initiation Protocol), which is a signaling protocol that establishes, modifies, and terminates multimedia sessions over IP networks. SIP is widely used for VoIP applications such as voice and video calls. References: https://www.voip-info.org/session-initiation-protocol/",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0140",
+    id: "pdf-0139",
     question: "Which of the following routing protocols is used to exchange route information between public autonomous systems?",
     type: "single",
     choices: [
@@ -2547,14 +2529,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "BGP (Border Gateway Protocol) is a routing protocol used to exchange route information between public autonomous systems (AS). OSPF (Open Shortest Path First), EGRIP (Enhanced Interior Gateway Routing Protocol), and RIP (Routing Information Protocol) are all used for internal routing within a single AS. Therefore, BGP is the correct option to choose for this question. Network+ N10-007 Certification Exam Objectives, Objective 3.3: Given a scenario, configure and apply the appropriate routing protocol. Cisco: Border Gateway Protocol (BGP) Overview",
+    explanation: "BGP (Border Gateway Protocol) is a routing protocol used to exchange route information between public autonomous systems (AS). OSPF (Open Shortest Path First), EGRIP (Enhanced Interior Gateway Routing Protocol), and RIP (Routing Information Protocol) are all used for internal routing within a single AS. Therefore, BGP is the correct option to choose for this question. References: Network+ N10-007 Certification Exam Objectives, Objective 3.3: Given a scenario, configure and apply the appropriate routing protocol. Cisco: Border Gateway Protocol (BGP) Overview",
     topic: "2.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0141",
-    question: "Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) Which of the following factors should be considered when evaluating a firewall to protect a datacenter’s east-west traffic?",
+    id: "pdf-0140",
+    question: "Which of the following factors should be considered when evaluating a firewall to protect a datacenter’s east-west traffic?",
     type: "single",
     choices: [
       "Replication traffic between an on-premises server and a remote backup facility",
@@ -2571,7 +2553,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0142",
+    id: "pdf-0141",
     question: "Client devices cannot enter a network, and the network administrator determines the DHCP scope is exhausted. The administrator wants to avoid creating a new DHCP pool. Which of the following can the administrator perform to resolve the issue?",
     type: "single",
     choices: [
@@ -2583,14 +2565,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "To resolve the issue of DHCP scope exhaustion without creating a new DHCP pool, the administrator can reduce the lease time. By decreasing the lease time, the IP addresses assigned by DHCP will be released back to the DHCP scope more quickly, allowing them to be assigned to new devices. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 2: The OSI Model and Networking Protocols, Objective 2.3: Given a scenario, implement and configure the appropriate addressing schema.",
-    topic: "3.4",
+    explanation: "To resolve the issue of DHCP scope exhaustion without creating a new DHCP pool, the administrator can reduce the lease time. By decreasing the lease time, the IP addresses assigned by DHCP will be released back to the DHCP scope more quickly, allowing them to be assigned to new devices. References: CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 2: The OSI Model and Networking Protocols, Objective 2.3: Given a scenario, implement and configure the appropriate addressing schema. https://www.networkcomputing.com/data-centers/10-tips-optimizing-dhcp-performance",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0143",
-    question: "You are tasked with verifying the following requirements are met in order to ensure network security. Requirements: Datacenter Ensure network is subnetted to allow all devices to communicate properly while minimizing address space usage Provide a dedicated server to resolve IP addresses and hostnames correctly and handle port 53 traffic Building A Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) Ensure network is subnetted to allow all devices to communicate properly while minimizing address space usage Provide devices to support 5 additional different office users Add an additional mobile user Replace the Telnet server with a more secure solution Screened subnet Ensure network is subnetted to allow all devices to communicate properly while minimizing address space usage Provide a server to handle external 80/443 traffic Provide a server to handle port 20/21 traffic INSTRUCTIONS Drag and drop objects onto the appropriate locations. Objects can be used multiple times and not all placeholders need to be filled. Available objects are located in both the Servers and Devices tabs of the Drag & Drop menu. If at any time you would like to bring back the initial state of the simulation, please click the Reset All button.",
+    id: "pdf-0142",
+    question: "You are tasked with verifying the following requirements are met in order to ensure network security. Requirements: Datacenter Ensure network is subnetted to allow all devices to communicate properly while minimizing address space usage Provide a dedicated server to resolve IP addresses and hostnames correctly and handle port 53 traffic Building A Ensure network is subnetted to allow all devices to communicate properly while minimizing address space usage Provide devices to support 5 additional different office users Add an additional mobile user Replace the Telnet server with a more secure solution Screened subnet Ensure network is subnetted to allow all devices to communicate properly while minimizing address space usage Provide a server to handle external 80/443 traffic Provide a server to handle port 20/21 traffic INSTRUCTIONS Drag and drop objects onto the appropriate locations. Objects can be used multiple times and not all placeholders need to be filled. Available objects are located in both the Servers and Devices tabs of the Drag & Drop menu. If at any time you would like to bring back the initial state of the simulation, please click the Reset All button.",
     type: "single",
     choices: [
       "Mastered",
@@ -2605,7 +2587,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0144",
+    id: "pdf-0143",
     question: "Which of the following connector types would have the MOST flexibility?",
     type: "single",
     choices: [
@@ -2617,13 +2599,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "SFP (Small Form-factor Pluggable) is a connector type that has the most flexibility. It is a hot-swappable transceiver that can support different speeds, distances, and media types depending on the module inserted. It can be used for both copper and fiber connections and supports various protocols such as Ethernet, Fibre Channel, and SONET.",
+    explanation: "SFP (Small Form-factor Pluggable) is a connector type that has the most flexibility. It is a hot-swappable transceiver that can support different speeds, distances, and media types depending on the module inserted. It can be used for both copper and fiber connections and supports various protocols such as Ethernet, Fibre Channel, and SONET. References: https://www.fs.com/what-is-sfp-transceiver-aid-11.html",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0145",
+    id: "pdf-0144",
     question: "A network engineer configured new firewalls with the correct configuration to be deployed to each remote branch. Unneeded services were disabled, and all firewall rules were applied successfully. Which of the following should the network engineer perform NEXT to ensure all the firewalls are hardened successfully?",
     type: "single",
     choices: [
@@ -2641,7 +2623,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0146",
+    id: "pdf-0145",
     question: "Which of the following technologies provides a failover mechanism for the default gateway?",
     type: "single",
     choices: [
@@ -2659,7 +2641,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0147",
+    id: "pdf-0146",
     question: "A network technician needs to correlate security events to analyze a suspected intrusion. Which of the following should the technician use?",
     type: "single",
     choices: [
@@ -2671,13 +2653,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "SIEM stands for Security Information and Event Management, which is a tool that collects, analyzes, and correlates data from various network devices and sources to provide alerts and reports on security incidents and events. A network technician can use SIEM to correlate security events to analyze a suspected intrusion, as SIEM can help identify the source, target, method, and impact of an attack, as well as provide recommendations for remediation.",
+    explanation: "SIEM stands for Security Information and Event Management, which is a tool that collects, analyzes, and correlates data from various network devices and sources to provide alerts and reports on security incidents and events. A network technician can use SIEM to correlate security events to analyze a suspected intrusion, as SIEM can help identify the source, target, method, and impact of an attack, as well as provide recommendations for remediation. References: https://www.comptia.org/blog/what-is-siem",
     topic: "3.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0148",
+    id: "pdf-0147",
     question: "Which of the following services can provide data storage, hardware options, and scalability to a third-party company that cannot afford new devices?",
     type: "single",
     choices: [
@@ -2689,13 +2671,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "IaaS stands for Infrastructure as a Service, which is a cloud computing model that provides virtualized computing resources such as servers, storage, and networking over the Internet. IaaS can provide data storage, hardware options, and scalability to a third-party company that cannot afford new devices by allowing them to rent or lease the infrastructure they need from a cloud provider. The company can pay only for what they use and scale up or down as needed.",
+    explanation: "IaaS stands for Infrastructure as a Service, which is a cloud computing model that provides virtualized computing resources such as servers, storage, and networking over the Internet. IaaS can provide data storage, hardware options, and scalability to a third-party company that cannot afford new devices by allowing them to rent or lease the infrastructure they need from a cloud provider. The company can pay only for what they use and scale up or down as needed. References: https://www.comptia.org/blog/what-is-iaas",
     topic: "1.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0149",
+    id: "pdf-0148",
     question: "A network administrator is reviewing interface errors on a switch. Which of the following indicates that a switchport is receiving packets in excess of the configured MTU?",
     type: "single",
     choices: [
@@ -2713,7 +2695,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0150",
+    id: "pdf-0149",
     question: "Which of the following protocol types describes secure communication on port 443?",
     type: "single",
     choices: [
@@ -2725,13 +2707,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "TCP is the protocol type that describes secure communication on port 443. TCP (Transmission Control Protocol) is a connection-oriented protocol that provides reliable and ordered delivery of data packets over an IP network. TCP uses port numbers to identify different applications or services on a device. Port 443 is the default port for HTTPS (Hypertext Transfer Protocol Secure), which is an extension of HTTP that uses SSL (Secure Sockets Layer) or TLS (Transport Layer Security) encryption to protect data in transit between a web server and a web browser.",
+    explanation: "TCP is the protocol type that describes secure communication on port 443. TCP (Transmission Control Protocol) is a connection-oriented protocol that provides reliable and ordered delivery of data packets over an IP network. TCP uses port numbers to identify different applications or services on a device. Port 443 is the default port for HTTPS (Hypertext Transfer Protocol Secure), which is an extension of HTTP that uses SSL (Secure Sockets Layer) or TLS (Transport Layer Security) encryption to protect data in transit between a web server and a web browser. References: https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0151",
+    id: "pdf-0150",
     question: "A technician wants to install a WAP in the center of a room that provides service in a radius surrounding a radio. Which of the following antenna types should the AP utilize?",
     type: "single",
     choices: [
@@ -2743,14 +2725,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "An omni antenna should be used by the AP to provide service in a radius surrounding a radio. An omni antenna is a type of antenna that has a 360-degree horizontal radiation pattern. It can provide wireless coverage in all directions from the antenna with varying degrees of vertical coverage. It is suitable for indoor environments where users are located around the AP1. References: 1",
+    explanation: "An omni antenna should be used by the AP to provide service in a radius surrounding a radio. An omni antenna is a type of antenna that has a 360-degree horizontal radiation pattern. It can provide wireless coverage in all directions from the antenna with varying degrees of vertical coverage. It is suitable for indoor environments where users are located around the AP1. References: https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/82068-omnivs-direct.html 1",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0152",
-    question: "A user reports a weak signal when walking 20ft (61 m) away from the WAP in one direction, but a strong signal when walking 20ft in the opposite direction The technician has reviewed the configuration and confirmed the channel type is correct There is no jitter or latency on the connection Which of the following would be Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) the MOST likely cause of the issue?",
+    id: "pdf-0151",
+    question: "A user reports a weak signal when walking 20ft (61 m) away from the WAP in one direction, but a strong signal when walking 20ft in the opposite direction The technician has reviewed the configuration and confirmed the channel type is correct There is no jitter or latency on the connection Which of the following would be the MOST likely cause of the issue?",
     type: "single",
     choices: [
       "Antenna type",
@@ -2761,13 +2743,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The antenna type affects the signal strength and coverage of a WAP. Different types of antennas have different radiation patterns and gain, which determine how far and wide the signal can reach. If the user experiences a weak signal in one direction but a strong signal in the opposite direction, it could mean that the antenna type is not suitable for the desired coverage area. The technician should consider changing the antenna type to one that has a more balanced or directional radiation pattern.",
+    explanation: "The antenna type affects the signal strength and coverage of a WAP. Different types of antennas have different radiation patterns and gain, which determine how far and wide the signal can reach. If the user experiences a weak signal in one direction but a strong signal in the opposite direction, it could mean that the antenna type is not suitable for the desired coverage area. The technician should consider changing the antenna type to one that has a more balanced or directional radiation pattern. References: https://community.cisco.com/t5/wireless-small-business/wap200-poor-signal-strength/td-p/1565796",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0153",
+    id: "pdf-0152",
     question: "Which of the following policies is MOST commonly used for guest captive portals?",
     type: "single",
     choices: [
@@ -2779,13 +2761,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "AUP stands for Acceptable Use Policy, which is a policy that defines the rules and guidelines for using a network or service. A guest captive portal is a web page that requires users to agree to the AUP before accessing the Internet or other network resources. This is a common way to enforce security and legal compliance for guest users.",
+    explanation: "AUP stands for Acceptable Use Policy, which is a policy that defines the rules and guidelines for using a network or service. A guest captive portal is a web page that requires users to agree to the AUP before accessing the Internet or other network resources. This is a common way to enforce security and legal compliance for guest users. References: https://www.arubanetworks.com/techdocs/Instant_87_WebHelp/Content/instant-ug/captive-portal/captive-portal",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0154",
+    id: "pdf-0153",
     question: "Which of the following protocols will a security appliance that is correlating network events from multiple devices MOST likely rely on to receive event messages?",
     type: "single",
     choices: [
@@ -2797,31 +2779,31 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Syslog is a protocol that provides a standard way for network devices and applications to send event messages to a logging server or a security appliance. Syslog messages can contain information about security incidents, errors, warnings, system status, configuration changes, and other events. A security appliance that is correlating network events from multiple devices can rely on Syslog to receive event messages from different sources and formats.",
+    explanation: "Syslog is a protocol that provides a standard way for network devices and applications to send event messages to a logging server or a security appliance. Syslog messages can contain information about security incidents, errors, warnings, system status, configuration changes, and other events. A security appliance that is correlating network events from multiple devices can rely on Syslog to receive event messages from different sources and formats. References: https://www.comptia.org/blog/what-is-syslog",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0155",
+    id: "pdf-0154",
     question: "A company is being acquired by a large corporation. As part of the acquisition process, the company's address should now redirect clients to the corporate organization page. Which of the following DNS records needs to be created?",
     type: "single",
     choices: [
       "SOA",
       "NS",
       "CNAME",
-      "TXT  Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)"
+      "TXT"
     ],
     correctAnswers: [
       2
     ],
-    explanation: "CNAME (Canonical Name) is a type of DNS record that maps an alias name to another name, which can be either another alias or the canonical name of a host or domain. A CNAME record can be used to redirect clients from one domain name to another domain name, such as from the company’s address to the corporate organization page. SOA (Start of Authority) is a type of DNS record that specifies authoritative information about a DNS zone, such as the primary name server, contact email address, serial number, refresh interval, etc., which does not redirect clients to another domain name. NS (Name Server) is a type of DNS record that specifies which name server is authoritative for a domain or subdomain, which does not redirect clients to another domain name. TXT (Text) is a type of DNS record that provides arbitrary text information about a domain or subdomain, such as SPF (Sender Policy Framework) records or DKIM (DomainKeys Identified Mail) records, which does not redirect clients to another domain name.",
+    explanation: "Reference: https://www.namecheap.com/support/knowledgebase/article.aspx/9604/2237/types-of-domain-redirects-301-302 CNAME (Canonical Name) is a type of DNS record that maps an alias name to another name, which can be either another alias or the canonical name of a host or domain. A CNAME record can be used to redirect clients from one domain name to another domain name, such as from the company’s address to the corporate organization page. SOA (Start of Authority) is a type of DNS record that specifies authoritative information about a DNS zone, such as the primary name server, contact email address, serial number, refresh interval, etc., which does not redirect clients to another domain name. NS (Name Server) is a type of DNS record that specifies which name server is authoritative for a domain or subdomain, which does not redirect clients to another domain name. TXT (Text) is a type of DNS record that provides arbitrary text information about a domain or subdomain, such as SPF (Sender Policy Framework) records or DKIM (DomainKeys Identified Mail) records, which does not redirect clients to another domain name.",
     topic: "3.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0156",
+    id: "pdf-0155",
     question: "A company requires a disaster recovery site to have equipment ready to go in the event of a disaster at its main datacenter. The company does not have the budget to mirror all the live data to the disaster recovery site. Which of the following concepts should the company select?",
     type: "single",
     choices: [
@@ -2833,13 +2815,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A warm site is a type of disaster recovery site that has equipment ready to go in the event of a disaster at the main datacenter, but does not have live data or applications. A warm site requires some time and effort to restore the data and services from backups, but it is less expensive than a hot site that has live data and applications. A cold site is a disaster recovery site that has no equipment or data, and requires a lot of time and money to set up after a disaster. A cloud site is a disaster recovery site that uses cloud computing resources to provide data and services, but it may have issues with bandwidth, latency, security, and cost.",
+    explanation: "A warm site is a type of disaster recovery site that has equipment ready to go in the event of a disaster at the main datacenter, but does not have live data or applications. A warm site requires some time and effort to restore the data and services from backups, but it is less expensive than a hot site that has live data and applications. A cold site is a disaster recovery site that has no equipment or data, and requires a lot of time and money to set up after a disaster. A cloud site is a disaster recovery site that uses cloud computing resources to provide data and services, but it may have issues with bandwidth, latency, security, and cost. References: https://www.comptia.org/blog/what-is-a-warm-site",
     topic: "3.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0157",
+    id: "pdf-0156",
     question: "During the security audit of a financial firm the Chief Executive Officer (CEO) questions why there are three employees who perform very distinct functions on the server. There is an administrator for creating users another for assigning the users lo groups and a third who is the only administrator to perform file rights assignment Which of the following mitigation techniques is being applied'",
     type: "single",
     choices: [
@@ -2851,13 +2833,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Role separation is a security principle that involves dividing the tasks and privileges for a specific business process among multiple users. This reduces the risk of fraud and errors, as no one user has complete control over the process. In the scenario, there are three employees who perform very distinct functions on the server, which is an example of role separation.",
-    topic: "4.1",
+    explanation: "Role separation is a security principle that involves dividing the tasks and privileges for a specific business process among multiple users. This reduces the risk of fraud and errors, as no one user has complete control over the process. In the scenario, there are three employees who perform very distinct functions on the server, which is an example of role separation. References: https://hyperproof.io/resource/segregation-of-duties/",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0158",
+    id: "pdf-0157",
     question: "Which of the following is MOST commonly used to address CVEs on network equipment and/or operating systems?",
     type: "single",
     choices: [
@@ -2869,13 +2851,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Your Partner of IT Exam",
-    topic: "1.8",
+    explanation: "Firmware is a type of software that controls the low-level functions of a hardware device, such as a router, switch, printer, or camera. Firmware updates are patches or upgrades that fix bugs, improve performance, add features, or address security vulnerabilities in firmware. Firmware updates are commonly used to address CVEs (Common Vulnerabilities and Exposures) on network equipment and operating systems, as CVEs are publicly known flaws that can be exploited by attackers. References: https://www.comptia.org/blog/what-is-firmware",
+    topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0159",
+    id: "pdf-0158",
     question: "Which of the following would be used to expedite MX record updates to authoritative NSs?",
     type: "single",
     choices: [
@@ -2893,7 +2875,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0160",
+    id: "pdf-0159",
     question: "Network connectivity in an extensive forest reserve was achieved using fiber optics. A network fault was detected, and now the repair team needs to check the integrity of the fiber cable. Which of me following actions can reduce repair time?",
     type: "single",
     choices: [
@@ -2911,8 +2893,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0161",
-    question: "Which of the following layers of the OSI model has new protocols activated when a user moves from a wireless to a wired connection? Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+    id: "pdf-0160",
+    question: "Which of the following layers of the OSI model has new protocols activated when a user moves from a wireless to a wired connection?",
     type: "single",
     choices: [
       "Data link",
@@ -2923,13 +2905,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "\"The Data Link layer also determines how data is placed on the wire by using an access method. The wired access method, carrier-sense multiple access with collision detection (CSMA/CD), was once used by all wired Ethernet networks, but is automatically disabled on switched full-duplex links, which have been the norm for decades. Carrier-sense multiple access with collision avoidance (CSMA/CA) is used by wireless networks, in a similar fashion.\"",
+    explanation: "\"The Data Link layer also determines how data is placed on the wire by using an access method. The wired access method, carrier-sense multiple access with collision detection (CSMA/CD), was once used by all wired Ethernet networks, but is automatically disabled on switched full-duplex links, which have been the norm for decades. Carrier- sense multiple access with collision avoidance (CSMA/CA) is used by wireless networks, in a similar fashion.\"",
     topic: "1.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0162",
+    id: "pdf-0161",
     question: "A systems operator is granted access to a monitoring application, configuration application, and timekeeping application. The operator is denied access to the financial and project management applications by the system's security configuration. Which of the following BEST describes the security principle in use?",
     type: "single",
     choices: [
@@ -2947,7 +2929,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0163",
+    id: "pdf-0162",
     question: "Due to a surge in business, a company is onboarding an unusually high number of salespeople. The salespeople are assigned desktops that are wired to the network. The last few salespeople to be onboarded are able to access corporate materials on the network but not sales-specific resources. Which of the following is MOST likely the cause?",
     type: "single",
     choices: [
@@ -2965,7 +2947,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0164",
+    id: "pdf-0163",
     question: "A user from a remote office is reporting slow file transfers. Which of the following tools will an engineer MOST likely use to get detailed measurement data?",
     type: "single",
     choices: [
@@ -2983,7 +2965,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0165",
+    id: "pdf-0164",
     question: "A user reports that a new VoIP phone works properly but the computer that is connected to the phone cannot access any network resources. Which of the following MOST Likely needs to be configured correctly to provide network connectivity to the computer?",
     type: "single",
     choices: [
@@ -3002,28 +2984,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0166",
-    question: "Switch 3 was recently added lo an existing stack to extend connectivity to various parts of the network. After the update, new employees were not able to print to the main networked copiers from then workstations. Following are the port configurations for the switch stack in question: Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) Which of the following should be configured to resolve the issue? (Select TWO).",
-    type: "multiple",
-    choices: [
-      "Enable the printer ports on Switch 3.",
-      "Reconfigure the duplex settings on the printer ports on Switch 3.",
-      "Reconfigure the VLAN on an printer ports to VLAN 20.",
-      "Enable all ports that are shut down on me stack.",
-      "Reconfigure me VLAN on the printer ports on Switch 3.",
-      "Enable wireless APs on Switch 3."
-    ],
-    correctAnswers: [
-      0,
-      4
-    ],
-    explanation: "No explanation provided.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0167",
+    id: "pdf-0165",
     question: "A technician discovered that some information on the local database server was changed during a tile transfer to a remote server. Which of the following should concern the technician the MOST?",
     type: "single",
     choices: [
@@ -3041,7 +3002,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0168",
+    id: "pdf-0166",
     question: "A user calls the IT department to report being unable to log in after locking the computer The user resets the password, but later in the day the user is again unable to log in after locking the computer Which of the following attacks against the user IS MOST likely taking place?",
     type: "single",
     choices: [
@@ -3059,7 +3020,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0169",
+    id: "pdf-0167",
     question: "ARP spoofing would normally be a part of:",
     type: "single",
     choices: [
@@ -3077,25 +3038,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0170",
-    question: "Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) Which of the following is considered a physical security detection device?",
-    type: "single",
-    choices: [
-      "Cameras",
-      "Biometric readers",
-      "Access control vestibules",
-      "Locking racks"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "No explanation provided.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0171",
+    id: "pdf-0168",
     question: "Which of the following can be used to decrease latency during periods of high utilization of a firewall?",
     type: "single",
     choices: [
@@ -3107,13 +3050,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "NIC Teaming, also known as load balancing and failover (LBFO), allows multiple network adapters on a computer to be placed into a team for the following purposes: (",
+    explanation: "NIC Teaming, also known as load balancing and failover (LBFO), allows multiple network adapters on a computer to be placed into a team for the following purposes: (https://www.bing.com/search?q=what+is+nic+teaming+used+for%3F&form=QBLH&sp=-1&pq=what+is+nic",
     topic: "3.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0172",
+    id: "pdf-0169",
     question: "A building was recently remodeled in order to expand the front lobby. Some mobile users have been unable to connect to the available network jacks within the new lobby, while others have had no issues. Which of the following is the MOST likely cause of the connectivity issues?",
     type: "single",
     choices: [
@@ -3131,8 +3074,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0173",
-    question: "Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) An AP uses a 98ft (30m) Cat 6 cable to connect to an access switch. The cable is wired through a duct close to a three-phase motor installation. Anytime the threephase is turned on, all users connected to the switch experience high latency on the network. Which Of the following is MOST likely the cause Of the issue?",
+    id: "pdf-0170",
+    question: "An AP uses a 98ft (30m) Cat 6 cable to connect to an access switch. The cable is wired through a duct close to a three-phase motor installation. Anytime the threephase is turned on, all users connected to the switch experience high latency on the network. Which Of the following is MOST likely the cause Of the issue?",
     type: "single",
     choices: [
       "Interference",
@@ -3149,25 +3092,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0174",
-    question: "A network engineer is concerned about VLAN hopping happening on the network. Which of the following should the engineer do to address this concern?",
-    type: "single",
-    choices: [
-      "Configure private VLANS.",
-      "Change the default VLAN.",
-      "Implement ACLs on the VLAN.",
-      "Enable dynamic ARP inspection."
-    ],
-    correctAnswers: [
-      1
-    ],
-    explanation: "VLAN hopping is a type of attack that allows an attacker to access or manipulate traffic on a different VLAN than the one they are connected to. One way to prevent VLAN hopping is to change the default VLAN on a switch. The default VLAN is the VLAN that is assigned to all ports on a switch by default, usually VLAN 1. If an attacker connects to an unused port on a switch that has not been configured with a specific VLAN, they can access or spoof traffic on the default VLAN. By changing the default VLAN to an unused or isolated VLAN, the network administrator can prevent unauthorized access or interference with legitimate traffic on other VLANs. References: (page 308)",
-    topic: "2.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0175",
+    id: "pdf-0171",
     question: "An auditor assessing network best practices was able to connect a rogue switch into a network Jack and get network connectivity. Which of the following controls would BEST address this risk?",
     type: "single",
     choices: [
@@ -3185,7 +3110,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0176",
+    id: "pdf-0172",
     question: "A network administrator is setting up a new phone system and needs to define the location where VoIP phones can download configuration files. Which of the following DHCP services can be used to accomplish this task?",
     type: "single",
     choices: [
@@ -3197,13 +3122,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "To define the location where VoIP phones can download configuration files, the network administrator can use scope options within the Dynamic Host Configuration Protocol (DHCP) service. Scope options are a set of values that can be configured within a DHCP scope, which defines a range of IP addresses that can be leased to clients on a network. One of the scope options that can be configured is the option for the location of the configuration file server, which specifies the URL or IP address of the server where the configuration files can be downloaded.",
+    explanation: "To define the location where VoIP phones can download configuration files, the network administrator can use scope options within the Dynamic Host Configuration Protocol (DHCP) service. Scope options are a set of values that can be configured within a DHCP scope, which defines a range of IP addresses that can be leased to clients on a network. One of the scope options that can be configured is the option for the location of the configuration file server, which specifies the URL or IP address of the server where the configuration files can be downloaded. https://pbxbook.com/voip/dhcpcfg.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0177",
+    id: "pdf-0173",
     question: "A newly installed VoIP phone is not getting the DHCP IP address it needs to connect to the phone system. Which of the following tasks needs to be completed to allow the phone to operate correctly?",
     type: "single",
     choices: [
@@ -3221,7 +3146,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0178",
+    id: "pdf-0174",
     question: "A corporation is looking for a method to secure all traffic between a branch office and its data center in order to provide a zero-touch experience for all staff members who work there. Which of the following would BEST meet this requirement?",
     type: "single",
     choices: [
@@ -3239,25 +3164,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0179",
+    id: "pdf-0175",
     question: "In which of the following components do routing protocols belong in a software-defined network?",
     type: "single",
     choices: [
       "Infrastructure layer",
       "Control layer",
-      "Application layer Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+      "Application layer",
       "Management plane"
     ],
     correctAnswers: [
       1
     ],
-    explanation: "A software-defined network (SDN) is a network architecture that decouples the control plane from the data plane and centralizes the network intelligence in a software controller. The control plane is the part of the network that makes decisions about how to route traffic, while the data plane is the part of the network that forwards traffic based on the control plane’s instructions. The control layer is the layer in an SDN that contains the controller and the routing protocols that communicate with the network devices. The control layer is responsible for managing and configuring the network devices and providing them with the necessary information to forward traffic. (page 378)",
+    explanation: "A software-defined network (SDN) is a network architecture that decouples the control plane from the data plane and centralizes the network intelligence in a software controller. The control plane is the part of the network that makes decisions about how to route traffic, while the data plane is the part of the network that forwards traffic based on the control plane’s instructions. The control layer is the layer in an SDN that contains the controller and the routing protocols that communicate with the network devices. The control layer is responsible for managing and configuring the network devices and providing them with the necessary information to forward traffic. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 378)",
     topic: "1.8",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0180",
+    id: "pdf-0176",
     question: "Which of the following physical security methods Is the MOST effective to prevent tailgating?",
     type: "single",
     choices: [
@@ -3275,7 +3200,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0181",
+    id: "pdf-0177",
     question: "Which of the following can be used to validate domain ownership by verifying the presence of pre-agreed content contained in a DNS record?",
     type: "single",
     choices: [
@@ -3293,7 +3218,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0182",
+    id: "pdf-0178",
     question: "A false camera is installed outside a building to assist with physical security. Which of the following is the device assisting?",
     type: "single",
     choices: [
@@ -3311,7 +3236,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0183",
+    id: "pdf-0179",
     question: "A network administrator is troubleshooting a connectivity performance issue. As part of the troubleshooting process, the administrator performs a traceout from the client to the server, and also from the server to the client. While comparing the outputs, the administrator notes they show different hops between the hosts. Which of the following BEST explains these findings?",
     type: "single",
     choices: [
@@ -3329,7 +3254,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0184",
+    id: "pdf-0180",
     question: "A network administrator is designing a wireless network. The administrator must ensure a rented office space has a sufficient signal. Reducing exposure to the wireless network is important, but it is secondary to the primary objective. Which of the following would MOST likely facilitate the correct accessibility to the Wi-Fi network?",
     type: "single",
     choices: [
@@ -3348,12 +3273,12 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0185",
+    id: "pdf-0181",
     question: "An IT administrator received an assignment with the following objectives • Conduct a total scan within the company's network tor all connected hosts • Detect all the types of operating systems running on all devices • Discover all services offered by hosts on the network • Find open ports and detect security risks. Which of the following command-line tools can be used to achieve these objectives?",
     type: "single",
     choices: [
       "nmap",
-      "arp Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+      "arp",
       "netatat",
       "tcpdump"
     ],
@@ -3361,12 +3286,12 @@ export const pdfQuestions: Question[] = [
       0
     ],
     explanation: "Nmap (Network Mapper) is a free and open source command line tool that can be used to scan a network for all connected hosts, detect the types of operating systems running on all devices, discover all services offered by hosts on the network, find open ports, and detect security risks. Nmap is commonly used by system administrators and security professionals to audit a network’s security and identify possible vulnerabilities. Nmap can be used to discover active hosts, scan ports, fingerprint operating systems, detect running services, and more. Reference: CompTIA Network+ Study Manual, 8th Edition, page 592.",
-    topic: "1.4",
+    topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0186",
+    id: "pdf-0182",
     question: "The power company notifies a network administrator that it will be turning off the power to the building over the weekend. Which of the following is the BEST solution to prevent the servers from going down?",
     type: "single",
     choices: [
@@ -3384,7 +3309,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0187",
+    id: "pdf-0183",
     question: "A small office has a wireless network with several access points that are used by mobile devices. Users occasionally report that the wireless connection drops or becomes very slow. Reports confirm that this only happens when the devices are connected to the office wireless network. Which of the following is MOST likely the cause?",
     type: "single",
     choices: [
@@ -3402,7 +3327,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0188",
+    id: "pdf-0184",
     question: "An engineer recently decided to upgrade the firmware on a router. During the upgrade, the help desk received calls about a network outage, and a critical ticket was opened. The network manager would like to create a policy to prevent this from happening in the future. Which of the following documents should the manager create?",
     type: "single",
     choices: [
@@ -3420,7 +3345,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0189",
+    id: "pdf-0185",
     question: "Which of the following records can be used to track the number of changes on a DNS zone?",
     type: "single",
     choices: [
@@ -3438,25 +3363,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0190",
+    id: "pdf-0186",
     question: "A network administrator needs to monitor traffic on a specific port on a switch. Which of the following should the administrator configure to accomplish the task?",
     type: "single",
     choices: [
       "Port security",
       "Port tagging",
-      "Port mirroring Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+      "Port mirroring",
       "Media access control"
     ],
     correctAnswers: [
       2
     ],
-    explanation: "Port mirroring is a feature that allows a network technician to monitor traffic on a specific port on a switch by copying all the traffic from that port to another port where a monitoring device is connected. Port mirroring can be used for troubleshooting, analysis, or security purposes, such as detecting network anomalies, performance issues, or malicious activities. (page 156)",
+    explanation: "Port mirroring is a feature that allows a network technician to monitor traffic on a specific port on a switch by copying all the traffic from that port to another port where a monitoring device is connected. Port mirroring can be used for troubleshooting, analysis, or security purposes, such as detecting network anomalies, performance issues, or malicious activities. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 156)",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0191",
+    id: "pdf-0187",
     question: "Which of the following protocols can be used to change device configurations via encrypted and authenticated sessions? (Select TWO).",
     type: "multiple",
     choices: [
@@ -3477,7 +3402,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0192",
+    id: "pdf-0188",
     question: "A network administrator determines that even when optimal wireless coverage is configured, the network users still report constant disconnections After troubleshooting, the administrator determines that moving from one location to another causes the disconnection Which of the following settings should provide better network stability?",
     type: "single",
     choices: [
@@ -3495,7 +3420,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0193",
+    id: "pdf-0189",
     question: "A WAN technician reviews activity and identifies newly installed hardware that is causing outages over an eight-hour period. Which of the following should be considered FIRST?",
     type: "single",
     choices: [
@@ -3513,7 +3438,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0194",
+    id: "pdf-0190",
     question: "A corporate client is experiencing global system outages. The IT team has identified multiple potential underlying causes throughout the enterprise Each team member has been assigned an area to trouble shoot. Which of the following approaches is being used?",
     type: "single",
     choices: [
@@ -3531,25 +3456,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0195",
+    id: "pdf-0191",
     question: "Network users reported that a recent firmware upgrade to a firewall did not resolve the issue that prompted the upgrade. Which of the following should be performed NEXT?",
     type: "single",
     choices: [
       "Reopen the service ticket, request a new maintenance window, and roll back to the anterior firmware version.",
       "Gather additional information to ensure users' concerns are not been caused by a different issue withsimilar symptoms.",
       "Employ a divide-and-conquer troubleshooting methodology by engaging the firewall vendor's support.",
-      "Escalate the issue to the IT management team in order to negotiate a new SLA with the user's manager.  Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)"
+      "Escalate the issue to the IT management team in order to negotiate a new SLA with the user's manager."
     ],
     correctAnswers: [
       1
     ],
     explanation: "Before taking any further action, it is important to verify that the problem reported by the users is the same as the one that prompted the firmware upgrade. It is possible that the firmware upgrade did resolve the original issue, but a new or different issue has arisen with similar symptoms. By gathering additional information from the users, such as error messages, screenshots, logs, or network traces, the technician can confirm or rule out this possibility and avoid wasting time and resources on unnecessary steps. Reopening the service ticket, requesting a new maintenance window, and rolling back to the anterior firmware version (A) is a possible option if the firmware upgrade did not resolve the original issue and caused more problems. However, this should not be done without first verifying that the users’ concerns are related to the firmware upgrade and not a different issue. Employing a divide-and-conquer troubleshooting methodology by engaging the firewall vendor’s support © is another possible option if the technician needs assistance from the vendor to diagnose or resolve the issue. However, this should also not be done without first gathering additional information from the users to narrow down the scope of the problem and provide relevant details to the vendor. Escalating the issue to the IT management team in order to negotiate a new SLA with the user’s manager (D) is not a relevant option at this stage. An SLA (Service Level Agreement) is a contract that defines the expectations and responsibilities of both parties in terms of service quality, availability, performance, and response time. Negotiating a new SLA does not address the root cause of the issue or help to resolve it. Moreover, escalating an issue to management should only be done when all other options have been exhausted or when there is a significant impact or risk to the business.",
-    topic: "1.4",
+    topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0196",
+    id: "pdf-0192",
     question: "A technician is deploying a new SSID for an industrial control system. The control devices require the network to use encryption that employs TKIP and a symmetrical password to connect. Which of the following should the technician configure to ensure compatibility with the control devices?",
     type: "single",
     choices: [
@@ -3567,7 +3492,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0197",
+    id: "pdf-0193",
     question: "Users are reporting poor wireless performance in some areas of an industrial plant The wireless controller is measuring a tow EIRP value compared to me recommendations noted on me most recent site survey. Which of the following should be verified or replaced for the EIRP value to meet the site survey's specifications? (Select TWO).",
     type: "multiple",
     choices: [
@@ -3582,13 +3507,13 @@ export const pdfQuestions: Question[] = [
       0,
       4
     ],
-    explanation: "AP transmit power: You should check if your APs have sufficient power output and adjust them if needed. You should also make sure they are not exceeding regulatory limits for your region. Antenna gain: You should check if your antennas have adequate gain for your coverage area and replace them if needed. You should also make sure they are aligned properly and not obstructed by any objects. In the scenario described, the wireless controller is measuring a low EIRP value compared to the recommendations noted in the most recent site survey. EIRP is the combination of the power transmitted by the access point and the antenna gain. Therefore, to increase the EIRP value to meet the site survey's specifications, the administrator should verify or replace the AP transmit power (option A) and the antenna gain (option E). This can be achieved by adjusting the transmit power settings on the AP or by replacing the AP's antenna with one that has a higher gain",
+    explanation: "? AP transmit power: You should check if your APs have sufficient power output and adjust them if needed. You should also make sure they are not exceeding regulatory limits for your region. ? Antenna gain: You should check if your antennas have adequate gain for your coverage area and replace them if needed. You should also make sure they are aligned properly and not obstructed by any objects. In the scenario described, the wireless controller is measuring a low EIRP value compared to the recommendations noted in the most recent site survey. EIRP is the combination of the power transmitted by the access point and the antenna gain. Therefore, to increase the EIRP value to meet the site survey's specifications, the administrator should verify or replace the AP transmit power (option A) and the antenna gain (option E). This can be achieved by adjusting the transmit power settings on the AP or by replacing the AP's antenna with one that has a higher gain",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0198",
+    id: "pdf-0194",
     question: "A company needs to virtualize a replica of its internal physical network without changing the logical topology and the way that devices behave and are managed. Which of the following technologies meets this requirement?",
     type: "single",
     choices: [
@@ -3606,7 +3531,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0199",
+    id: "pdf-0195",
     question: "A customer needs to distribute Ethernet to multiple computers in an office. The customer would like to use non-proprietary standards. Which of the following blocks does the technician need to install?",
     type: "single",
     choices: [
@@ -3618,13 +3543,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A 110 block is a type of punch-down block that is used to distribute Ethernet to multiple computers in an office. A punch-down block is a device that connects one group of wires to another group of wires by using a special tool that pushes the wires into slots on the block. A 110 block is a non-proprietary standard that supports up to Category 6 cabling and can be used for voice or data applications. References: (page 64)",
+    explanation: "A 110 block is a type of punch-down block that is used to distribute Ethernet to multiple computers in an office. A punch-down block is a device that connects one group of wires to another group of wires by using a special tool that pushes the wires into slots on the block. A 110 block is a non-proprietary standard that supports up to Category 6 cabling and can be used for voice or data applications. References: https://www.comptia.org/training/books/network-n10-008-studyguide (page 64)",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0200",
+    id: "pdf-0196",
     question: "Which of the following is a benefit of the spine-and-leaf network topology?",
     type: "single",
     choices: [
@@ -3642,7 +3567,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0201",
+    id: "pdf-0197",
     question: "Which of the following attacks, if successful, would provide a malicious user who is connected to an isolated guest network access to the corporate network?",
     type: "single",
     choices: [
@@ -3660,7 +3585,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0202",
+    id: "pdf-0198",
     question: "Which of the following connectors and terminations are required to make a Cat 6 cable that connects from a PC to a non-capable MDIX switch? (Select TWO).",
     type: "multiple",
     choices: [
@@ -3668,7 +3593,7 @@ export const pdfQuestions: Question[] = [
       "TIA-568-B - TIA-568-B",
       "RJ11",
       "RJ45",
-      "F-type Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)"
+      "F-type"
     ],
     correctAnswers: [
       0,
@@ -3680,7 +3605,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0203",
+    id: "pdf-0199",
     question: "A network technician 13 troubleshooting a network issue for employees who have reported Issues with speed when accessing a server in another subnet. The server is in another building that is 410ft (125m) away from the employees' building. The 10GBASE-T connection between the two buildings uses Cat 5e. Which of the following BEST explains the speed issue?",
     type: "single",
     choices: [
@@ -3698,7 +3623,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0204",
+    id: "pdf-0200",
     question: "To access production applications and data, developers must first connect remotely to a different server From there, the developers are able to access production data Which of the following does this BEST represent?",
     type: "single",
     choices: [
@@ -3717,7 +3642,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0205",
+    id: "pdf-0201",
     question: "A technician is trying to install a VolP phone, but the phone is not turning on. The technician checks the cable gong from the phone to the switch, and the cable is good. Which of the following actions IS needed for this phone to work?",
     type: "single",
     choices: [
@@ -3735,7 +3660,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0206",
+    id: "pdf-0202",
     question: "A network engineer is monitoring a fiber uplink to a remote office and notes the uplink has been operating at 100% capacity for a long duration. Which of the following performance metrics is MOST likely to be impacted with sustained link saturation?",
     type: "single",
     choices: [
@@ -3753,7 +3678,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0207",
+    id: "pdf-0203",
     question: "A network technician is installing new software on a Windows-based server in a different geographical location. Which of the following would be BEST for the technician to use to perform this task?",
     type: "single",
     choices: [
@@ -3765,13 +3690,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "RDP (Remote Desktop Protocol) is the best option for a network technician to use when installing new software on a Windows-based server in a different geographical location. This protocol allows the technician to connect to the server remotely and control it as if they were physically present. Network+ N10-007 Certification Exam Objectives, Objective 2.2: Given a scenario, implement the appropriate network-based security and troubleshoot common connectivity issues.",
+    explanation: "RDP (Remote Desktop Protocol) is the best option for a network technician to use when installing new software on a Windows-based server in a different geographical location. This protocol allows the technician to connect to the server remotely and control it as if they were physically present. References: Network+ N10-007 Certification Exam Objectives, Objective 2.2: Given a scenario, implement the appropriate network-based security and troubleshoot common connectivity issues.",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0208",
+    id: "pdf-0204",
     question: "Which of the following devices would be used to manage a corporate WLAN?",
     type: "single",
     choices: [
@@ -3789,7 +3714,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0209",
+    id: "pdf-0205",
     question: "Wireless users are reporting intermittent internet connectivity. Connectivity is restored when the users disconnect and reconnect, utilizing the web authentication process each time. The network administrator can see the devices connected to the APs at all times. Which of the following steps will MOST likely determine the cause of the issue?",
     type: "single",
     choices: [
@@ -3807,7 +3732,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0210",
+    id: "pdf-0206",
     question: "An attacker is attempting to find the password to a network by inputting common words and phrases in plaintext to the password prompt. Which of the following attack types BEST describes this action?",
     type: "single",
     choices: [
@@ -3825,7 +3750,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0211",
+    id: "pdf-0207",
     question: "Which of the following DNS records works as an alias to another record?",
     type: "single",
     choices: [
@@ -3837,13 +3762,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "The DNS record that works as an alias to another record is called CNAME (Canonical Name). CNAME records are used to create an alias for a domain name that points to another domain name. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 2: The OSI Model and Networking Protocols, Objective 2.3: Given a scenario, implement and configure the appropriate addressing schema.",
+    explanation: "The DNS record that works as an alias to another record is called CNAME (Canonical Name). CNAME records are used to create an alias for a domain name that points to another domain name. References: CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 2: The OSI Model and Networking Protocols, Objective 2.3: Given a scenario, implement and configure the appropriate addressing schema.",
     topic: "3.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0212",
+    id: "pdf-0208",
     question: "A network administrator discovers that users in an adjacent building are connecting to the company’s guest wireless network to download inappropriate material. Which of the following can the administrator do to MOST easily mitigate this issue?",
     type: "single",
     choices: [
@@ -3861,7 +3786,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0213",
+    id: "pdf-0209",
     question: "The management team needs to ensure unnecessary modifications to the corporate network are not permitted and version control is maintained. Which of the following documents would BEST support this?",
     type: "single",
     choices: [
@@ -3873,31 +3798,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A change management policy is a document that outlines the procedures and guidelines for making changes to a network or system, including how changes are approved, tested, and implemented. By following a change management policy, organizations can ensure that unnecessary modifications to the network are not permitted and version control is maintained. Network+ N10-008 Objectives: 1.6 Given a scenario, implement network configuration and change management best practices.",
+    explanation: "A change management policy is a document that outlines the procedures and guidelines for making changes to a network or system, including how changes are approved, tested, and implemented. By following a change management policy, organizations can ensure that unnecessary modifications to the network are not permitted and version control is maintained. References: Network+ N10-008 Objectives: 1.6 Given a scenario, implement network configuration and change management best practices.",
     topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0214",
-    question: "A technician is troubleshooting a wireless connectivity issue in a small office located in a high-rise building. Several APs are mounted in this office. The users Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) report that the network connections frequently disconnect and reconnect throughout the day. Which of the following is the MOST likely cause of this issue?",
-    type: "single",
-    choices: [
-      "The AP association time is set too low",
-      "EIRP needs to be boosted",
-      "Channel overlap is occurring",
-      "The RSSI is misreported"
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "Channel overlap is a common cause of wireless connectivity issues, especially in high-density environments where multiple APs are operating on the same or adjacent frequencies. Channel overlap can cause interference, signal degradation, and performance loss for wireless devices. The AP association time, EIRP, and RSSI are not likely to cause frequent disconnects and reconnects for wireless users.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0215",
+    id: "pdf-0210",
     question: "A network engineer performs the following tasks to increase server bandwidth: Connects two network cables from the server to a switch stack Configure LACP on the switchports Verifies the correct configurations on the switch interfaces Which of the following needs to be configured on the server?",
     type: "single",
     choices: [
@@ -3909,13 +3816,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "NIC teaming is a technique that combines two or more network interface cards (NICs) on a server into a single logical interface that can increase bandwidth, provide redundancy, and balance traffic. NIC teaming can be configured with different modes and algorithms depending on the desired outcome. Link Aggregation Control Protocol (LACP) is a protocol that enables NIC teaming by dynamically bundling multiple links between two devices into one logical link.",
-    topic: "1.2",
+    explanation: "NIC teaming is a technique that combines two or more network interface cards (NICs) on a server into a single logical interface that can increase bandwidth, provide redundancy, and balance traffic. NIC teaming can be configured with different modes and algorithms depending on the desired outcome. Link Aggregation Control Protocol (LACP) is a protocol that enables NIC teaming by dynamically bundling multiple links between two devices into one logical link. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://docs.microsoft.com/en-us/windowsserver/networking/technologies/nic-teaming/nic-teaming",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0216",
+    id: "pdf-0211",
     question: "Given the following information: Which of the following command-line tools would generate this output?",
     type: "single",
     choices: [
@@ -3927,32 +3834,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Tracert is a command-line tool that traces the route of a packet from a source to a destination and displays the number of hops and the round-trip time for each hop. The output shown in the question is an example of a tracert output, which shows five hops with their IP addresses and hostnames (if available) and three latency measurements for each hop in milliseconds.",
+    explanation: "Tracert is a command-line tool that traces the route of a packet from a source to a destination and displays the number of hops and the round-trip time for each hop. The output shown in the question is an example of a tracert output, which shows five hops with their IP addresses and hostnames (if available) and three latency measurements for each hop in milliseconds. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://www.lumen.com/help/enus/network/traceroute/understanding-the-traceroute-output.html",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0217",
-    question: "Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) A network administrator is configuring a load balancer for two systems. Which of the following must the administrator configure to ensure connectivity during a failover?",
-    type: "single",
-    choices: [
-      "VIP",
-      "NAT",
-      "APIPA",
-      "IPv6 tunneling",
-      "Broadcast IP"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "A virtual IP (VIP) address must be configured to ensure connectivity during a failover. A VIP address is a single IP address that is assigned to a group of servers or network devices. When one device fails, traffic is automatically rerouted to the remaining devices, and the VIP address is reassigned to the backup device, allowing clients to continue to access the service without interruption. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 6: Network Servers, p. 300",
-    topic: "2.1",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0218",
+    id: "pdf-0212",
     question: "A user tries to ping 192.168.1.100 from the command prompt on the 192.168.2.101 network but gets the following response: U.U.U.U. Which of the following needs to be configured for these networks to reach each other?",
     type: "single",
     choices: [
@@ -3964,17 +3852,17 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "A default gateway is a device that routes traffic from one network to another network, such as the Internet. A default gateway is usually configured on each host device to specify the IP address of the router that connects the host’s network to other networks. In this case, the user’s device and the destination device are on different networks (192.168.1.0/24 and 192.168.2.0/24), so the user needs to configure a default gateway on their device to reach the destination device.",
-    topic: "2.1",
+    explanation: "A default gateway is a device that routes traffic from one network to another network, such as the Internet. A default gateway is usually configured on each host device to specify the IP address of the router that connects the host’s network to other networks. In this case, the user’s device and the destination device are on different networks (192.168.1.0/24 and 192.168.2.0/24), so the user needs to configure a default gateway on their device to reach the destination device. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://www.techopedia.com/definition/25761/defaultgateway",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0219",
+    id: "pdf-0213",
     question: "A network engineer is investigating reports of poor network performance. Upon reviewing a report, the engineer finds that jitter at the office is greater than 10ms on the only WAN connection available. Which of the following would be MOST affected by this statistic?",
     type: "single",
     choices: [
-      "A VoIP sales call with a customer  Guaranteed success with Our exam guides  visit - https://www.certshared.com  \fCertshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As)",
+      "A VoIP sales call with a customer",
       "An in-office video call with a coworker",
       "Routing table from the ISP",
       "Firewall CPU processing time"
@@ -3982,13 +3870,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A VoIP sales call with a customer would be most affected by jitter greater than 10ms on the WAN connection. Jitter is the variation in delay of packets arriving at the destination. It can cause choppy or distorted audio quality for VoIP applications, especially over WAN links that have limited bandwidth and high latency. The recommended jitter for VoIP is less than 10ms.",
+    explanation: "A VoIP sales call with a customer would be most affected by jitter greater than 10ms on the WAN connection. Jitter is the variation in delay of packets arriving at the destination. It can cause choppy or distorted audio quality for VoIP applications, especially over WAN links that have limited bandwidth and high latency. The recommended jitter for VoIP is less than 10ms. References: https://www.voip-info.org/voip-jitter/",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0220",
+    id: "pdf-0214",
     question: "A network engineer is investigating reports of poor network performance. Upon reviewing a device configuration, the engineer finds that duplex settings are mismatched on both ends. Which of the following would be the MOST likely result of this finding?",
     type: "single",
     choices: [
@@ -4006,7 +3894,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0221",
+    id: "pdf-0215",
     question: "Within the realm of network security, Zero Trust:",
     type: "single",
     choices: [
@@ -4018,13 +3906,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Zero Trust is a security framework that requires all users, whether in or outside the organization’s network, to be authenticated, authorized, and continuously validated for security configuration and posture before being granted or keeping access to applications and data. Zero Trust prevents attackers from moving laterally through a system by applying granular policies and controls based on the principle of least privilege and by segmenting and encrypting data flows across the network.",
-    topic: "4.2",
+    explanation: "Zero Trust is a security framework that requires all users, whether in or outside the organization’s network, to be authenticated, authorized, and continuously validated for security configuration and posture before being granted or keeping access to applications and data. Zero Trust prevents attackers from moving laterally through a system by applying granular policies and controls based on the principle of least privilege and by segmenting and encrypting data flows across the network. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://www.crowdstrike.com/cybersecurity-101/zero-trust-security/",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0222",
+    id: "pdf-0216",
     question: "A network device is configured to send critical events to a syslog server; however, the following alerts are not being received: Severity 5 LINK-UPDOWN: Interface 1/1, changed state to down Severity 5 LINK-UPDOWN: Interface 1/3, changed state to down Which of the following describes the reason why the events are not being received?",
     type: "single",
     choices: [
@@ -4042,7 +3930,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0223",
+    id: "pdf-0217",
     question: "Which of the following is the physical topology for an Ethernet LAN?",
     type: "single",
     choices: [
@@ -4054,49 +3942,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "In a star topology, all devices on a network connect to a central hub or switch, which acts as a common connection point. Ethernet LANs typically use a star topology, with each device connected to a central switch. Network+ N10-008 Objectives: 2.2 Explain common logical network topologies and their characteristics.",
+    explanation: "In a star topology, all devices on a network connect to a central hub or switch, which acts as a common connection point. Ethernet LANs typically use a star topology, with each device connected to a central switch. References: Network+ N10-008 Objectives: 2.2 Explain common logical network topologies and their characteristics.",
     topic: "1.6",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0224",
-    question: "Which of the following factors should be considered when evaluating a firewall to protect a datacenter’s east-west traffic?",
-    type: "single",
-    choices: [
-      "Replication traffic between an on-premises server and a remote backup facility",
-      "Traffic between VMs running on different hosts",
-      "Concurrent connections generated by Internet DDoS attacks",
-      "VPN traffic from remote offices to the datacenter’s VMs"
-    ],
-    correctAnswers: [
-      1
-    ],
-    explanation: "When evaluating a firewall to protect a datacenter’s east-west traffic, it is important to consider traffic between VMs running on different hosts. This type of traffic is referred to as east-west traffic and is often protected by internal firewalls. By implementing firewalls, an organization can protect their internal network against threats such as lateral movement, which can be caused by attackers who have breached a perimeter firewall. References: Network+ Certification Study Guide, Chapter 5: Network Security",
-    topic: "1.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0225",
-    question: "Which of the following service models would MOST likely be used to replace on-premises servers with a cloud solution?",
-    type: "single",
-    choices: [
-      "PaaS",
-      "IaaS",
-      "SaaS",
-      "Disaster recovery as a Service (DRaaS)"
-    ],
-    correctAnswers: [
-      1
-    ],
-    explanation: "IaaS stands for Infrastructure as a Service, which is a cloud service model that provides virtualized computing resources over the Internet, such as servers, storage, networking, and operating systems. IaaS allows customers to replace their on-premises servers with cloud servers that can be scaled up or down on demand and pay only for what they use. PaaS stands for Platform as a Service, which provides customers with a cloud-based platform for developing, testing, and deploying applications without managing the underlying infrastructure. SaaS stands for Software as a Service, which provides customers with access to cloudbased software applications over the Internet without installing or maintaining them on their devices. Disaster recovery as a Service (DRaaS) is a type of cloud service that provides customers with backup and recovery solutions for their data and applications in case of a disaster.",
-    topic: "1.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0226",
+    id: "pdf-0218",
     question: "A network technician needs to ensure outside users are unable to telnet into any of the servers at the datacenter. Which of the following ports should be blocked when checking firewall configuration?",
     type: "single",
     choices: [
@@ -4109,13 +3961,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Port 23 should be blocked when checking firewall configuration to prevent outside users from telnetting into any of the servers at the datacenter. Port 23 is the default port for Telnet, which is an insecure protocol that allows remote access to servers and network devices. Telnet sends data in clear text, which can be easily intercepted and compromised by attackers. A more secure alternative is SSH, which uses port 22 and encrypts data.",
+    explanation: "Port 23 should be blocked when checking firewall configuration to prevent outside users from telnetting into any of the servers at the datacenter. Port 23 is the default port for Telnet, which is an insecure protocol that allows remote access to servers and network devices. Telnet sends data in clear text, which can be easily intercepted and compromised by attackers. A more secure alternative is SSH, which uses port 22 and encrypts data. References: https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0227",
+    id: "pdf-0219",
     question: "A network engineer is designing a new secure wireless network. The engineer has been given the following requirements: * 1 Must not use plaintext passwords * 2 Must be certificate based * 3. Must be vendor neutral Which of the following methods should the engineer select?",
     type: "single",
     choices: [
@@ -4127,13 +3979,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "EAP-TLS is the method that should be selected to meet the requirements for designing a new secure wireless network. EAP-TLS (Extensible Authentication Protocol - Transport Layer Security) is an authentication protocol that uses X.509 digital certificates for both clients and servers. It provides strong security and mutual authentication by using TLS encryption and public key cryptography. It does not use plaintext passwords or shared secrets that can be compromised or guessed. It is also an open standard that is vendor neutral and supported by most wireless devices1. 1 Guaranteed success with Our exam guides",
-    topic: "2.3",
+    explanation: "EAP-TLS is the method that should be selected to meet the requirements for designing a new secure wireless network. EAP-TLS (Extensible Authentication Protocol - Transport Layer Security) is an authentication protocol that uses X.509 digital certificates for both clients and servers. It provides strong security and mutual authentication by using TLS encryption and public key cryptography. It does not use plaintext passwords or shared secrets that can be compromised or guessed. It is also an open standard that is vendor neutral and supported by most wireless devices1. References: https://www.securew2.com/blog/what-is-eap-tls 1",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0228",
+    id: "pdf-0220",
     question: "A network technician is reviewing an upcoming project's requirements to implement laaS. Which of the following should the technician consider?",
     type: "single",
     choices: [
@@ -4145,13 +3997,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "IaaS stands for Infrastructure as a Service, which is a cloud computing model that provides virtualized computing resources such as servers, storage, and networking over the Internet. When implementing IaaS, the network technician should consider the server hardware requirements, such as CPU, RAM, disk space, and network bandwidth, that are needed to run the applications and services on the cloud. The other options are not relevant to IaaS, as they are either handled by the cloud provider or by the end-user.",
+    explanation: "IaaS stands for Infrastructure as a Service, which is a cloud computing model that provides virtualized computing resources such as servers, storage, and networking over the Internet. When implementing IaaS, the network technician should consider the server hardware requirements, such as CPU, RAM, disk space, and network bandwidth, that are needed to run the applications and services on the cloud. The other options are not relevant to IaaS, as they are either handled by the cloud provider or by the end-user. References: https://www.comptia.org/blog/what-is-iaas",
     topic: "1.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0229",
+    id: "pdf-0221",
     question: "A network administrator is downloading a large patch that will be uploaded to several enterprise switches simultaneously during the day's upgrade cycle. Which of the following should the administrator do to help ensure the upgrade process will be less likely to cause problems with the switches?",
     type: "single",
     choices: [
@@ -4163,14 +4015,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The network administrator should confirm the patch’s MD5 hash prior to the upgrade to help ensure the upgrade process will be less likely to cause problems with the switches. MD5 (Message Digest 5) is a cryptographic hash function that produces a 128-bit hash value for any given input. It can be used to verify the integrity and authenticity of a file by comparing its hash value with a known or expected value. If the hash values match, it means that the file has not been corrupted or tampered with during transmission or storage. If the hash values do not match, it means that the file may be damaged or malicious and should not be used for the upgrade.",
-    topic: "1.2",
+    explanation: "The network administrator should confirm the patch’s MD5 hash prior to the upgrade to help ensure the upgrade process will be less likely to cause problems with the switches. MD5 (Message Digest 5) is a cryptographic hash function that produces a 128-bit hash value for any given input. It can be used to verify the integrity and authenticity of a file by comparing its hash value with a known or expected value. If the hash values match, it means that the file has not been corrupted or tampered with during transmission or storage. If the hash values do not match, it means that the file may be damaged or malicious and should not be used for the upgrade. References: https://www.cisco.com/c/en/us/support/docs/security-vpn/secure-shell-ssh/15292-scp.html",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0230",
-    question: "Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) A user is having difficulty with video conferencing and is looking for assistance. Which of the following would BEST improve performance?",
+    id: "pdf-0222",
+    question: "A user is having difficulty with video conferencing and is looking for assistance. Which of the following would BEST improve performance?",
     type: "single",
     choices: [
       "Packet shaping",
@@ -4182,66 +4034,12 @@ export const pdfQuestions: Question[] = [
       1
     ],
     explanation: "Quality of service (QoS) is a mechanism that prioritizes network traffic based on different criteria, such as application type, source and destination address, port number, etc., and allocates bandwidth and resources accordingly. QoS would best improve performance for video conferencing, as it would ensure that video traffic gets higher priority and lower latency than other types of traffic on the network. Packet shaping is a technique that controls the rate or volume of network traffic by delaying or dropping packets that exceed certain thresholds or violate certain policies, which may not improve performance for video conferencing if it causes packet loss or jitter. Port mirroring is a technique that copies traffic from one port to another port on a switch for monitoring or analysis purposes, which does not improve performance for video conferencing at all. Load balancing is a technique that distributes network traffic across multiple servers or devices for improved availability and scalability, which does not",
-    topic: "1.4",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0231",
-    question: "A technician is implementing a new wireless network to serve guests at a local office. The network needs to provide Internet access but disallow associated stations from communicating with each other. Which of the following would BEST accomplish this requirement?",
-    type: "single",
-    choices: [
-      "Wireless client isolation",
-      "Port security",
-      "Device geofencing",
-      "DHCP snooping"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "Wireless client isolation is a feature on wireless routers that limits the connectivity between wireless devices connected to the same network. It prevents them from accessing resources on other wireless or wired devices, as a security measure to reduce attacks and threats. This feature can be useful for guest and BYOD SSIDs, but it can also be disabled on the router’s settings.",
-    topic: "2.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0232",
-    question: "Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) A network technician has multimode fiber optic cable available in an existing IDF. Which of the following Ethernet standards should the technician use to connect the network switch to the existing fiber?",
-    type: "single",
-    choices: [
-      "10GBaseT",
-      "1000BaseT",
-      "1000BaseSX",
-      "1000BaseLX"
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "1000BaseSX is an Ethernet standard that should be used to connect the network switch to the existing multimode fiber optic cable. 1000BaseSX is a Gigabit Ethernet standard that uses short-wavelength laser (850 nm) over multimode fiber optic cable. It can support distances up to 550 meters depending on the cable type and quality. It is suitable for short-range network segments such as campus or building backbone networks.",
-    topic: "1.5",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0233",
-    question: "A user reports a weak signal when walking 20ft (61 m) away from the WAP in one direction, but a strong signal when walking 20ft in the opposite direction The technician has reviewed the configuration and confirmed the channel type is correct There is no jitter or latency on the connection Which of the following would be the MOST likely cause of the issue?",
-    type: "single",
-    choices: [
-      "Antenna type",
-      "Power levels",
-      "Frequency",
-      "Encryption type"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "The antenna type affects the signal strength and coverage of a WAP. Different types of antennas have different radiation patterns and gain, which determine how far and wide the signal can reach. If the user experiences a weak signal in one direction but a strong signal in the opposite direction, it could mean that the antenna type is not suitable for the desired coverage area. The technician should consider changing the antenna type to one that has a more balanced or directional radiation pattern.",
-    topic: "2.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0234",
+    id: "pdf-0223",
     question: "A Chief Information Officer (CIO) wants to improve the availability of a company's SQL database Which of the following technologies should be utilized to achieve maximum availability?",
     type: "single",
     choices: [
@@ -4253,31 +4051,31 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Clustering is a technique that involves grouping multiple servers or instances together to provide high availability and fault tolerance for a database. Clustering can help improve the availability of a SQL database by allowing automatic failover and load balancing between the cluster nodes. If one node fails or becomes overloaded, another node can take over the database operations without disrupting the service.",
-    topic: "4.1",
+    explanation: "Clustering is a technique that involves grouping multiple servers or instances together to provide high availability and fault tolerance for a database. Clustering can help improve the availability of a SQL database by allowing automatic failover and load balancing between the cluster nodes. If one node fails or becomes overloaded, another node can take over the database operations without disrupting the service. References: https://www.educba.com/sql-cluster/",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0235",
+    id: "pdf-0224",
     question: "A local firm has hired a consulting company to clean up its IT infrastructure. The consulting company notices remote printing is accomplished by port forwarding via publicly accessible IPs through the firm's firewall Which of the following would be the MOST appropriate way to enable secure remote printing?",
     type: "single",
     choices: [
       "SSH",
       "VPN",
-      "Telnet Guaranteed success with Our exam guides  visit - https://www.certshared.com  \fCertshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As)",
+      "Telnet",
       "SSL"
     ],
     correctAnswers: [
       1
     ],
-    explanation: "VPN (Virtual Private Network) is the most appropriate way to enable secure remote printing. VPN is a technology that creates a secure and encrypted tunnel over a public network such as the Internet. It allows remote users or sites to access a private network as if they were directly connected to it. VPN can be used for various purposes such as accessing corporate resources, bypassing geo-restrictions, or enhancing privacy and security. VPN can also be used for remote printing by allowing users to connect to a printer on the private network and send print jobs securely over the VPN tunnel.",
+    explanation: "VPN (Virtual Private Network) is the most appropriate way to enable secure remote printing. VPN is a technology that creates a secure and encrypted tunnel over a public network such as the Internet. It allows remote users or sites to access a private network as if they were directly connected to it. VPN can be used for various purposes such as accessing corporate resources, bypassing geo-restrictions, or enhancing privacy and security. VPN can also be used for remote printing by allowing users to connect to a printer on the private network and send print jobs securely over the VPN tunnel. References: https://www.cisco.com/c/en/us/support/docs/security-vpn/ipsec-negotiation-ike-protocols/14106-how-vpn-work",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0236",
+    id: "pdf-0225",
     question: "A network field technician is installing and configuring a secure wireless network. The technician performs a site survey. Which of the following documents would MOST likely be created as a result of the site survey?",
     type: "single",
     choices: [
@@ -4289,13 +4087,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "A heat map would most likely be created as a result of the site survey. A heat map is a graphical representation of the wireless signal strength and coverage in a given area. It can show the location of APs, antennas, walls, obstacles, interference sources, and dead zones. It can help with planning, optimizing, and troubleshooting wireless networks.",
+    explanation: "A heat map would most likely be created as a result of the site survey. A heat map is a graphical representation of the wireless signal strength and coverage in a given area. It can show the location of APs, antennas, walls, obstacles, interference sources, and dead zones. It can help with planning, optimizing, and troubleshooting wireless networks. References: https://www.netspotapp.com/what-is-a-wifi-heatmap.html",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0237",
+    id: "pdf-0226",
     question: "A network administrator wants to improve the security of the management console on the company's switches and ensure configuration changes made can be correlated to the administrator who conformed them Which of the following should the network administrator implement?",
     type: "single",
     choices: [
@@ -4307,32 +4105,32 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "TACACS+ is a protocol that provides centralized authentication, authorization, and accounting (AAA) for network devices and users. TACACS+ can help improve the security of the management console on the company’s switches by verifying the identity and credentials of the administrators, enforcing granular access policies and permissions, and logging the configuration changes made by each administrator. This way, the network administrator can ensure only authorized and authenticated users can access and modify the switch settings, and also track and correlate the changes made by each user.",
+    explanation: "TACACS+ is a protocol that provides centralized authentication, authorization, and accounting (AAA) for network devices and users. TACACS+ can help improve the security of the management console on the company’s switches by verifying the identity and credentials of the administrators, enforcing granular access policies and permissions, and logging the configuration changes made by each administrator. This way, the network administrator can ensure only authorized and authenticated users can access and modify the switch settings, and also track and correlate the changes made by each user. References: https://www.comptia.org/blog/what-is-tacacs",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0238",
+    id: "pdf-0227",
     question: "A firewall administrator is implementing a rule that directs HTTP traffic to an internal server listening on a non-standard socket Which of the following types of rules is the administrator implementing?",
     type: "single",
     choices: [
       "NAT",
       "PAT",
       "STP",
-      "SNAT Guaranteed success with Our exam guides  visit - https://www.certshared.com  \fCertshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As)",
+      "SNAT",
       "ARP"
     ],
     correctAnswers: [
       1
     ],
-    explanation: "The firewall administrator is implementing a PAT (Port Address Translation) rule that directs HTTP traffic to an internal server listening on a non-standard socket. PAT is a type of NAT (Network Address Translation) that allows multiple devices to share a single public IP address by using different port numbers. PAT can also be used to redirect traffic from one port to another port on the same or different IP address. This can be useful for security or load balancing purposes. For example, a firewall administrator can configure a PAT rule that redirects HTTP traffic (port 80) from the public IP address of the firewall to an internal server that listens on a non-standard port (such as 8080) on its private IP address.",
+    explanation: "The firewall administrator is implementing a PAT (Port Address Translation) rule that directs HTTP traffic to an internal server listening on a non-standard socket. PAT is a type of NAT (Network Address Translation) that allows multiple devices to share a single public IP address by using different port numbers. PAT can also be used to redirect traffic from one port to another port on the same or different IP address. This can be useful for security or load balancing purposes. For example, a firewall administrator can configure a PAT rule that redirects HTTP traffic (port 80) from the public IP address of the firewall to an internal server that listens on a non-standard port (such as 8080) on its private IP address. References: https://www.cisco.com/c/en/us/support/docs/ip/network-address-translationnat/13772-12.html",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0239",
+    id: "pdf-0228",
     question: "Which of the following technologies allows traffic to be sent through two different ISPs to increase performance?",
     type: "single",
     choices: [
@@ -4344,13 +4142,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Load balancing is a technology that allows traffic to be sent through two different ISPs to increase performance. Load balancing is a process of distributing network traffic across multiple servers or links to optimize resource utilization, throughput, latency, and reliability. Load balancing can be implemented at different layers of the OSI model, such as layer 4 (transport) or layer 7 (application). Load balancing can also be used for outbound traffic by using multiple ISPs and routing protocols such as BGP (Border Gateway Protocol) to select the best path for each packet.",
+    explanation: "Load balancing is a technology that allows traffic to be sent through two different ISPs to increase performance. Load balancing is a process of distributing network traffic across multiple servers or links to optimize resource utilization, throughput, latency, and reliability. Load balancing can be implemented at different layers of the OSI model, such as layer 4 (transport) or layer 7 (application). Load balancing can also be used for outbound traffic by using multiple ISPs and routing protocols such as BGP (Border Gateway Protocol) to select the best path for each packet. References: https://www.cisco.com/c/en/us/products/collateral/ios-nx-os-software/border-gateway-protocol-bgp/prod_white_",
     topic: "1.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0240",
+    id: "pdf-0229",
     question: "A city has hired a new employee who needs to be able to work when traveling at home and at the municipal sourcing of a neighboring city that snares services. The employee is issued a laptop, and a technician needs to train the employee on the appropriate solutions for secure access to the network from all the possible locations On which of the following solutions would the technician MOST likely train the employee?",
     type: "single",
     choices: [
@@ -4362,13 +4160,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The technician would most likely train the employee on using site-to-site VPNs between the two city locations and client-to-site software on the employee’s laptop for all other remote access. A VPN (Virtual Private Network) is a technology that creates a secure and encrypted tunnel over a public network such as the Internet. It allows remote users or sites to access a private network as if they were directly connected to it. A site-to-site VPN connects two or more networks, such as branch offices or data centers, using a VPN gateway device at each site. A client-to-site VPN connects individual users, such as mobile workers or telecommuters, using a VPN client software on their devices. In this scenario, the employee needs to access the network from different locations, such as home, travel, or another city. Therefore, the technician would train the employee on how to use site-to-site VPNs to connect to the network from another city location that shares services, and how to use client-to-site software to connect to the network from home or travel locations.",
-    topic: "3.5",
+    explanation: "The technician would most likely train the employee on using site-to-site VPNs between the two city locations and client-to-site software on the employee’s laptop for all other remote access. A VPN (Virtual Private Network) is a technology that creates a secure and encrypted tunnel over a public network such as the Internet. It allows remote users or sites to access a private network as if they were directly connected to it. A site-to-site VPN connects two or more networks, such as branch offices or data centers, using a VPN gateway device at each site. A client-to-site VPN connects individual users, such as mobile workers or telecommuters, using a VPN client software on their devices. In this scenario, the employee needs to access the network from different locations, such as home, travel, or another city. Therefore, the technician would train the employee on how to use site-to-site VPNs to connect to the network from another city location that shares services, and how to use client-to-site software to connect to the network from home or travel locations. References: https://www.cisco.com/c/en/us/support/docs/securityvpn/ipsec-negotiation-ike-protocols/14106-how-vpn-work",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0241",
+    id: "pdf-0230",
     question: "A network administrator is setting up several loT devices on a new VLAN and wants to accomplish the following * 1. Reduce manual configuration on each system * 2. Assign a specific IP address to each system * 3. Allow devices to move to different switchports on the same VLAN Which of the following should the network administrator do to accomplish these requirements?",
     type: "single",
     choices: [
@@ -4380,13 +4178,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A reservation is a feature of DHCP that assigns a specific IP address to a device based on its MAC address. This way, the device will always receive the same IP address from the DHCP server, regardless of its location or connection time. A network administrator can set up a reservation for each loT device to accomplish the requirements of reducing manual configuration, assigning a specific IP address, and allowing devices to move to different switchports on the same VLAN.",
+    explanation: "A reservation is a feature of DHCP that assigns a specific IP address to a device based on its MAC address. This way, the device will always receive the same IP address from the DHCP server, regardless of its location or connection time. A network administrator can set up a reservation for each loT device to accomplish the requirements of reducing manual configuration, assigning a specific IP address, and allowing devices to move to different switchports on the same VLAN. References: https://www.comptia.org/blog/what-is-dhcp",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0242",
+    id: "pdf-0231",
     question: "A network technician needs to ensure the company's external mail server can pass reverse lookup checks. Which of the following records would the technician MOST likely configure? (Choose Correct option and give explanation directly from CompTIA Network+ Study guide or documents)",
     type: "single",
     choices: [
@@ -4404,7 +4202,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0243",
+    id: "pdf-0232",
     question: "An administrator is investigating reports of network slowness in a building. While looking at the uplink interface statistics In the switch's CLI, the administrator discovers the uplink Is at 100% utilization However, the administrator is unsure how to Identify what traffic is causing the saturation. Which of the following tools should the administrator utilize to identify the source and destination addresses of the traffic?",
     type: "single",
     choices: [
@@ -4416,13 +4214,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Guaranteed success with Our exam guides",
-    topic: "1.4",
+    explanation: "To identify the source and destination addresses of the traffic causing network saturation, the network administrator should use a network protocol analyzer that supports the NetFlow protocol. NetFlow is a network protocol that collects IP traffic information as it enters or exits an interface and sends it to a NetFlow collector for analysis. This data includes the source and destination addresses of the traffic, the ports used, and the number of bytes and packets transferred. Therefore, the correct answer is option D, NetFlow. Reference: CompTIA Network+ Study Guide, Exam N10-007, Fourth Edition, by Todd Lammle (Chapter 6: Network Devices)",
+    topic: "3.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0244",
+    id: "pdf-0233",
     question: "A technician manages a DHCP scope but needs to allocate a portion of the scope’s subnet for statically assigned devices. Which of the following DHCP concepts would be BEST to use to prevent IP address conflicts?",
     type: "single",
     choices: [
@@ -4440,7 +4238,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0245",
+    id: "pdf-0234",
     question: "A technician is investigating an issue with connectivity at customer's location. The technician confirms that users can access resources locally but not over the internet The technician theorizes that the local router has failed and investigates further. The technician's testing results show that the route is functional: however, users still are unable to reach resources on the internal. Which of the following describes what the technician should do NEXT?",
     type: "single",
     choices: [
@@ -4458,7 +4256,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0246",
+    id: "pdf-0235",
     question: "A network administrator notices excessive wireless traffic occurring on an access point after normal business hours. The access point is located on an exterior wall. Which of the following should the administrator do to limit wireless access outside the building?",
     type: "single",
     choices: [
@@ -4476,7 +4274,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0247",
+    id: "pdf-0236",
     question: "A network technician needs to ensure that all files on a company's network can be moved in a safe and protected manner without interception from someone who is not the intended recipient. Which of the following would allow the network technician to meet these requirements?",
     type: "single",
     choices: [
@@ -4494,7 +4292,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0248",
+    id: "pdf-0237",
     question: "Which of the following provides guidance to an employee about restricting non-business access to the company's videoconferencing solution?",
     type: "single",
     choices: [
@@ -4512,7 +4310,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0249",
+    id: "pdf-0238",
     question: "A security vendor needs to add a note to the DNS to validate the ownership of a company domain before services begin. Which of the following records did the security company MOST likely ask the company to configure?",
     type: "single",
     choices: [
@@ -4530,43 +4328,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0250",
-    question: "Which of the following would be BEST to install to find and block any malicious users within a network? Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As)",
-    type: "single",
-    choices: [
-      "IDS",
-      "IPS",
-      "SCADA",
-      "ICS"
-    ],
-    correctAnswers: [
-      1
-    ],
-    explanation: "IPS takes action itself to block the attempted intrusion or otherwise remediate the incident. IDS is designed to only provide an alert about a potential incident, which enables a security operations center (SOC) analyst to investigate the event and determine whether it requires further action.",
-    topic: "1.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0251",
-    question: "Which of the following devices Is used to configure and centrally manage access points Installed at different locations?",
-    type: "single",
-    choices: [
-      "Wireless controller",
-      "Load balancer",
-      "Proxy server",
-      "VPN concentrator"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "Access points (APs) can be configured and centrally managed using a wireless LAN controller (WLC). A WLC is a device that connects to multiple APs and provides centralized management and control of those APs. The WLC can be used to configure settings such as wireless network parameters, security settings, and quality of service (QoS) policies. Additionally, the WLC can be used to monitor the status of connected APs, track client connections, and gather statistics on network usage. Some vendors such as Cisco, Aruba, Ruckus, etc. provide wireless LAN controllers as part of their wireless networking solutions.",
-    topic: "1.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0252",
+    id: "pdf-0239",
     question: "Several end users viewing a training video report seeing pixelated images while watching. A network administrator reviews the core switch and is unable to find an immediate cause. Which of the following BEST explains what is occurring?",
     type: "single",
     choices: [
@@ -4584,25 +4346,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0253",
-    question: "Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) Due to a surge in business, a company is onboarding an unusually high number of salespeople. The salespeople are assigned desktops that are wired to the network. The last few salespeople to be onboarded are able to access corporate materials on the network but not sales-specific resources. Which of the following is MOST likely the cause?",
-    type: "single",
-    choices: [
-      "The switch was configured with port security.",
-      "Newly added machines are running into DHCP conflicts.",
-      "The IPS was not configured to recognize the new users.",
-      "Recently added users were assigned to the wrong VLAN"
-    ],
-    correctAnswers: [
-      3
-    ],
-    explanation: "No explanation provided.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0254",
+    id: "pdf-0240",
     question: "During a risk assessment which of the following should be considered when planning to mitigate high CPU utilization of a firewall?",
     type: "single",
     choices: [
@@ -4620,7 +4364,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0255",
+    id: "pdf-0241",
     question: "A technician wants to monitor and provide traffic segmentation across the network. The technician would like to assign each department a specific identifier. Which of the following will the technician MOST likely use?",
     type: "single",
     choices: [
@@ -4638,7 +4382,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0256",
+    id: "pdf-0242",
     question: "A network administrator would like to purchase a device that provides access ports to endpoints and has the ability to route between networks. Which of the following would be BEST for the administrator to purchase?",
     type: "single",
     choices: [
@@ -4656,7 +4400,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0257",
+    id: "pdf-0243",
     question: "An administrator would like to create a fault-tolerant ring between three switches within a Layer 2 network. Which of the following Ethernet features should the administrator employ?",
     type: "single",
     choices: [
@@ -4674,8 +4418,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0258",
-    question: "An administrator is setting up a multicast server on a network, but the firewall seems to be dropping the traffic. After logging in to the device, me administrator sees me following entries: Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) Which of the following firewall rules is MOST likely causing the issue?",
+    id: "pdf-0244",
+    question: "An administrator is setting up a multicast server on a network, but the firewall seems to be dropping the traffic. After logging in to the device, me administrator sees me following entries: Which of the following firewall rules is MOST likely causing the issue?",
     type: "single",
     choices: [
       "Rule 1",
@@ -4687,12 +4431,12 @@ export const pdfQuestions: Question[] = [
       0
     ],
     explanation: "No explanation provided.",
-    topic: "1.4",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0259",
+    id: "pdf-0245",
     question: "Due to concerns around single points of failure, a company decided to add an additional WAN to the network. The company added a second MPLS vendor to the current MPLS WAN and deployed an additional WAN router at each site. Both MPLS providers use OSPF on the WAN network, and EIGRP is run internally. The first site to go live with the new WAN is successful, but when the second site is activated significant network issues occur. Which of the following is the MOST likely cause for the WAN instability?",
     type: "single",
     choices: [
@@ -4710,7 +4454,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0260",
+    id: "pdf-0246",
     question: "A network is secured and is only accessible via TLS and IPSec VPNs. Which of the following would need to be present to allow a user to access network resources on a laptop without logging in to the VPN application?",
     type: "single",
     choices: [
@@ -4728,7 +4472,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0261",
+    id: "pdf-0247",
     question: "A company is opening a new building on the other side of its campus. The distance from the closest building to the new building is 1,804ft (550m). The company needs to connect the networking equipment in the new building to the Other buildings on the campus without using a repeater. Which Of the following transceivers should the company use?",
     type: "single",
     choices: [
@@ -4746,7 +4490,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0262",
+    id: "pdf-0248",
     question: "Which of the following bandwidth management techniques uses buffers al the client side to prevent TCP retransmissions from occurring when the ISP starts to drop packets of specific types that exceed the agreed traffic rate?",
     type: "single",
     choices: [
@@ -4764,8 +4508,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0263",
-    question: "Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) A company wants to add a local redundant data center to its network in case of failure at its primary location. Which of the following would give the LEAST amount of redundancy for the company's network?",
+    id: "pdf-0249",
+    question: "A company wants to add a local redundant data center to its network in case of failure at its primary location. Which of the following would give the LEAST amount of redundancy for the company's network?",
     type: "single",
     choices: [
       "Cold site",
@@ -4782,7 +4526,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0264",
+    id: "pdf-0250",
     question: "An IT technician successfully connects to the corporate wireless network at a hank. While performing some tests, the technician observes that the physical address of the DHCp server has changed even though the network connection has not been lost. Which of the following would BEST explain this change?",
     type: "single",
     choices: [
@@ -4800,7 +4544,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0265",
+    id: "pdf-0251",
     question: "A network technician is attempting to increase throughput by configuring link port aggregation between a Gigabit Ethernet distribution switch and a Fast Ethernet access switch. Which of the following is the BEST choice concerning speed and duplex for all interfaces that are participating in the link aggregation?",
     type: "single",
     choices: [
@@ -4818,8 +4562,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0266",
-    question: "Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) The Chief Executive Officer of a company wants to ensure business operations are not disrupted in the event of a disaster. The solution must have fully redundant equipment, real-time synchronization, and zero data loss. Which Of the following should be prepared?",
+    id: "pdf-0252",
+    question: "The Chief Executive Officer of a company wants to ensure business operations are not disrupted in the event of a disaster. The solution must have fully redundant equipment, real-time synchronization, and zero data loss. Which Of the following should be prepared?",
     type: "single",
     choices: [
       "Cloud site",
@@ -4836,7 +4580,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0267",
+    id: "pdf-0253",
     question: "A network technician is working at a new office location and needs to connect one laptop to another to transfer files. The laptops are newer models and do not have Ethernet ports. Access points are not available either. Which Of the following types Of wireless network SSIDs does the network technician need to configure to be able to connect the laptops together?",
     type: "single",
     choices: [
@@ -4854,7 +4598,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0268",
+    id: "pdf-0254",
     question: "A network technician is having issues connecting an loT sensor to the internet The WLAN settings were enabled via a custom command line, and a proper IP address assignment was received on the wireless interlace. However, when trying to connect to the internet, only HTTP redirections are being received when data Is requested. Which of the following will point to the root cause of the Issue?",
     type: "single",
     choices: [
@@ -4872,8 +4616,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0269",
-    question: "An international company is transferring its IT assets including a number of WAPs from the United States to an office in Europe for deployment. Which of the Guaranteed success with Our exam guides visit - https://www.certshared.com Certshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As) following considerations should the company research before Implementing the wireless hardware?",
+    id: "pdf-0255",
+    question: "An international company is transferring its IT assets including a number of WAPs from the United States to an office in Europe for deployment. Which of the following considerations should the company research before Implementing the wireless hardware?",
     type: "single",
     choices: [
       "WPA2 cipher",
@@ -4885,12 +4629,12 @@ export const pdfQuestions: Question[] = [
       1
     ],
     explanation: "When transferring IT assets, including wireless access points (WAPs), from one country to another, it's important to research the regulatory impacts of the move. Different countries have different regulations and compliance requirements for wireless devices, such as frequency bands, power levels, and encryption standards. Failing to comply with these regulations can result in fines or other penalties.",
-    topic: "1.4",
+    topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0270",
+    id: "pdf-0256",
     question: "While waking from the parking lot lo an access-controlled door an employee sees an authorized user open the door. Then the employee notices that another person catches the door before It closes and goes inside Which of the following attacks Is taking place?",
     type: "single",
     choices: [
@@ -4902,13 +4646,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The difference between piggybacking and tailgaiting is that with piggybacking, the person is willfully and intentionally letting you in. In this particular case, the person caught the door before it closed, so it is tailgating. Tailgating is a physical security attack that occurs when an unauthorized person follows an authorized person through a secured door or gate without their knowledge or consent. Tailgating can allow an attacker to bypass access control mechanisms and gain entry to restricted areas or resources. Tailgating can also pose a safety risk for the authorized person and other occupants of the facility. Piggybacking is a physical security attack that occurs when an unauthorized person follows an authorized person through a secured door or gate with their knowledge or consent. Piggybacking can also allow an attacker to bypass access control mechanisms and gain entry to restricted areas or resources. Piggybacking can also violate security policies and compromise the accountability of the authorized person. Shoulder surfing is a physical security attack that occurs when an unauthorized person observes or records an authorized person’s confidential information, such as passwords, PINs, or credit card numbers. Shoulder surfing can allow an attacker to steal credentials and access sensitive data or systems. Shoulder surfing can also violate privacy and confidentiality rights of the authorized person. Phishing is a cyber security attack that occurs when an unauthorized person sends fraudulent emails or messages that appear to come from legitimate sources, such as banks, companies, or government agencies. Phishing can trick recipients into clicking on malicious links, opening malicious attachments, or providing personal or financial information. Phishing can allow an attacker to install malware, steal credentials, or perform identity theft. Phishing does not involve physical Guaranteed success with Our exam guides",
+    explanation: "The difference between piggybacking and tailgaiting is that with piggybacking, the person is willfully and intentionally letting you in. In this particular case, the person caught the door before it closed, so it is tailgating. Tailgating is a physical security attack that occurs when an unauthorized person follows an authorized person through a secured door or gate without their knowledge or consent. Tailgating can allow an attacker to bypass access control mechanisms and gain entry to restricted areas or resources. Tailgating can also pose a safety risk for the authorized person and other occupants of the facility. Piggybacking is a physical security attack that occurs when an unauthorized person follows an authorized person through a secured door or gate with their knowledge or consent. Piggybacking can also allow an attacker to bypass access control mechanisms and gain entry to restricted areas or resources. Piggybacking can also violate security policies and compromise the accountability of the authorized person. Shoulder surfing is a physical security attack that occurs when an unauthorized person observes or records an authorized person’s confidential information, such as passwords, PINs, or credit card numbers. Shoulder surfing can allow an attacker to steal credentials and access sensitive data or systems. Shoulder surfing can also violate privacy and confidentiality rights of the authorized person. Phishing is a cyber security attack that occurs when an unauthorized person sends fraudulent emails or messages that appear to come from legitimate sources, such as banks, companies, or government agencies. Phishing can trick recipients into clicking on malicious links, opening malicious attachments, or providing personal or financial information. Phishing can allow an attacker to install malware, steal credentials, or perform identity theft. Phishing does not involve physical access to secured doors or gates.",
     topic: "4.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0271",
+    id: "pdf-0257",
     question: "An engineer needs to restrict the database servers that are in the same subnet from communicating with each other. The database servers will still need to communicate with the application servers in a different subnet. In some cases, the database servers will be clustered, and the servers will need to communicate with other cluster members. Which of the following technologies will be BEST to use to implement this filtering without creating rules?",
     type: "single",
     choices: [
@@ -4926,7 +4670,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0272",
+    id: "pdf-0258",
     question: "Which of the following is most likely to have the HIGHEST latency while being the most accessible?",
     type: "single",
     choices: [
@@ -4944,43 +4688,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0273",
-    question: "An AP uses a 98ft (30m) Cat 6 cable to connect to an access switch. The cable is wired through a duct close to a three-phase motor installation. Anytime the threephase is turned on, all users connected to the switch experience high latency on the network. Which Of the following is MOST likely the cause Of the issue?",
-    type: "single",
-    choices: [
-      "Interference",
-      "Attenuation",
-      "Open circuit",
-      "Short circuit"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "Interference is a phenomenon that occurs when unwanted signals or noise affect the transmission or reception of data signals on a network. Interference can cause network issues such as high latency, low throughput, packet loss, or errors. Interference can be caused by various sources, such as electromagnetic fields, radio waves, power lines, or electrical devices. In this scenario, the three-phase motor installation is a source of interference that affects the Cat 6 cable that connects the AP to the access switch. The cable is wired through a duct close to the motor installation, which exposes it to the electromagnetic fields generated by the motor. Anytime the motor is turned on, the interference causes high latency for all users connected to the switch.",
-    topic: "5.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0274",
+    id: "pdf-0259",
     question: "A network administrator is implementing process changes based on recommendations following a recent penetration test. The testers used a method to gain access to the network that involved exploiting a publicly available and fixed remote code execution vulnerability in the VPN appliance. Which of the following should the administrator do to BEST prevent this from happening again?",
     type: "single",
     choices: [
       "Change default passwords on internet-facing hardware.",
       "Implement robust ACLs with explicit deny-all entries.",
       "Create private VLANs for management plane traffic.",
-      "Routinely upgrade all network equipment firmware.  Guaranteed success with Our exam guides  visit - https://www.certshared.com  \fCertshared now are offering 100% pass ensure N10-009 dumps! https://www.certshared.com/exam/N10-009/ (111 Q&As)"
+      "Routinely upgrade all network equipment firmware."
     ],
     correctAnswers: [
       3
     ],
-    explanation: "Firmware is the software that runs on network equipment such as routers, switches, and VPN appliances. Firmware updates often contain bug fixes, security patches, and performance improvements that can prevent or mitigate vulnerabilities and attacks. By routinely upgrading all network equipment firmware, a network administrator can ensure that the network devices are running the latest and most secure versions of firmware and avoid exploiting known and fixed remote code execution vulnerabilities in the VPN appliance. References: (page 462)",
+    explanation: "Firmware is the software that runs on network equipment such as routers, switches, and VPN appliances. Firmware updates often contain bug fixes, security patches, and performance improvements that can prevent or mitigate vulnerabilities and attacks. By routinely upgrading all network equipment firmware, a network administrator can ensure that the network devices are running the latest and most secure versions of firmware and avoid exploiting known and fixed remote code execution vulnerabilities in the VPN appliance. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 462)",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0275",
+    id: "pdf-0260",
     question: "A Wi-Fi network was recently deployed in a new, multilevel budding. Several issues are now being reported related to latency and drops in coverage. Which of the following is the FIRST step to troubleshoot the issues?",
     type: "single",
     choices: [
@@ -4998,12 +4724,12 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0276",
+    id: "pdf-0261",
     question: "A desktop support department has observed slow wireless speeds for a new line of laptops using the organization's standard image. No other devices have experienced the same issue. Which of the following should the network administrator recommend troubleshooting FIRST to resolve this issue?",
     type: "single",
     choices: [
       "Increasing wireless signal power",
-      "Installing a new WAP The Leader of IT Certification  visit - https://www.certleader.com  \f100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)",
+      "Installing a new WAP",
       "Changing the protocol associated to the SSID",
       "Updating the device wireless drivers"
     ],
@@ -5016,7 +4742,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0277",
+    id: "pdf-0262",
     question: "A network technician is planning a network scope. The web server needs to be within 12.31 69.1 to 12.31.69.29. Which of the following would meet this requirement?",
     type: "single",
     choices: [
@@ -5034,7 +4760,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0278",
+    id: "pdf-0263",
     question: "Which of the following should be used to manage outside cables that need to be routed to various multimode uplinks?",
     type: "single",
     choices: [
@@ -5053,7 +4779,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0279",
+    id: "pdf-0264",
     question: "A company, which is located in a coastal town, retrofitted an office building for a new data center. The underground fiber optics were brought in and connected to the switches in the basement network MDF. A server data center was built on the fifth floor with the two rooms vertically connected by fiber optics. Which of the following types of environmental sensors is MOST needed?",
     type: "single",
     choices: [
@@ -5065,103 +4791,49 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "A water sensor is a type of environmental sensor that detects the presence of water or moisture in an area. A water sensor is most needed in a network main distribution frame (MDF) that is located in a basement near underground fiber-optic cables. A network MDF is a central point where all the network connections converge and where network equipment such as switches and routers are located. If water leaks into the basement and damages the fiber-optic cables or the network equipment, it can cause network outages, performance degradation, or data loss. A water sensor can alert the network administrator of any water intrusion and help prevent or minimize the damage. (page 446)",
+    explanation: "A water sensor is a type of environmental sensor that detects the presence of water or moisture in an area. A water sensor is most needed in a network main distribution frame (MDF) that is located in a basement near underground fiber-optic cables. A network MDF is a central point where all the network connections converge and where network equipment such as switches and routers are located. If water leaks into the basement and damages the fiber-optic cables or the network equipment, it can cause network outages, performance degradation, or data loss. A water sensor can alert the network administrator of any water intrusion and help prevent or minimize the damage. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 446)",
     topic: "2.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0280",
-    question: "Which of the following is used to prioritize Internet usage per application and per user on the network?",
-    type: "single",
-    choices: [
-      "Bandwidth management",
-      "Load balance routing",
-      "Border Gateway Protocol",
-      "Administrative distance"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "Bandwidth management is used to prioritize Internet usage per application and per user on the network. This allows an organization to allocate network resources to mission-critical applications and users, while limiting the bandwidth available to non-business-critical applications. References: Network+ Certification Study Guide, Chapter 2: Network Operations",
-    topic: "5.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0281",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions) An attacker is attempting to find the password to a network by inputting common words and phrases in plaintext to the password prompt. Which of the following attack types BEST describes this action?",
-    type: "single",
-    choices: [
-      "Pass-the-hash attack",
-      "Rainbow table attack",
-      "Brute-force attack",
-      "Dictionary attack"
-    ],
-    correctAnswers: [
-      3
-    ],
-    explanation: "The attacker attempting to find the password to a network by inputting common words and phrases in plaintext to the password prompt is using a dictionary attack. References: CompTIA Network+ Certification Study Guide, Chapter 6: Network Attacks and Mitigation.",
-    topic: "4.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0282",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions) A technician is installing a new fiber connection to a network device in a datacenter. The connection from the device to the switch also traverses a patch panel connection. The chain of connections is in the following order: Device LC/LC patch cable Patch panel Cross-connect fiber cable Patch panel LC/LC patch cable Switch The connection is not working. The technician has changed both patch cables with known working patch cables. The device had been tested and was working properly before being installed. Which of the following is the MOST likely cause of the issue?",
-    type: "single",
-    choices: [
-      "TX/RX is reversed",
-      "An incorrect cable was used",
-      "The device failed during installation",
-      "Attenuation is occurring"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "The most likely cause of the issue where the fiber connection from a device to a switch is not working is that the TX/RX (transmit/receive) is reversed. When connecting fiber optic cables, it is important to ensure that the TX of one device is connected to the RX of the other device and vice versa. If the TX/RX is reversed, data cannot be transmitted successfully. CompTIA Network+ Certification Study Guide, Exam N10-007, Fourth Edition, Chapter 5: Network Operations, Objective 5.1: Given a scenario, use appropriate documentation and diagrams to manage the network.",
-    topic: "1.5",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0283",
+    id: "pdf-0265",
     question: "Several WIFI users are reporting the inability to connect to the network. WLAN users on the guest network are able to access all network resources without any performance issues. The following table summarizes the findings after a site survey of the area in question: Which of the following should a wireless technician do NEXT to troubleshoot this issue?",
     type: "single",
     choices: [
       "Reconfigure the channels to reduce overlap",
       "Replace the omni antennas with directional antennas",
       "Update the SSIDs on all the APs",
-      "Decrease power in AP 3 and AP 4  Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)"
+      "Decrease power in AP 3 and AP 4"
     ],
     correctAnswers: [
       0
     ],
-    explanation: "Based on the site survey table, we can see that AP 2, AP 3, and AP 4 are all broadcasting on the same channel, which can cause interference and affect performance. Therefore, the next step a wireless technician should take to troubleshoot this issue is to reconfigure the channels to reduce overlap. This will help to improve network performance and eliminate any interference. Network+ N10-007 Certification Exam Objectives, Objective 2.8: Given a scenario, troubleshoot common wireless problems and perform site surveys.",
+    explanation: "Based on the site survey table, we can see that AP 2, AP 3, and AP 4 are all broadcasting on the same channel, which can cause interference and affect performance. Therefore, the next step a wireless technician should take to troubleshoot this issue is to reconfigure the channels to reduce overlap. This will help to improve network performance and eliminate any interference. References: Network+ N10-007 Certification Exam Objectives, Objective 2.8: Given a scenario, troubleshoot common wireless problems and perform site surveys.",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0284",
+    id: "pdf-0266",
     question: "After the A record of a public website was updated, some visitors were unable to access the website. Which of the following should be adjusted to address the issue?",
     type: "single",
     choices: [
       "TTL",
       "MX",
-      "TXT  Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)",
+      "TXT",
       "SOA"
     ],
     correctAnswers: [
       0
     ],
-    explanation: "TTL (Time To Live) should be adjusted to address the issue of some visitors being unable to access the website after the A record was updated. TTL is a value that specifies how long a DNS record should be cached by DNS servers and clients before it expires and needs to be refreshed. If the TTL is too high, some DNS servers and clients may still use the old A record that points to the previous IP address of the website, resulting in connection failures. By lowering the TTL, the DNS servers and clients will update their cache more frequently and use the new A record that points to the current IP address of the website.",
+    explanation: "TTL (Time To Live) should be adjusted to address the issue of some visitors being unable to access the website after the A record was updated. TTL is a value that specifies how long a DNS record should be cached by DNS servers and clients before it expires and needs to be refreshed. If the TTL is too high, some DNS servers and clients may still use the old A record that points to the previous IP address of the website, resulting in connection failures. By lowering the TTL, the DNS servers and clients will update their cache more frequently and use the new A record that points to the current IP address of the website. References: https://www.cloudflare.com/learning/dns/dns-records/dns-ttl/",
     topic: "3.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0285",
+    id: "pdf-0267",
     question: "A technician is installing a cable modem in a SOHO. Which of the following cable types will the technician MOST likely use to connect a modem to the ISP?",
     type: "single",
     choices: [
@@ -5173,13 +4845,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Coaxial cable is a type of cable that consists of a central copper conductor surrounded by an insulating layer and a braided metal shield. Coaxial cable is commonly used to connect a cable modem to an ISP by transmitting data over cable television networks. Coaxial cable can support high bandwidth and long distances with minimal interference or attenuation.",
+    explanation: "Coaxial cable is a type of cable that consists of a central copper conductor surrounded by an insulating layer and a braided metal shield. Coaxial cable is commonly used to connect a cable modem to an ISP by transmitting data over cable television networks. Coaxial cable can support high bandwidth and long distances with minimal interference or attenuation. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://www.techopedia.com/definition/4027/coaxialcable",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0286",
+    id: "pdf-0268",
     question: "A technician is searching for a device that is connected to the network and has the device’s physical network address. Which of the following should the technician review on the switch to locate the device’s network port?",
     type: "single",
     choices: [
@@ -5197,7 +4869,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0287",
+    id: "pdf-0269",
     question: "A client recently added 100 users who are using VMs. All users have since reported slow or unresponsive desktops. Reports show minimal network congestion, zero packet loss, and acceptable packet delay. Which of the following metrics will MOST accurately show the underlying performance issues? (Choose two.)",
     type: "multiple",
     choices: [
@@ -5218,7 +4890,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0288",
+    id: "pdf-0270",
     question: "Which of the following is the LARGEST MTU for a standard Ethernet frame?",
     type: "single",
     choices: [
@@ -5230,13 +4902,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "The maximum transmission unit (MTU) is the largest size of a data packet that can be transmitted over a network. A standard Ethernet frame supports an MTU of 1500 bytes, which is the default value for most Ethernet networks. Larger MTUs are possible with jumbo frames, but they are not widely supported and may cause fragmentation or compatibility issues.",
-    topic: "2.2",
+    explanation: "The maximum transmission unit (MTU) is the largest size of a data packet that can be transmitted over a network. A standard Ethernet frame supports an MTU of 1500 bytes, which is the default value for most Ethernet networks. Larger MTUs are possible with jumbo frames, but they are not widely supported and may cause fragmentation or compatibility issues. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://en.wikipedia.org/wiki/Maximum_transmission_unit",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0289",
+    id: "pdf-0271",
     question: "The network administrator is informed that a user’s email password is frequently hacked by brute-force programs. Which of the following policies should the network administrator implements to BEST mitigate this issue? (Choose two.)",
     type: "multiple",
     choices: [
@@ -5245,19 +4917,19 @@ export const pdfQuestions: Question[] = [
       "Complex passwords",
       "Geofencing",
       "Role-based access",
-      "Explicit deny  Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)"
+      "Explicit deny"
     ],
     correctAnswers: [
       1,
       2
     ],
-    explanation: "Two-factor authentication (2FA) is a method of verifying a user’s identity by requiring two pieces of evidence, such as something the user knows (e.g., a password) and something the user has (e.g., a token or a smartphone). 2FA adds an extra layer of security that makes it harder for hackers to access a user’s account by brute-force programs. Complex passwords are passwords that are long, random, and use a combination of uppercase and lowercase letters, numbers, and symbols. Complex passwords are more resistant to brute-force attacks than simple or common passwords.",
+    explanation: "Two-factor authentication (2FA) is a method of verifying a user’s identity by requiring two pieces of evidence, such as something the user knows (e.g., a password) and something the user has (e.g., a token or a smartphone). 2FA adds an extra layer of security that makes it harder for hackers to access a user’s account by brute-force programs. Complex passwords are passwords that are long, random, and use a combination of uppercase and lowercase letters, numbers, and symbols. Complex passwords are more resistant to brute-force attacks than simple or common passwords. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0),https://www.csoonline.com/article/3225913/what-is-twofactor-authentication-2fa-how-to-enable-it-and-why-yo https://www.howtogeek.com/195430/how-to-create-a-strong-password-and-remember-it/",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0290",
+    id: "pdf-0272",
     question: "A network is experiencing a number of CRC errors during normal network communication. At which of the following layers of the OSI model will the administrator MOST likely start to troubleshoot?",
     type: "single",
     choices: [
@@ -5277,7 +4949,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0291",
+    id: "pdf-0273",
     question: "A technician is troubleshooting a network switch that seems to stop responding to requests intermittently whenever the logging level is set for debugging. Which of the following metrics should the technician check to begin troubleshooting the issue?",
     type: "single",
     choices: [
@@ -5289,13 +4961,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "CPU utilization is a metric that measures the percentage of time a CPU spends executing instructions. When the logging level is set for debugging, the router may generate a large amount of logging data, which can increase CPU utilization and cause the router to stop responding to requests intermittently. Network+ N10-008 Objectives: 2.1 Given a scenario, troubleshoot common physical connectivity issues.",
+    explanation: "CPU utilization is a metric that measures the percentage of time a CPU spends executing instructions. When the logging level is set for debugging, the router may generate a large amount of logging data, which can increase CPU utilization and cause the router to stop responding to requests intermittently. References: Network+ N10-008 Objectives: 2.1 Given a scenario, troubleshoot common physical connectivity issues.",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0292",
+    id: "pdf-0274",
     question: "A fiber link connecting two campus networks is broken. Which of the following tools should an engineer use to detect the exact break point of the fiber link?",
     type: "single",
     choices: [
@@ -5308,13 +4980,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "To detect the exact break point of a fiber link, an engineer should use an OTDR (Optical Time Domain Reflectometer). This device sends a series of pulses into the fiber, measuring the time it takes for the pulses to reflect back, and can pinpoint the exact location of the break. Network+ N10-007 Certification Exam Objectives, Objective 2.5: Given a scenario, troubleshoot copper cable issues. FS: OTDR (Optical Time Domain Reflectometer) Testing Principle and Applications",
+    explanation: "To detect the exact break point of a fiber link, an engineer should use an OTDR (Optical Time Domain Reflectometer). This device sends a series of pulses into the fiber, measuring the time it takes for the pulses to reflect back, and can pinpoint the exact location of the break. References: Network+ N10-007 Certification Exam Objectives, Objective 2.5: Given a scenario, troubleshoot copper cable issues. FS: OTDR (Optical Time Domain Reflectometer) Testing Principle and Applications",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0293",
+    id: "pdf-0275",
     question: "An IT organization needs to optimize speeds for global content distribution and wants to reduce latency in high-density user locations. Which of the following technologies BEST meets the organization’s requirements?",
     type: "single",
     choices: [
@@ -5333,7 +5005,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0294",
+    id: "pdf-0276",
     question: "Which of the following BEST describes a network appliance that warns of unapproved devices that are accessing the network?",
     type: "single",
     choices: [
@@ -5345,13 +5017,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "IDS stands for intrusion detection system, which is a network appliance that monitors network traffic and alerts administrators of any suspicious or malicious activity. An IDS can warn of unapproved devices that are accessing the network by detecting anomalies, signatures, or behaviors that indicate unauthorized access attempts or attacks.",
+    explanation: "IDS stands for intrusion detection system, which is a network appliance that monitors network traffic and alerts administrators of any suspicious or malicious activity. An IDS can warn of unapproved devices that are accessing the network by detecting anomalies, signatures, or behaviors that indicate unauthorized access attempts or attacks. References: https://partners.comptia.org/docs/default-source/resources/comptia-network-n10-008-exam-objectives-(2-0), https://www.cisco.com/c/en/us/products/security/whatis-an-intrusion-detection-system-ids.html",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0295",
+    id: "pdf-0277",
     question: "A network administrator redesigned the positioning of the APs to create adjacent areas of wireless coverage. After project validation, some users still report poor connectivity when their devices maintain an association to a distanced AP. Which of the following should the network administrator check FIRST?",
     type: "single",
     choices: [
@@ -5363,17 +5035,17 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The network administrator should check the roaming settings on the APs and WLAN clients first. Roaming is the process of switching from one AP to another without losing connectivity. If the roaming settings are not configured properly, some users may experience poor connectivity when their devices stay connected to a distant AP instead of switching to a closer one.",
+    explanation: "The network administrator should check the roaming settings on the APs and WLAN clients first. Roaming is the process of switching from one AP to another without losing connectivity. If the roaming settings are not configured properly, some users may experience poor connectivity when their devices stay connected to a distant AP instead of switching to a closer one. References: https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/82068-roam-faq.html",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0296",
+    id: "pdf-0278",
     question: "Which of the following would MOST likely be used to review previous upgrades to a system?",
     type: "single",
     choices: [
-      "Business continuity plan Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)",
+      "Business continuity plan",
       "Change management",
       "System life cycle",
       "Standard operating procedures"
@@ -5382,12 +5054,12 @@ export const pdfQuestions: Question[] = [
       1
     ],
     explanation: "Change management is the process of reviewing previous upgrades to a system. It is a systematic approach to managing changes to an organization's IT systems and infrastructure. Change management involves the assessment of potential risks associated with a change, as well as the identification of any necessary resources required to implement the change. References: Network+ Certification Study Guide, Chapter 8: Network Troubleshooting",
-    topic: "1.8",
+    topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0297",
+    id: "pdf-0279",
     question: "A network administrator needs to query the NSs for a remote application. Which of the following commands would BEST help the administrator accomplish this task?",
     type: "single",
     choices: [
@@ -5405,7 +5077,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0298",
+    id: "pdf-0280",
     question: "A business is using the local cable company to provide Internet access. Which of the following types of cabling will the cable company MOST likely use from the demarcation point back to the central office?",
     type: "single",
     choices: [
@@ -5424,7 +5096,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0299",
+    id: "pdf-0281",
     question: "A technician is troubleshooting a previously encountered issue. Which of the following should the technician reference to find what solution was implemented to resolve the issue?",
     type: "single",
     choices: [
@@ -5436,13 +5108,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Change management documentation is a record of the changes that have been made to a system or process, including the reason, date, time, and impact of each change. A technician can reference this documentation to find what solution was implemented to resolve a previously encountered issue, as well as any potential side effects or dependencies of the change.",
+    explanation: "Change management documentation is a record of the changes that have been made to a system or process, including the reason, date, time, and impact of each change. A technician can reference this documentation to find what solution was implemented to resolve a previously encountered issue, as well as any potential side effects or dependencies of the change. References: https://www.comptia.org/blog/what-is-change-management",
     topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0300",
+    id: "pdf-0282",
     question: "A corporation has a critical system that would cause unrecoverable damage to the brand if it was taken offline. Which of the following disaster recovery solutions should the corporation implement?",
     type: "single",
     choices: [
@@ -5454,31 +5126,31 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A hot site is the disaster recovery solution that the corporation should implement for its critical system that would cause unrecoverable damage to the brand if it was taken offline. A hot site is a fully operational backup site that can take over the primary site’s functions in case of a disaster or disruption. A hot site has all the necessary hardware, software, data, network connections, and personnel to resume normal operations with minimal downtime. A hot site is suitable for systems that require high availability and cannot afford any data loss or interruption. References: 1",
+    explanation: "A hot site is the disaster recovery solution that the corporation should implement for its critical system that would cause unrecoverable damage to the brand if it was taken offline. A hot site is a fully operational backup site that can take over the primary site’s functions in case of a disaster or disruption. A hot site has all the necessary hardware, software, data, network connections, and personnel to resume normal operations with minimal downtime. A hot site is suitable for systems that require high availability and cannot afford any data loss or interruption. References: https://www.enterprisestorageforum.com/management/disaster-recoverysite/ 1",
     topic: "3.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0301",
+    id: "pdf-0283",
     question: "A network administrator wants to analyze attacks directed toward the company's network. Which of the following must the network administrator implement to assist in this goal?",
     type: "single",
     choices: [
       "A honeypot",
-      "Network segmentation Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)",
+      "Network segmentation",
       "Antivirus",
       "A screened subnet"
     ],
     correctAnswers: [
       0
     ],
-    explanation: "A honeypot is a decoy system that is intentionally left vulnerable or exposed to attract attackers and divert them from the real targets. A honeypot can also be used to collect information about the attackers’ techniques and motives. A network administrator can implement a honeypot to analyze attacks directed toward the company’s network, as a honeypot can help identify the source, target, method, and impact of an attack, as well as provide recommendations for remediation.",
+    explanation: "A honeypot is a decoy system that is intentionally left vulnerable or exposed to attract attackers and divert them from the real targets. A honeypot can also be used to collect information about the attackers’ techniques and motives. A network administrator can implement a honeypot to analyze attacks directed toward the company’s network, as a honeypot can help identify the source, target, method, and impact of an attack, as well as provide recommendations for remediation. References: https://www.comptia.org/blog/what-is-a-honeypot",
     topic: "4.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0302",
+    id: "pdf-0284",
     question: "Which of the following is used to provide networking capability for VMs at Layer 2 of the OSI model?",
     type: "single",
     choices: [
@@ -5496,7 +5168,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0303",
+    id: "pdf-0285",
     question: "An ARP request is broadcasted and sends the following request. ''Who is 192.168.1.200? Tell 192.168.1.55'' At which of the following layers of the OSI model does this request operate?",
     type: "single",
     choices: [
@@ -5509,13 +5181,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "An ARP request operates at the data link layer of the OSI model. ARP (Address Resolution Protocol) is a protocol that maps IP addresses to MAC addresses on a local area network. It allows devices to communicate with each other without knowing their MAC addresses beforehand. ARP operates at the data link layer (layer Passing Certification Exams Made Easy",
+    explanation: "An ARP request operates at the data link layer of the OSI model. ARP (Address Resolution Protocol) is a protocol that maps IP addresses to MAC addresses on a local area network. It allows devices to communicate with each other without knowing their MAC addresses beforehand. ARP operates at the data link layer (layer 2) of the OSI model, which is responsible for framing and addressing data packets on a physical medium. References: https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13788-3.html",
     topic: "1.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0304",
+    id: "pdf-0286",
     question: "Which of the following is a system that is installed directly on a server's hardware and abstracts the hardware from any guest machines?",
     type: "single",
     choices: [
@@ -5527,13 +5199,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "A type 1 hypervisor is a system that is installed directly on a server’s hardware and abstracts the hardware from any guest machines. A hypervisor is a software layer that enables virtualization by creating and managing virtual machines (VMs) on a physical host. A type 1 hypervisor, also known as a bare-metal hypervisor or a native hypervisor, runs directly on the host’s hardware without requiring an underlying operating system (OS). It provides better performance and security than a type 2 hypervisor, which runs on top of an existing OS and relies on it for hardware access.",
-    topic: "2.1",
+    explanation: "A type 1 hypervisor is a system that is installed directly on a server’s hardware and abstracts the hardware from any guest machines. A hypervisor is a software layer that enables virtualization by creating and managing virtual machines (VMs) on a physical host. A type 1 hypervisor, also known as a bare-metal hypervisor or a native hypervisor, runs directly on the host’s hardware without requiring an underlying operating system (OS). It provides better performance and security than a type 2 hypervisor, which runs on top of an existing OS and relies on it for hardware access. References: https://www.vmware.com/topics/glossary/content/hypervisor",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0305",
+    id: "pdf-0287",
     question: "Which of the following attacks encrypts user data and requires a proper backup implementation to recover?",
     type: "single",
     choices: [
@@ -5545,13 +5217,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Ransomware is a type of malware that encrypts user data and demands a ransom for its decryption. Ransomware can prevent users from accessing their files and applications, and cause data loss or corruption. A proper backup implementation is essential to recover from a ransomware attack, as it can help restore the encrypted data without paying the ransom or relying on the attackers’ decryption key.",
+    explanation: "Ransomware is a type of malware that encrypts user data and demands a ransom for its decryption. Ransomware can prevent users from accessing their files and applications, and cause data loss or corruption. A proper backup implementation is essential to recover from a ransomware attack, as it can help restore the encrypted data without paying the ransom or relying on the attackers’ decryption key. References: https://www.comptia.org/blog/what-is-ransomware",
     topic: "4.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0306",
+    id: "pdf-0288",
     question: "A network administrator decided to use SLAAC in an extensive IPv6 deployment to alleviate IP address management. The devices were properly connected into the LAN but autoconfiguration of the IP address did not occur as expected. Which of the following should the network administrator verify?",
     type: "single",
     choices: [
@@ -5569,7 +5241,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0307",
+    id: "pdf-0289",
     question: "A network administrator has been directed to present the network alerts from the past week to the company's executive staff. Which of the following will provide the BEST collection and presentation of this data?",
     type: "single",
     choices: [
@@ -5581,13 +5253,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "SIEM stands for Security Information and Event Management, which is a tool that collects, analyzes, and correlates data from various network devices and sources to provide alerts and reports on security incidents and events. A report from the SIEM tool can provide a comprehensive overview of the network alerts from the past week to the executive staff, highlighting any potential threats, vulnerabilities, or anomalies.",
+    explanation: "SIEM stands for Security Information and Event Management, which is a tool that collects, analyzes, and correlates data from various network devices and sources to provide alerts and reports on security incidents and events. A report from the SIEM tool can provide a comprehensive overview of the network alerts from the past week to the executive staff, highlighting any potential threats, vulnerabilities, or anomalies. References: https://www.comptia.org/blog/what-is-siem",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0308",
+    id: "pdf-0290",
     question: "An IT technician suspects a break in one of the uplinks that provides connectivity to the core switch. Which of the following command-line tools should the technician use to determine where the incident is occurring?",
     type: "single",
     choices: [
@@ -5600,49 +5272,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "show interface is a command-line tool that displays information about the status, configuration, and statistics of an interface on a network device. A technician can use show interface to determine where the incident is occurring in a network by checking the uplink status, speed, duplex mode, errors, collisions, and other parameters of each interface. Passing Certification Exams Made Easy",
+    explanation: "show interface is a command-line tool that displays information about the status, configuration, and statistics of an interface on a network device. A technician can use show interface to determine where the incident is occurring in a network by checking the uplink status, speed, duplex mode, errors, collisions, and other parameters of each interface. References: https://www.comptia.org/blog/what-is-show-interface",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0309",
-    question: "A technician is deploying a low-density wireless network and is contending with multiple types of building materials. Which of the following wireless frequencies Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions) would allow for the LEAST signal attenuation?",
-    type: "single",
-    choices: [
-      "2.4GHz",
-      "5GHz",
-      "850MHz",
-      "900MHZ"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "* 2.4 GHz is the wireless frequency that would allow for the least signal attenuation when deploying a low-density wireless network with multiple types of building materials. Signal attenuation is the loss of signal strength or quality as it travels through a medium or over a distance. Signal attenuation can be affected by various factors such as distance, interference, reflection, refraction, diffraction, scattering, or absorption. Generally, lower frequencies have less signal attenuation than higher frequencies because they can penetrate obstacles better and travel farther. Therefore, 2.4GHz would have less signal attenuation than 5GHz, 850MHz, or 900MHz.",
-    topic: "2.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0310",
-    question: "A technician is connecting DSL for a new customer. After installing and connecting the on-premises equipment, the technician verifies DSL synchronization. When connecting to a workstation, however, the link LEDs on the workstation and modem do not light up. Which of the following should the technician perform during troubleshooting?",
-    type: "single",
-    choices: [
-      "Identify the switching loops between the modem and the workstation.",
-      "Check for asymmetrical routing on the modem.",
-      "Look for a rogue DHCP server on the network.",
-      "Replace the cable connecting the modem and the workstation."
-    ],
-    correctAnswers: [
-      3
-    ],
-    explanation: "If the link LEDs on the workstation and modem do not light up when connecting to a workstation, it could indicate a problem with the cable connecting them. The cable could be damaged, defective, or incompatible with the devices. A technician should replace the cable with a known good one and check if the link LEDs light up. If not, the problem could be with the network interface cards (NICs) on the workstation or modem.",
-    topic: "1.5",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0311",
+    id: "pdf-0291",
     question: "A customer wants to segregate the traffic between guests on a hypervisor. Which of the following does a technician need to configure to meet the requirement?",
     type: "single",
     choices: [
@@ -5655,13 +5291,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A virtual switch is a software-based switch that connects virtual machines on a hypervisor. A virtual switch can create and manage VLANs, which are logical segments of a network that isolate traffic between different groups of devices. A customer can use virtual switches to segregate the traffic between guests on a hypervisor by creating a separate VLAN for each guest and assigning it to a virtual switch port.",
+    explanation: "A virtual switch is a software-based switch that connects virtual machines on a hypervisor. A virtual switch can create and manage VLANs, which are logical segments of a network that isolate traffic between different groups of devices. A customer can use virtual switches to segregate the traffic between guests on a hypervisor by creating a separate VLAN for each guest and assigning it to a virtual switch port. References: https://www.comptia.org/blog/what-is-a-virtual-switch",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0312",
+    id: "pdf-0292",
     question: "A small, family-run business uses a single SOHO router to provide Internet and WiFi to its employees At the start of a new week, employees come in and find their usual WiFi network is no longer available, and there is a new wireless network to which they cannot connect. Given that information, which of the following should have been done to avoid this situation'",
     type: "single",
     choices: [
@@ -5673,13 +5309,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "The default credentials are the username and password that come with a device or service when it is first installed or configured. They are often easy to guess or find online, which makes them vulnerable to unauthorized access or attacks. The default credentials should be changed to something unique and strong as soon as possible to avoid this situation. If the default credentials were not changed, someone could have accessed the SOHO router and changed the WiFi settings without the employees’ knowledge.",
+    explanation: "The default credentials are the username and password that come with a device or service when it is first installed or configured. They are often easy to guess or find online, which makes them vulnerable to unauthorized access or attacks. The default credentials should be changed to something unique and strong as soon as possible to avoid this situation. If the default credentials were not changed, someone could have accessed the SOHO router and changed the WiFi settings without the employees’ knowledge. References: https://www.comptia.org/blog/network-security-basics-6-easy-ways-to-protect-your-network",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0313",
+    id: "pdf-0293",
     question: "Which of the following has the capability to centrally manage configuration, logging, and firmware versioning for distributed devices?",
     type: "single",
     choices: [
@@ -5697,25 +5333,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0314",
-    question: "A network administrator notices excessive wireless traffic occurring on an access point after normal business hours. The access point is located on an exterior wall. Which of the following should the administrator do to limit wireless access outside the building? Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)",
-    type: "single",
-    choices: [
-      "Set up a private VLAN.",
-      "Disable roaming on the WAP.",
-      "Change to a directional antenna.",
-      "Stop broadcasting of the SSID."
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "A directional antenna is a type of antenna that radiates or receives radio waves in a specific direction. This can help limit wireless access outside the building by focusing the signal towards the intended area and reducing the signal strength in other directions. A private VLAN is a feature that isolates network devices within a VLAN. Disabling roaming on the WAP prevents wireless clients from switching to another WAP when the signal is weak. Stopping broadcasting of the SSID hides the network name from wireless clients, but does not prevent them from connecting if they know the SSID. References: CompTIA Network+ Certification Exam Objectives Version 7.0 (N10-007), Objective 3.1: Given a scenario, install and configure wireless LAN infrastructure and implement the appropriate technologies in support of wireless capable devices.",
-    topic: "2.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0315",
+    id: "pdf-0294",
     question: "Which of the following devices would be used to extend the range of a wireless network?",
     type: "single",
     choices: [
@@ -5733,7 +5351,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0316",
+    id: "pdf-0295",
     question: "Which of the following would MOST likely utilize PoE?",
     type: "single",
     choices: [
@@ -5751,7 +5369,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0317",
+    id: "pdf-0296",
     question: "Which of the following OSI model layers would allow a user to access and download files from a remote computer?",
     type: "single",
     choices: [
@@ -5769,12 +5387,12 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0318",
+    id: "pdf-0297",
     question: "A technician installed an 8-port switch in a user's office. The user needs to add a second computer in the office, so the technician connects both PCs to the switch and connects the switch to the wall jack. However, the new PC cannot connect to network resources. The technician then observes the following: • The new computer does not get an IP address on the client's VLAN. • Both computers have a link light on their NICs. • The new PC appears to be operating normally except for the network issue. • The existing computer operates normally. Which of the following should the technician do NEXT to address the situation?",
     type: "single",
     choices: [
       "Contact the network team to resolve the port security issue.",
-      "Contact the server team to have a record created in DNS for the new PC. Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)",
+      "Contact the server team to have a record created in DNS for the new PC.",
       "Contact the security team to review the logs on the company's SIEM.",
       "Contact the application team to check NetFlow data from the connected switch."
     ],
@@ -5782,12 +5400,12 @@ export const pdfQuestions: Question[] = [
       0
     ],
     explanation: "No explanation provided.",
-    topic: "1.4",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0319",
+    id: "pdf-0298",
     question: "A network is experiencing extreme latency when accessing a particular website. Which of the following commands will BEST help identify the issue?",
     type: "single",
     choices: [
@@ -5805,7 +5423,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0320",
+    id: "pdf-0299",
     question: "A network manager is configuring switches in IDFs to ensure unauthorized client computers are not connecting to a secure wired network. Which of the following is the network manager MOST likely performing?",
     type: "single",
     choices: [
@@ -5823,7 +5441,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0321",
+    id: "pdf-0300",
     question: "An administrator is attempting to add a new system to monitoring but is unsuccessful. The administrator notices the system is similar to another one on the network; however, the new one has an updated OS version. Which of the following should the administrator consider updating?",
     type: "single",
     choices: [
@@ -5841,7 +5459,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0322",
+    id: "pdf-0301",
     question: "An administrator needs to connect two laptops directly to each other using 802.11ac but does not have an AP available. Which of the following describes this configuration?",
     type: "single",
     choices: [
@@ -5859,7 +5477,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0323",
+    id: "pdf-0302",
     question: "A company with multiple routers would like to implement an HA network gateway with the least amount of downtime possible. This solution should not require changes on the gateway setting of the network clients. Which of the following should a technician configure?",
     type: "single",
     choices: [
@@ -5877,7 +5495,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0324",
+    id: "pdf-0303",
     question: "An engineer is gathering data to determine the effectiveness of UPSs in use at remote retail locations. Which of the following statistics can the engineer use to determine the availability of the remote network equipment?",
     type: "single",
     choices: [
@@ -5895,7 +5513,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0325",
+    id: "pdf-0304",
     question: "Which of the following would be the MOST cost-effective recovery solution for a company's lower-priority applications?",
     type: "single",
     choices: [
@@ -5913,7 +5531,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0326",
+    id: "pdf-0305",
     question: "An ISP is providing Internet to a retail store and has terminated its point of connection using a standard Cat 6 pin-out Which of me following terminations should the technician use when running a cable from the ISP's port lo the front desk?",
     type: "single",
     choices: [
@@ -5931,7 +5549,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0327",
+    id: "pdf-0306",
     question: "A network technician is implementing a solution that will allow end users to gain access to multiple applications after logging on. Which of the following authentication methods would allow this type of access?",
     type: "single",
     choices: [
@@ -5949,25 +5567,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0328",
-    question: "An administrator is setting up a multicast server on a network, but the firewall seems to be dropping the traffic. After logging in to the device, me administrator sees me following entries: Which of the following firewall rules is MOST likely causing the issue?",
-    type: "single",
-    choices: [
-      "Rule 1  Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)",
-      "Rule 2",
-      "Rule 3",
-      "Rule 4"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "No explanation provided.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0329",
+    id: "pdf-0307",
     question: "Which of the following allows for an devices within a network to share a highly reliable time source?",
     type: "single",
     choices: [
@@ -5985,7 +5585,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0330",
+    id: "pdf-0308",
     question: "When accessing corporate network resources, users are required to authenticate to each application they try to access. Which of the following concepts does this BEST represent?",
     type: "single",
     choices: [
@@ -6003,12 +5603,12 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0331",
+    id: "pdf-0309",
     question: "On a network with redundant switches, a network administrator replaced one of the switches but was unable to get a connection with another switch. Which of the following should the administrator chock after successfully testing the cable that was wired for TIA/EIA-568A on both ends?",
     type: "single",
     choices: [
       "If MDIX is enabled on the new switch",
-      "If PoE is enabled Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions)",
+      "If PoE is enabled",
       "If a plenum cable is being used",
       "If STP is disabled on the switches"
     ],
@@ -6021,7 +5621,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0332",
+    id: "pdf-0310",
     question: "Users within a corporate network need to connect to the Internet, but corporate network policy does not allow direct connections. Which of the following is MOST likely to be used?",
     type: "single",
     choices: [
@@ -6039,7 +5639,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0333",
+    id: "pdf-0311",
     question: "A technician needs to configure a routing protocol for an internet-facing edge router. Which of the following routing protocols will the technician MOST likely use?",
     type: "single",
     choices: [
@@ -6057,7 +5657,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0334",
+    id: "pdf-0312",
     question: "A new company recently moved into an empty office space Within days, users in the next office began noticing increased latency and packet drops with their Wi-Ficonnected devices. Which of the following is the MOST likely reason for this issue?",
     type: "single",
     choices: [
@@ -6076,7 +5676,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0335",
+    id: "pdf-0313",
     question: "A network engineer is investigating reports of poor performance on a videoconferencing application. Upon reviewing the report, the engineer finds that available bandwidth at the WAN connection is low. Which Of the following is the MOST appropriate mechanism to handle this issue?",
     type: "single",
     choices: [
@@ -6094,79 +5694,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0336",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (111 New Questions) A Network engineer is investigating issues on a Layer 2 Switch. The department typically snares a Switchport during meetings for presentations, but atter the first user Shares, no Other users can connect. Which Of the following is MOST likely related to this issue?",
-    type: "single",
-    choices: [
-      "Spanning Tree Protocol is enabled on the switch.",
-      "VLAN trunking is enabled on the switch.",
-      "Port security is configured on the switch.",
-      "Dynamic ARP inspection is configured on the switch."
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "No explanation provided.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0337",
-    question: "A company wants to add a local redundant data center to its network in case of failure at its primary location. Which of the following would give the LEAST amount of redundancy for the company's network?",
-    type: "single",
-    choices: [
-      "Cold site",
-      "Hot site",
-      "Cloud site",
-      "Warm site"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "No explanation provided.",
-    topic: "3.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0338",
-    question: "The Chief Executive Officer of a company wants to ensure business operations are not disrupted in the event of a disaster. The solution must have fully redundant equipment, real-time synchronization, and zero data loss. Which Of the following should be prepared?",
-    type: "single",
-    choices: [
-      "Cloud site",
-      "Warm site",
-      "Hot site",
-      "Cold site"
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "A hot site is a backup site that is fully equipped and ready to take over the operations of the primary site in the event of a disaster. A hot site has real-time synchronization with the primary site and can provide zero data loss. A hot site is the most expensive and reliable option for disaster recovery. References: Network+ Study Guide Objective 5.3: Explain common scanning, monitoring and patching processes and summarize their expected outputs.",
-    topic: "3.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0339",
-    question: "An international company is transferring its IT assets including a number of WAPs from the United States to an office in Europe for deployment. Which of the following considerations should the company research before Implementing the wireless hardware?",
-    type: "single",
-    choices: [
-      "WPA2 cipher",
-      "Regulatory Impacts",
-      "CDMA configuration",
-      "802.11 standards"
-    ],
-    correctAnswers: [
-      1
-    ],
-    explanation: "When transferring IT assets, including wireless access points (WAPs), from one country to another, it's important to research the regulatory impacts of the move. Different countries have different regulations and compliance requirements for wireless devices, such as frequency bands, power levels, and encryption standards. Failing to comply with these regulations can result in fines or other penalties.",
-    topic: "2.3",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0340",
+    id: "pdf-0314",
     question: "A network engineer needs to create a subnet that has the capacity for five VLANs. with the following number of clients lo be allowed on each: Which of the following is the SMALLEST subnet capable of this setup that also has the capacity to double the number of clients in the future?",
     type: "single",
     choices: [
@@ -6184,7 +5712,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0341",
+    id: "pdf-0315",
     question: "A network administrator is investigating reports about network performance and finds high utilization on a switch uplink. The administrator is unsure whether this is an anomaly or normal behavior that will require an upgrade to resolve. Which Of the following should the administrator reference to gain historical perspective?",
     type: "single",
     choices: [
@@ -6202,7 +5730,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0342",
+    id: "pdf-0316",
     question: "A network technician is attempting to harden a commercial switch that was recently purchased. Which of the following hardening techniques best mitigates the use of publicly available information?",
     type: "single",
     choices: [
@@ -6214,13 +5742,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Changing the default password is a hardening technique that best mitigates the use of publicly available information, such as vendor documentation, online forums, or hacking tools, that may reveal the default credentials of a commercial switch. By changing the default password to a strong and unique one, the network technician can prevent unauthorized access to the switch configuration and management. Network Hardening - N10-008 CompTIA Network+ : 4.3 - YouTube1 CompTIA Network+ Certification Exam Objectives, page 151",
+    explanation: "Changing the default password is a hardening technique that best mitigates the use of publicly available information, such as vendor documentation, online forums, or hacking tools, that may reveal the default credentials of a commercial switch. By changing the default password to a strong and unique one, the network technician can prevent unauthorized access to the switch configuration and management. References: ? Network Hardening - N10-008 CompTIA Network+ : 4.3 - YouTube1 ? CompTIA Network+ Certification Exam Objectives, page 151",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0343",
+    id: "pdf-0317",
     question: "Which of the following would most likely affect design considerations when building out an IDF?",
     type: "single",
     choices: [
@@ -6232,13 +5760,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "The fire suppression system is a design consideration when building out an IDF because it can affect the safety and reliability of the network equipment and cabling. A fire suppression system is a system that detects and extinguishes fires in a building, using water, gas, or chemicals. Depending on the type of fire suppression system, it can have different impacts on the IDF design, such as: Water-based systems, such as sprinklers, can damage the network equipment and cabling if they are activated by a fire or a false alarm. Therefore, the IDF should be designed to protect the equipment and cabling from water exposure, such as using waterproof cabinets, drip pans, and conduits. Gas-based systems, such as clean agent systems, can displace the oxygen in the IDF and cause suffocation for anyone inside. Therefore, the IDF should be designed to allow for ventilation and air circulation, as well as warning signs and alarms to alert anyone in the IDF before the gas is released. Chemical-based systems, such as dry chemical systems, can leave a residue on the network equipment and cabling that can affect their performance and lifespan. Therefore, the IDF should be designed to minimize the contact between the chemical and the equipment and cabling, as well as provide a means for cleaning and restoring them after a fire. The other options are not correct because: The source panel amperage is not a design consideration when building out an IDF, as it is determined by the electrical circuit and the power needs of the network equipment and cabling. The source panel amperage does not affect the layout, location, or protection of the IDF. The humidity levels are not a design consideration when building out an IDF, as they are controlled by the HVAC system and the ventilation of the IDF. The humidity levels do not affect the layout, location, or protection of the IDF. The cable transmission speeds are not a design consideration when building out an IDF, as they are determined by the type and quality of the network cabling and the network equipment. The cable transmission speeds do not affect the layout, location, or protection of the IDF.",
+    explanation: "The fire suppression system is a design consideration when building out an IDF because it can affect the safety and reliability of the network equipment and cabling. A fire suppression system is a system that detects and extinguishes fires in a building, using water, gas, or chemicals. Depending on the type of fire suppression system, it can have different impacts on the IDF design, such as: ? Water-based systems, such as sprinklers, can damage the network equipment and cabling if they are activated by a fire or a false alarm. Therefore, the IDF should be designed to protect the equipment and cabling from water exposure, such as using waterproof cabinets, drip pans, and conduits. ? Gas-based systems, such as clean agent systems, can displace the oxygen in the IDF and cause suffocation for anyone inside. Therefore, the IDF should be designed to allow for ventilation and air circulation, as well as warning signs and alarms to alert anyone in the IDF before the gas is released. ? Chemical-based systems, such as dry chemical systems, can leave a residue on the network equipment and cabling that can affect their performance and lifespan. Therefore, the IDF should be designed to minimize the contact between the chemical and the equipment and cabling, as well as provide a means for cleaning and restoring them after a fire. The other options are not correct because: ? The source panel amperage is not a design consideration when building out an IDF, as it is determined by the electrical circuit and the power needs of the network equipment and cabling. The source panel amperage does not affect the layout, location, or protection of the IDF. ? The humidity levels are not a design consideration when building out an IDF, as they are controlled by the HVAC system and the ventilation of the IDF. The humidity levels do not affect the layout, location, or protection of the IDF. ? The cable transmission speeds are not a design consideration when building out an IDF, as they are determined by the type and quality of the network cabling and the network equipment. The cable transmission speeds do not affect the layout, location, or protection of the IDF.",
     topic: "2.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0344",
+    id: "pdf-0318",
     question: "Which of the following compromises internet-connected devices and makes them vulnerable to becoming part of a botnet? (Select TWO).",
     type: "multiple",
     choices: [
@@ -6259,7 +5787,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0345",
+    id: "pdf-0319",
     question: "During an incident, an analyst sends reports regularly to the investigation and leadership teams. Which of the following best describes how Pll should be safeguarded during an incident?",
     type: "single",
     choices: [
@@ -6271,13 +5799,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "PII stands for Personally Identifiable Information, which is any data that can be used to identify, contact, or locate a specific individual, such as name, address, phone number, email, social security number, and so on. PII should be safeguarded during an incident to protect the privacy and security of the individuals involved, and to comply with the legal and ethical obligations of the organization. One way to safeguard PII during an incident is to implement data encryption, which is a process of transforming data into an unreadable format that can only be accessed by authorized parties who have the decryption key. Data encryption can prevent unauthorized access, modification, or disclosure of PII by malicious actors or third parties. Another way to safeguard PII during an incident is to create a standardized procedure for deleting data that is no longer needed, such as after the incident is resolved or the investigation is completed. Deleting data that is no longer needed can reduce the risk of data breaches, data leaks, or data theft, and can also save storage space and resources. A standardized procedure for deleting data can ensure that the data is erased securely and completely, and that the deletion process is documented and audited. 1: CompTIA Network+ N10-008 Certification Study Guide, page 304-305 2: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 13 3: CompTIA Network+ N10-008 Certification Practice Test, question 5 4: Data Encryption – N10-008 CompTIA Network+ : 3.1",
+    explanation: "PII stands for Personally Identifiable Information, which is any data that can be used to identify, contact, or locate a specific individual, such as name, address, phone number, email, social security number, and so on. PII should be safeguarded during an incident to protect the privacy and security of the individuals involved, and to comply with the legal and ethical obligations of the organization. One way to safeguard PII during an incident is to implement data encryption, which is a process of transforming data into an unreadable format that can only be accessed by authorized parties who have the decryption key. Data encryption can prevent unauthorized access, modification, or disclosure of PII by malicious actors or third parties. Another way to safeguard PII during an incident is to create a standardized procedure for deleting data that is no longer needed, such as after the incident is resolved or the investigation is completed. Deleting data that is no longer needed can reduce the risk of data breaches, data leaks, or data theft, and can also save storage space and resources. A standardized procedure for deleting data can ensure that the data is erased securely and completely, and that the deletion process is documented and audited. References ? 1: CompTIA Network+ N10-008 Certification Study Guide, page 304-305 ? 2: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 13 ? 3: CompTIA Network+ N10-008 Certification Practice Test, question 5 ? 4: Data Encryption – N10-008 CompTIA Network+ : 3.1",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0346",
+    id: "pdf-0320",
     question: "A PC and a network server have no network connectivity, and a help desk technician is attempting to resolve the issue. The technician plans to run a constant ping command from a Windows workstation while testing various possible reasons for the connectivity issue. Which of the following should the technician use?",
     type: "single",
     choices: [
@@ -6289,13 +5817,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "ping -t is an option for the ping command in Windows that allows the user to send continuous ping requests to a target until stopped by pressing Ctrl-C. This can help the technician run a constant ping command while testing various possible reasons for the connectivity issue. ping -w is an option for the ping command in Windows that allows the user to specify a timeout value in milliseconds for each ping request. ping -i is an option for the ping command in Linux that allows the user to specify the time interval in seconds between each ping request. ping -s is an option for the ping command in Linux that allows the user to specify the size of the data payload in bytes for each ping request. References: How to Use the Ping Command in Windows - Lifewire (",
+    explanation: "ping -t is an option for the ping command in Windows that allows the user to send continuous ping requests to a target until stopped by pressing Ctrl-C. This can help the technician run a constant ping command while testing various possible reasons for the connectivity issue. ping -w is an option for the ping command in Windows that allows the user to specify a timeout value in milliseconds for each ping request. ping -i is an option for the ping command in Linux that allows the user to specify the time interval in seconds between each ping request. ping -s is an option for the ping command in Linux that allows the user to specify the size of the data payload in bytes for each ping request. References: How to Use the Ping Command in Windows - Lifewire (https://www.lifewire.com/ping-command-2618099)",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0347",
+    id: "pdf-0321",
     question: "An organization has a security requirement that all network connections can be traced back to a user. A network administrator needs to identify a solution to implement on the wireless network. Which of the following is the best solution?",
     type: "single",
     choices: [
@@ -6307,13 +5835,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Enterprise authentication is a method of securing wireless networks that uses an external authentication server, such as RADIUS, to verify the identity of users and devices. Enterprise authentication can provide user traceability by logging the network connections and activities of each authenticated user. This can help the organization meet its security requirement and comply with any regulations or policies that mandate user accountability12. CompTIA Network+ N10-008 Certification Exam Objectives, page 83 CompTIA Network+ Cert Guide: Wireless Networking, page 13",
+    explanation: "Enterprise authentication is a method of securing wireless networks that uses an external authentication server, such as RADIUS, to verify the identity of users and devices. Enterprise authentication can provide user traceability by logging the network connections and activities of each authenticated user. This can help the organization meet its security requirement and comply with any regulations or policies that mandate user accountability12. References: ? CompTIA Network+ N10-008 Certification Exam Objectives, page 83 ? CompTIA Network+ Cert Guide: Wireless Networking, page 13",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0348",
+    id: "pdf-0322",
     question: "Which of the following is the MOST appropriate use case for the deployment of a clientless VPN?",
     type: "single",
     choices: [
@@ -6331,8 +5859,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0349",
-    question: "Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) A network administrator needs to create an SVI on a Layer 3-capable device to separate voice and data traffic. Which of the following best explains this use case?",
+    id: "pdf-0323",
+    question: "A network administrator needs to create an SVI on a Layer 3-capable device to separate voice and data traffic. Which of the following best explains this use case?",
     type: "single",
     choices: [
       "A physical interface used for trunking logical ports",
@@ -6343,13 +5871,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "An SVI, or switched virtual interface, is a logical interface that is created on a Layer 3- capable device, such as a multilayer switch or a router. An SVI is associated with a VLAN and can be used to route traffic between different VLANs on the same device or across multiple devices. An SVI can also provide management access, security features, and quality of service (QoS) for the VLAN. An SVI is different from a physical interface, which is a port that connects to a physical device or network. A physical interface can be used for trunking, which is a method of carrying multiple VLANs over a single link, or for connecting to a single VLAN. An SVI is also different from a subinterface, which is a logical division of a physical interface that can be assigned to different VLANs. VLANs and Trunking – N10-008 CompTIA Network+ : 2.11 Switched Virtual Interfaces – N10-008 CompTIA Network+ : 2.22",
+    explanation: "An SVI, or switched virtual interface, is a logical interface that is created on a Layer 3- capable device, such as a multilayer switch or a router. An SVI is associated with a VLAN and can be used to route traffic between different VLANs on the same device or across multiple devices. An SVI can also provide management access, security features, and quality of service (QoS) for the VLAN. An SVI is different from a physical interface, which is a port that connects to a physical device or network. A physical interface can be used for trunking, which is a method of carrying multiple VLANs over a single link, or for connecting to a single VLAN. An SVI is also different from a subinterface, which is a logical division of a physical interface that can be assigned to different VLANs. References: ? VLANs and Trunking – N10-008 CompTIA Network+ : 2.11 ? Switched Virtual Interfaces – N10-008 CompTIA Network+ : 2.22",
     topic: "2.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0350",
+    id: "pdf-0324",
     question: "A network technician is troubleshooting a port channel issue. When logging in to one of the switches, the technician sees the following information displayed: Native VLAN mismatch detected on interface g0/1 Which of the following layers of the OSI model is most likely to be where the issue resides?",
     type: "single",
     choices: [
@@ -6367,7 +5895,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0351",
+    id: "pdf-0325",
     question: "Which of the following is required for hosts to receive DHCP addresses from a server that is located on a different subnet?",
     type: "single",
     choices: [
@@ -6385,7 +5913,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0352",
+    id: "pdf-0326",
     question: "A Chief Information Officer wants to monitor network breaching in a passive, controlled manner. Which of the following would be best to implement?",
     type: "single",
     choices: [
@@ -6403,7 +5931,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0353",
+    id: "pdf-0327",
     question: "A user in a branch office reports that access to all files has been lost after receiving a new PC. All other users in the branch can access fileshares. The IT engineer who is troubleshooting this incident is able to ping the workstation from the branch router, but the machine cannot ping the router. Which of the following is MOST likely the cause of the incident?",
     type: "single",
     choices: [
@@ -6421,7 +5949,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0354",
+    id: "pdf-0328",
     question: "A company is moving to a new building designed with a guest waiting area that has existing network ports. Which of the following practices would BEST secure the network?",
     type: "single",
     choices: [
@@ -6439,7 +5967,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0355",
+    id: "pdf-0329",
     question: "A user is required to log in to a main web application, which then grants the user access to all other programs needed to complete job-related tasks. Which of the following authentication methods does this setup describe?",
     type: "single",
     choices: [
@@ -6458,7 +5986,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0356",
+    id: "pdf-0330",
     question: "Which of the following IP packet header fields is the mechanism for ending loops at Layer 3?",
     type: "single",
     choices: [
@@ -6476,8 +6004,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0357",
-    question: "A user notifies a network administrator about losing access to a remote file server. The network administrator is able to ping the server and verifies the current firewall rules do not block access to the network fileshare. Which of the following tools would help identify which ports are open on the remote file server? Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+    id: "pdf-0331",
+    question: "A user notifies a network administrator about losing access to a remote file server. The network administrator is able to ping the server and verifies the current firewall rules do not block access to the network fileshare. Which of the following tools would help identify which ports are open on the remote file server?",
     type: "single",
     choices: [
       "dig",
@@ -6488,13 +6016,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "nmap is the tool that would help identify which ports are open on the remote file server. nmap stands for Network Mapper, which is a free and open-source tool that can perform various network scanning and discovery tasks. nmap can help identify which ports are open on a remote device by sending probes or packets to different ports and analyzing the responses. nmap can also provide information about the operating system, services, versions, firewalls, or vulnerabilities of the remote device. nmap can be useful for network administrators, security professionals, or hackers to monitor, audit, or attack network devices. [CompTIA Network+ Certification Exam Objectives], Nmap - Free Security Scanner For Network Exploration & Security Audits",
+    explanation: "nmap is the tool that would help identify which ports are open on the remote file server. nmap stands for Network Mapper, which is a free and open-source tool that can perform various network scanning and discovery tasks. nmap can help identify which ports are open on a remote device by sending probes or packets to different ports and analyzing the responses. nmap can also provide information about the operating system, services, versions, firewalls, or vulnerabilities of the remote device. nmap can be useful for network administrators, security professionals, or hackers to monitor, audit, or attack network devices. References: [CompTIA Network+ Certification Exam Objectives], Nmap - Free Security Scanner For Network Exploration & Security Audits",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0358",
+    id: "pdf-0332",
     question: "A technician is expanding a wireless network and adding new access points. The company requires that each access point broadcast the same SSID. Which of the following should the technician implement for this requirement?",
     type: "single",
     choices: [
@@ -6512,7 +6040,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0359",
+    id: "pdf-0333",
     question: "A network administrator is trying to create a subnet, which is the most efficient size possible, for 31 laptops. Which of the following network subnets would be best in this situation?",
     type: "single",
     choices: [
@@ -6524,13 +6052,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "A /27 subnet mask has 32 IP addresses, of which 30 are usable for hosts. This is the smallest subnet that can accommodate 31 laptops, as the other options have either too few or too many IP addresses. A /27 subnet mask is equivalent to 255.255.255.224 in decimal notation, and has a wildcard mask of 0.0.0.31. The network address is 10.10.10.0, and the broadcast address is 10.10.10.31. The usable host range is 10.10.10.1 to 10.10.10.30. 1: Subnet Cheat Sheet – 24 Subnet Mask, 30, 26, 27, 29, and other IP Address CIDR Network 2: IP Subnet Calculator",
+    explanation: "A /27 subnet mask has 32 IP addresses, of which 30 are usable for hosts. This is the smallest subnet that can accommodate 31 laptops, as the other options have either too few or too many IP addresses. A /27 subnet mask is equivalent to 255.255.255.224 in decimal notation, and has a wildcard mask of 0.0.0.31. The network address is 10.10.10.0, and the broadcast address is 10.10.10.31. The usable host range is 10.10.10.1 to 10.10.10.30. References 1: Subnet Cheat Sheet – 24 Subnet Mask, 30, 26, 27, 29, and other IP Address CIDR Network References 2: IP Subnet Calculator",
     topic: "1.7",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0360",
+    id: "pdf-0334",
     question: "A user calls the help desk to report being unable to reach a file server. The technician logs in to the user's computer and verifies that pings fall to respond back when trying to reach the file server. Which of the following would BEST help the technician verify whether the file server is reachable?",
     type: "single",
     choices: [
@@ -6548,14 +6076,14 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0361",
+    id: "pdf-0335",
     question: "A customer is adding fiber connectivity between adjacent buildings. A technician terminates the multimode cable to the fiber patch panel. After the technician connects the fiber patch cable, the indicator light does not come on. Which of the following should a technician try first to troubleshoot this issue?",
     type: "single",
     choices: [
       "Reverse the fibers.",
       "Reterminate the fibers.",
       "Verify the fiber size.",
-      "Examine the cable runs for visual faults.  Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)"
+      "Examine the cable runs for visual faults."
     ],
     correctAnswers: [
       0
@@ -6566,7 +6094,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0362",
+    id: "pdf-0336",
     question: "A company receives a cease-and-desist order from its ISP regarding prohibited torrent activity. Which of the following should be implemented to comply with the cease-and-desist order?",
     type: "single",
     choices: [
@@ -6584,7 +6112,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0363",
+    id: "pdf-0337",
     question: "Which of the following documents is MOST likely to be associated with identifying and documenting critical applications?",
     type: "single",
     choices: [
@@ -6602,7 +6130,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0364",
+    id: "pdf-0338",
     question: "A security engineer is trying to connect cameras to a 12-port PoE switch, but only eight cameras turn on. Which of the following should the engineer check first?",
     type: "single",
     choices: [
@@ -6614,13 +6142,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "The most likely reason why only eight cameras turn on is that the PoE switch does not have enough power budget to supply all 12 cameras. The engineer should check the voltage and wattage ratings of the PoE switch and the cameras, and make sure they are compatible and sufficient. The Ethernet cable type, transceiver compatibility, and DHCP addressing are less likely to cause this problem, as they would affect the data transmission rather than the power delivery. CompTIA Network+ N10-008 Certification Study Guide, page 181 CompTIA Network+ N10-008 Cert Guide, Deluxe Edition, page 352 PoE Troubleshooting: The Common PoE Errors and Solutions3",
+    explanation: "The most likely reason why only eight cameras turn on is that the PoE switch does not have enough power budget to supply all 12 cameras. The engineer should check the voltage and wattage ratings of the PoE switch and the cameras, and make sure they are compatible and sufficient. The Ethernet cable type, transceiver compatibility, and DHCP addressing are less likely to cause this problem, as they would affect the data transmission rather than the power delivery. References: ? CompTIA Network+ N10-008 Certification Study Guide, page 181 ? CompTIA Network+ N10-008 Cert Guide, Deluxe Edition, page 352 ? PoE Troubleshooting: The Common PoE Errors and Solutions3",
     topic: "5.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0365",
+    id: "pdf-0339",
     question: "Which of the following is most likely to be implemented to actively mitigate intrusions on a host device?",
     type: "single",
     choices: [
@@ -6638,7 +6166,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0366",
+    id: "pdf-0340",
     question: "Users in a branch can access an ln-house database server, but II is taking too long to fetch records. The analyst does not know whether the Issue is being caused by network latency. Which of the following will the analyst MOST likely use to retrieve the metrics that are needed to resolve this issue?",
     type: "single",
     choices: [
@@ -6657,7 +6185,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0367",
+    id: "pdf-0341",
     question: "Which of the following is a valid and cost-effective solution to connect a fiber cable into a network switch without available SFP ports?",
     type: "single",
     choices: [
@@ -6675,7 +6203,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0368",
+    id: "pdf-0342",
     question: "Which of the following focuses on application delivery?",
     type: "single",
     choices: [
@@ -6687,13 +6215,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "SaaS is the cloud computing model that focuses on application delivery. SaaS stands for Software as a Service, which is a cloud computing model that provides software applications over the internet. SaaS allows customers to access and use software applications without installing or maintaining them on their own devices or servers. SaaS offers advantages such as scalability, accessibility, compatibility, and cost-effectiveness. Customers can use SaaS applications on demand and pay only for what they use. References: [CompTIA Network+ Certification Exam Objectives], What Is Software as a Service (SaaS)| IBM",
+    explanation: "SaaS is the cloud computing model that focuses on application delivery. SaaS stands for Software as a Service, which is a cloud computing model that provides software applications over the internet. SaaS allows customers to access and use software applications without installing or maintaining them on their own devices or servers. SaaS offers advantages such as scalability, accessibility, compatibility, and cost-effectiveness. Customers can use SaaS applications on demand and pay only for what they use. References: [CompTIA Network+ Certification Exam Objectives], What Is Software as a Service (SaaS)? | IBM",
     topic: "1.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0369",
+    id: "pdf-0343",
     question: "Which of the following fiber connector types is the most likely to be used on a network interface card?",
     type: "single",
     choices: [
@@ -6705,13 +6233,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "LC (local connector) is the most likely fiber connector type to be used on a network interface card, because it is a small form factor connector that can fit more interfaces on a single card. LC connectors use square connectors that have a locking mechanism on the top, similar to an RJ45 copper connector. LC connectors are also compatible with SFP (small form-factor pluggable) modules that are often used to link a gigabit Ethernet port with a fiber network12. Optical Fiber Connectors – CompTIA Network+ N10-007 – 2.11 CompTIA Network+ Certification Exam Objectives2",
+    explanation: "LC (local connector) is the most likely fiber connector type to be used on a network interface card, because it is a small form factor connector that can fit more interfaces on a single card. LC connectors use square connectors that have a locking mechanism on the top, similar to an RJ45 copper connector. LC connectors are also compatible with SFP (small form-factor pluggable) modules that are often used to link a gigabit Ethernet port with a fiber network12. References: ? Optical Fiber Connectors – CompTIA Network+ N10-007 – 2.11 ? CompTIA Network+ Certification Exam Objectives2",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0370",
+    id: "pdf-0344",
     question: "Users are reporting performance issues when attempting to access the main fileshare server. Which of the following steps should a network administrator perform next based on the network troubleshooting methodology?",
     type: "single",
     choices: [
@@ -6729,7 +6257,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0371",
+    id: "pdf-0345",
     question: "Which of the following BEST describes a north-south traffic flow?",
     type: "single",
     choices: [
@@ -6741,13 +6269,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A north-south traffic flow is a term used to describe the communication between a user or device outside the network and a server or service inside the network. For example, a public internet user accessing a published web server is a north-south traffic flow. This type of traffic flow typically crosses the network perimeter and requires security measures such as firewalls and VPNs. References: CompTIA Network+ N10-008 Certification Study Guide, page 16; The Official CompTIA Network+ Student Guide (Exam N10-008), page 1- 9. North-south traffic flow refers to the flow of traffic between the internal network of an organization and the external world. This type of traffic typically flows from the internet to the organization's internal network, and back again. Examples of north-south traffic flow include: A public internet user accessing a published web server A remote employee connecting to a VPN An email client sending email to an external server A customer connecting to an e-commerce website Your Partner of IT Exam",
+    explanation: "A north-south traffic flow is a term used to describe the communication between a user or device outside the network and a server or service inside the network. For example, a public internet user accessing a published web server is a north-south traffic flow. This type of traffic flow typically crosses the network perimeter and requires security measures such as firewalls and VPNs. References: CompTIA Network+ N10-008 Certification Study Guide, page 16; The Official CompTIA Network+ Student Guide (Exam N10-008), page 1- 9. North-south traffic flow refers to the flow of traffic between the internal network of an organization and the external world. This type of traffic typically flows from the internet to the organization's internal network, and back again. Examples of north-south traffic flow include: ? A public internet user accessing a published web server ? A remote employee connecting to a VPN ? An email client sending email to an external server ? A customer connecting to an e-commerce website References: ? CompTIA Network+ N10-008 Exam Objectives, Version 5.0, August 2022, page 12 ? CompTIA Network+ Certification Study Guide, Seventh Edition, Todd Lammle, Sybex, 2022, page 17",
     topic: "1.6",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0372",
+    id: "pdf-0346",
     question: "Which of the following, in addition to a password, can be asked of a user for MFA?",
     type: "single",
     choices: [
@@ -6759,13 +6287,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "MFA stands for Multi-Factor Authentication, which is a method of verifying the identity of a user by requiring two or more pieces of evidence that belong to different categories: something the user knows, something the user has, or something the user is. A password is something the user knows, and it is usually combined with another factor such as a PIN (Personal Identification Number) or a hard token (a physical device that generates a one- time code) that the user has. A favorite color or a mother’s maiden name are not suitable for MFA, as they are also something the user knows and can be easily guessed or compromised. 1: Multi-Factor Authentication – N10-008 CompTIA Network+ : 3.1 2: CompTIA Network+ Certification Exam Objectives, page 13 3: CompTIA Network+ N10-008 Certification Study Guide, page 250 4: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 14",
+    explanation: "MFA stands for Multi-Factor Authentication, which is a method of verifying the identity of a user by requiring two or more pieces of evidence that belong to different categories: something the user knows, something the user has, or something the user is. A password is something the user knows, and it is usually combined with another factor such as a PIN (Personal Identification Number) or a hard token (a physical device that generates a one- time code) that the user has. A favorite color or a mother’s maiden name are not suitable for MFA, as they are also something the user knows and can be easily guessed or compromised. References ? 1: Multi-Factor Authentication – N10-008 CompTIA Network+ : 3.1 ? 2: CompTIA Network+ Certification Exam Objectives, page 13 ? 3: CompTIA Network+ N10-008 Certification Study Guide, page 250 ? 4: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 14",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0373",
+    id: "pdf-0347",
     question: "Which of the following would be used to adjust resources dynamically for a virtual web server under variable loads?",
     type: "single",
     choices: [
@@ -6783,7 +6311,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0374",
+    id: "pdf-0348",
     question: "A network architect is developing documentation for an upcoming IPv4/IPv6 dual-stack implementation The architect wants to shorten the following IPv6 address: ef82:0000:00O0:000O:0O00:1ab1:1234:1bc2. Which of the following is the MOST appropriate shortened version?",
     type: "single",
     choices: [
@@ -6795,13 +6323,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "The most appropriate shortened version of the IPv6 address ef82:0000:00O0:000O:0O00:1ab1:1234:1bc2 is ef82::1ab1:1234:1bc2. IPv6 addresses are 128-bit hexadecimal values that are divided into eight groups of 16 bits each, separated by colons. IPv6 addresses can be shortened by using two rules: omitting leading zeros within each group, and replacing one or more consecutive groups of zeros with a double colon (::). Only one double colon can be used in an address. Applying these rules to the given address results in ef82::1ab1:1234:1bc2. References: CompTIA Network+ N10-008 Certification Study Guide, page 114; The Official CompTIA Network+ Student Guide (Exam N10-008), page 5-7. The Leader of IT Certification",
+    explanation: "The most appropriate shortened version of the IPv6 address ef82:0000:00O0:000O:0O00:1ab1:1234:1bc2 is ef82::1ab1:1234:1bc2. IPv6 addresses are 128-bit hexadecimal values that are divided into eight groups of 16 bits each, separated by colons. IPv6 addresses can be shortened by using two rules: omitting leading zeros within each group, and replacing one or more consecutive groups of zeros with a double colon (::). Only one double colon can be used in an address. Applying these rules to the given address results in ef82::1ab1:1234:1bc2. References: CompTIA Network+ N10-008 Certification Study Guide, page 114; The Official CompTIA Network+ Student Guide (Exam N10-008), page 5-7.",
     topic: "1.8",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0375",
+    id: "pdf-0349",
     question: "Which of the following routing technologies is used to prevent network failure at the gateway by protecting data traffic from a failed router?",
     type: "single",
     choices: [
@@ -6819,14 +6347,14 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0376",
+    id: "pdf-0350",
     question: "An IT administrator is creating an alias to the primary customer's domain. Which of the following DNS record types does this represent?",
     type: "single",
     choices: [
       "CNAME",
       "MX",
       "A",
-      "PTR Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)"
+      "PTR"
     ],
     correctAnswers: [
       0
@@ -6837,7 +6365,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0377",
+    id: "pdf-0351",
     question: "A VOIP phone is plugged in to a port but cannot receive calls. Which Of the following needs to be done on the port to address the issue?",
     type: "single",
     choices: [
@@ -6849,13 +6377,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "To enable a VOIP phone to receive calls on a port, the traffic needs to be tagged to the voice VLAN that is configured on the switch. This allows the phone to communicate with the voice network and the PBX server. Tagging the traffic also separates the voice traffic from the data traffic that may be coming from a computer connected to the phone. The port should be configured to tag the traffic for the voice VLAN and untag the traffic for the data VLAN1. Trunking all VLANs on the port is unnecessary and may cause security issues. Configuring the native VLAN is not relevant for this issue. Disabling VLANs would prevent the phone from working at all. Optical Fiber Connectors – CompTIA Network+ N10-007 – 2.13 VoIP and computer on separate VLANs through one cable1",
+    explanation: "To enable a VOIP phone to receive calls on a port, the traffic needs to be tagged to the voice VLAN that is configured on the switch. This allows the phone to communicate with the voice network and the PBX server. Tagging the traffic also separates the voice traffic from the data traffic that may be coming from a computer connected to the phone. The port should be configured to tag the traffic for the voice VLAN and untag the traffic for the data VLAN1. Trunking all VLANs on the port is unnecessary and may cause security issues. Configuring the native VLAN is not relevant for this issue. Disabling VLANs would prevent the phone from working at all. References: Optical Fiber Connectors – CompTIA Network+ N10-007 – 2.13 ? VoIP and computer on separate VLANs through one cable1",
     topic: "2.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0378",
+    id: "pdf-0352",
     question: "A network administrator installed an additional IDF during a building expansion project. Which of the following documents need to be updated to reflect the change? (Select TWO).",
     type: "multiple",
     choices: [
@@ -6876,8 +6404,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0379",
-    question: "An IT intern moved the location of a WAP from one conference room to another. The WAP was unable to boot following the move. Which of the following should be used to fix the issue? Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+    id: "pdf-0353",
+    question: "An IT intern moved the location of a WAP from one conference room to another. The WAP was unable to boot following the move. Which of the following should be used to fix the issue?",
     type: "single",
     choices: [
       "Antenna",
@@ -6888,13 +6416,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "A PoE injector is a device that provides power over Ethernet (PoE) to a WAP or other network device that does not have a built-in power supply. A PoE injector connects to a power outlet and an Ethernet cable, and sends both power and data to the WAP. If the WAP was moved to a location where there is no power outlet or PoE switch, it would need a PoE injector to boot up. Part 3 of the current page talks about PoE and PoE injectors as a way to power WAPs. [This article] explains how PoE injectors work and how to use them.",
+    explanation: "A PoE injector is a device that provides power over Ethernet (PoE) to a WAP or other network device that does not have a built-in power supply. A PoE injector connects to a power outlet and an Ethernet cable, and sends both power and data to the WAP. If the WAP was moved to a location where there is no power outlet or PoE switch, it would need a PoE injector to boot up. References: ? Part 3 of the current page talks about PoE and PoE injectors as a way to power WAPs. ? [This article] explains how PoE injectors work and how to use them.",
     topic: "5.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0380",
+    id: "pdf-0354",
     question: "A network administrator is configuring a new switch and wants to connect two ports to the core switch to ensure redundancy. Which of the following configurations would meet this requirement?",
     type: "single",
     choices: [
@@ -6906,13 +6434,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Link aggregation is a technique that allows multiple physical ports to be combined into a single logical channel, which provides increased bandwidth, load balancing, and redundancy. Link aggregation can be configured using protocols such as Link Aggregation Control Protocol (LACP) or static methods. Link aggregation is one of the common Ethernet switching features covered in Objective 2.3 of the CompTIA Network+ N10-008 certification exam1. Link aggregation can be used to connect two ports to the core switch to ensure redundancy23. Link aggregation can be configured using LACP or static methods23. 1: CompTIA Network+ Certification Exam Objectives, page 5 2: Interface Configurations – N10-008 CompTIA Network+ : 2.3 3: CompTIA Network+ N10-008 Cert Guide, Chapter 11, page 323",
+    explanation: "Link aggregation is a technique that allows multiple physical ports to be combined into a single logical channel, which provides increased bandwidth, load balancing, and redundancy. Link aggregation can be configured using protocols such as Link Aggregation Control Protocol (LACP) or static methods. References ? Link aggregation is one of the common Ethernet switching features covered in Objective 2.3 of the CompTIA Network+ N10-008 certification exam1. ? Link aggregation can be used to connect two ports to the core switch to ensure redundancy23. ? Link aggregation can be configured using LACP or static methods23. 1: CompTIA Network+ Certification Exam Objectives, page 5 2: Interface Configurations – N10-008 CompTIA Network+ : 2.3 3: CompTIA Network+ N10-008 Cert Guide, Chapter 11, page 323",
     topic: "2.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0381",
+    id: "pdf-0355",
     question: "Which of the following is a security flaw in an application or network?",
     type: "single",
     choices: [
@@ -6930,25 +6458,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0382",
+    id: "pdf-0356",
     question: "A technician received a report that some users in a large, 30-floor building are having intermittent connectivity issues. Users on each floor have stable connectivity, but do not have connectivity to other floors. Which of the following devices is MOST likely causing the issue?",
     type: "single",
     choices: [
       "User devices",
-      "Edge devices Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+      "Edge devices",
       "Access switch",
       "Core switch"
     ],
     correctAnswers: [
       3
     ],
-    explanation: "A core switch is the most likely device causing the issue where users on each floor have stable connectivity, but do not have connectivity to other floors. A core switch is a high-performance switch that connects multiple access switches in a network. An access switch is a switch that connects end devices, such as computers and printers, to the network. A core switch acts as the backbone of the network, providing interconnection and routing between different subnets or VLANs. If the core switch is malfunctioning or misconfigured, it can prevent communication between different segments of the network, resulting in intermittent connectivity issues. References: [CompTIA Network+ Certification Exam Objectives], Core Switch vs Access Switch: What Are the Differences",
+    explanation: "A core switch is the most likely device causing the issue where users on each floor have stable connectivity, but do not have connectivity to other floors. A core switch is a high-performance switch that connects multiple access switches in a network. An access switch is a switch that connects end devices, such as computers and printers, to the network. A core switch acts as the backbone of the network, providing interconnection and routing between different subnets or VLANs. If the core switch is malfunctioning or misconfigured, it can prevent communication between different segments of the network, resulting in intermittent connectivity issues. References: [CompTIA Network+ Certification Exam Objectives], Core Switch vs Access Switch: What Are the Differences?",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0383",
+    id: "pdf-0357",
     question: "While setting up a new workstation, a technician discovers that the network connection is only 100 full duplex (FD), although it is connected to a gigabit switch. While reviewing the interface information in the switch CLI, the technician notes the port is operating at IOOFD but Shows many RX and TX errors. The technician moves the computer to another switchport and experiences the same issues. Which of the following is MOST likely the cause of the low data rate and port errors?",
     type: "single",
     choices: [
@@ -6966,7 +6494,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0384",
+    id: "pdf-0358",
     question: "A network technician has determined the cause of a network disruption. Which of the following is the NEXT step for the technician to perform?",
     type: "single",
     choices: [
@@ -6984,7 +6512,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0385",
+    id: "pdf-0359",
     question: "Which of the following architectures is used for FTP?",
     type: "single",
     choices: [
@@ -7002,7 +6530,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0386",
+    id: "pdf-0360",
     question: "A network administrator is working to configure a new device to provide Layer 2 connectivity to various endpoints including several WAPs. Which of the following devices will the administrator MOST likely configure?",
     type: "single",
     choices: [
@@ -7021,25 +6549,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0387",
+    id: "pdf-0361",
     question: "A network administrator is concerned about a rainbow table being used to help access network resources. Which of the following must be addressed to reduce the likelihood of a rainbow table being effective?",
     type: "single",
     choices: [
       "Password policy",
       "Remote access policy",
-      "Acceptable use policy Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+      "Acceptable use policy",
       "Data loss prevention policy"
     ],
     correctAnswers: [
       0
     ],
-    explanation: "A password policy must be addressed to reduce the likelihood of a rainbow table being effective. A rainbow table is a precomputed table of hashed passwords and their corresponding plaintext values. A rainbow table can be used to crack hashed passwords by performing a reverse lookup of the hash value in the table. A password policy is a set of rules and guidelines that define how passwords should be created, used, and managed in an organization. A password policy can help prevent rainbow table attacks by enforcing strong password requirements, such as length, complexity, expiration, and history. A strong password is one that is hard to guess or crack by using common methods such as brute force or dictionary attacks. References: [CompTIA Network+ Certification Exam Objectives], What Is Rainbow Table Attack| Kaspersky, Password Policy Best Practices | Thycotic",
+    explanation: "A password policy must be addressed to reduce the likelihood of a rainbow table being effective. A rainbow table is a precomputed table of hashed passwords and their corresponding plaintext values. A rainbow table can be used to crack hashed passwords by performing a reverse lookup of the hash value in the table. A password policy is a set of rules and guidelines that define how passwords should be created, used, and managed in an organization. A password policy can help prevent rainbow table attacks by enforcing strong password requirements, such as length, complexity, expiration, and history. A strong password is one that is hard to guess or crack by using common methods such as brute force or dictionary attacks. References: [CompTIA Network+ Certification Exam Objectives], What Is Rainbow Table Attack? | Kaspersky, Password Policy Best Practices | Thycotic",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0388",
+    id: "pdf-0362",
     question: "A technician is working on a ticket for a user in the human resources department who received a new PC that does not connect to the internet. All users in human resources can access the internet. The technician can ping the PC from the human resources router but not from the IT network. Which of the following is the most likely cause of the issue?",
     type: "single",
     choices: [
@@ -7051,13 +6579,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "An incorrect default gateway can cause a PC to not connect to the internet, because the default gateway is the device that routes traffic from the local network to other networks. If the PC has a wrong default gateway configured, it may not be able to reach the internet router or the IT network router. The technician can ping the PC from the human resources router because they are on the same local network, but not from the IT network router because they are on different networks. A duplicate IP address can cause a PC to not communicate with other devices on the same network, because the IP address is the unique identifier of a device on a network. If two devices have the same IP address, they may cause IP conflicts and packet loss. However, a duplicate IP address would not prevent the technician from pinging the PC from the human resources router, because they are on the same network. A misconfigured RIP can cause a router to not learn or advertise routes to other networks, because RIP is a routing protocol that dynamically exchanges routing information between routers. If a router has a wrong RIP configuration, it may not be able to reach or share routes with other routers. However, a misconfigured RIP would not affect the PC’s connectivity to the internet, because the PC does not use RIP. An improper VLAN assignment can cause a PC to not communicate with other devices on the same or different networks, because a VLAN is a logical segmentation of a network that isolates traffic based on criteria such as function, security, or performance. If a PC is assigned to a wrong VLAN, it may not be able to access the resources or services that it needs. However, an improper VLAN assignment would not prevent the technician from pinging the PC from the human resources router, because they are on the same physical network. What is a Default GatewayWhat’s an IP Conflict and How Do You Resolve ItWhat is RIP (Routing Information Protocol)What is a VLANHow to Set Up a VLAN Network CompTIA Network+ Certification All-in-One Exam Guide, Eighth Edition (Exam N10-008)",
+    explanation: "An incorrect default gateway can cause a PC to not connect to the internet, because the default gateway is the device that routes traffic from the local network to other networks. If the PC has a wrong default gateway configured, it may not be able to reach the internet router or the IT network router. The technician can ping the PC from the human resources router because they are on the same local network, but not from the IT network router because they are on different networks. A duplicate IP address can cause a PC to not communicate with other devices on the same network, because the IP address is the unique identifier of a device on a network. If two devices have the same IP address, they may cause IP conflicts and packet loss. However, a duplicate IP address would not prevent the technician from pinging the PC from the human resources router, because they are on the same network. A misconfigured RIP can cause a router to not learn or advertise routes to other networks, because RIP is a routing protocol that dynamically exchanges routing information between routers. If a router has a wrong RIP configuration, it may not be able to reach or share routes with other routers. However, a misconfigured RIP would not affect the PC’s connectivity to the internet, because the PC does not use RIP. An improper VLAN assignment can cause a PC to not communicate with other devices on the same or different networks, because a VLAN is a logical segmentation of a network that isolates traffic based on criteria such as function, security, or performance. If a PC is assigned to a wrong VLAN, it may not be able to access the resources or services that it needs. However, an improper VLAN assignment would not prevent the technician from pinging the PC from the human resources router, because they are on the same physical network. References What is a Default Gateway? What’s an IP Conflict and How Do You Resolve It? What is RIP (Routing Information Protocol)? What is a VLAN? How to Set Up a VLAN Network CompTIA Network+ Certification All-in-One Exam Guide, Eighth Edition (Exam N10-008)",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0389",
+    id: "pdf-0363",
     question: "A technician completed troubleshooting and was able to fix an issue. Which of the following is the BEST method the technician can use to pass along the exact steps other technicians should follow in case the issue arises again?",
     type: "single",
     choices: [
@@ -7075,7 +6603,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0390",
+    id: "pdf-0364",
     question: "A network resource was accessed by an outsider as a result of a successful phishing campaign. Which of the following strategies should be employed to mitigate the effects of phishing?",
     type: "single",
     choices: [
@@ -7087,13 +6615,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Multifactor authentication is a security measure that requires users to provide multiple pieces of evidence before they can access a network resource. This could include requiring users to enter a username, password, and a code sent to the user's mobile phone before they are allowed access. This ensures that the user is who they say they are, reducing the risk of malicious actors gaining access to network resources as a result of a successful phishing campaign. Your Partner of IT Exam",
+    explanation: "Multifactor authentication is a security measure that requires users to provide multiple pieces of evidence before they can access a network resource. This could include requiring users to enter a username, password, and a code sent to the user's mobile phone before they are allowed access. This ensures that the user is who they say they are, reducing the risk of malicious actors gaining access to network resources as a result of a successful phishing campaign.",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0391",
+    id: "pdf-0365",
     question: "A network technician receives a support ticket concerning multiple users who are unable access the company's shared drive. The switch interface that the shared drive Is connected to is displaying die following: Which of the following is MOST likely the Issue?",
     type: "single",
     choices: [
@@ -7111,7 +6639,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0392",
+    id: "pdf-0366",
     question: "Which of the following ports is a secure protocol?",
     type: "single",
     choices: [
@@ -7129,7 +6657,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0393",
+    id: "pdf-0367",
     question: "Users are reporting intermittent Wi-Fi connectivity in specific parts of a building. Which of the following should the network administrator check FIRST when troubleshooting this issue? (Select TWO).",
     type: "multiple",
     choices: [
@@ -7150,7 +6678,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0394",
+    id: "pdf-0368",
     question: "After installing a new wireless access point, an engineer tests the device and sees that it is not performing at the rated speeds. Which of the following should the engineer do to troubleshoot the issue? (Select two).",
     type: "multiple",
     choices: [
@@ -7171,11 +6699,11 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0395",
+    id: "pdf-0369",
     question: "Which of the following documents dictates the uptimes that were agreed upon by the involved parties?",
     type: "single",
     choices: [
-      "MOU Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+      "MOU",
       "BYOD",
       "SLA",
       "NDA"
@@ -7189,7 +6717,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0396",
+    id: "pdf-0370",
     question: "A user took a laptop on a trip and made changes to the network parameters while at the airport. The user can access all internet websites but not corporate intranet websites. Which of the following is the most likely cause of the issue?",
     type: "single",
     choices: [
@@ -7201,13 +6729,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "DNS (Domain Name System) is a service that translates domain names into IP addresses. Corporate intranet websites are usually hosted on private IP addresses that are not accessible from the public internet. Therefore, the user’s laptop needs to use the correct DNS server that can resolve the intranet domain names to the private IP addresses. If the user changed the network parameters at the airport and did not revert them back, the laptop might be using a public DNS server that does not have the records for the intranet websites. This would cause the user to access all internet websites but not corporate intranet websites. Your Partner of IT Exam",
-    topic: "1.7",
+    explanation: "DNS (Domain Name System) is a service that translates domain names into IP addresses. Corporate intranet websites are usually hosted on private IP addresses that are not accessible from the public internet. Therefore, the user’s laptop needs to use the correct DNS server that can resolve the intranet domain names to the private IP addresses. If the user changed the network parameters at the airport and did not revert them back, the laptop might be using a public DNS server that does not have the records for the intranet websites. This would cause the user to access all internet websites but not corporate intranet websites. References: ? An Overview of DNS - N10-008 CompTIA Network+ : 1.61 ? DNS Configuration – CompTIA A+ 220-11012 ? CompTIA Network+ Certification Exam Objectives, page 53",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0397",
+    id: "pdf-0371",
     question: "To reduce costs and increase mobility, a Chief Technology Officer (CTO) wants to adopt cloud services for the organization and its affiliates. To reduce the impact for users, the CTO wants key services to run from the on-site data center and enterprise services to run in the cloud. Which of the following deployment models is the best choice for the organization?",
     type: "single",
     choices: [
@@ -7225,7 +6753,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0398",
+    id: "pdf-0372",
     question: "A firewall administrator observes log entries of traffic being allowed to a web server on port 80 and port 443. The policy for this server is to only allow traffic on port 443. The firewall administrator needs to investigate how this change occurred to prevent a reoccurrence. Which of the following should the firewall administrator do next?",
     type: "single",
     choices: [
@@ -7243,7 +6771,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0399",
+    id: "pdf-0373",
     question: "A network administrator wants to test the throughput of a new metro Ethernet circuit to verify that its performance matches the requirements specified m the SLA. Which of the following would BEST help measure the throughput?",
     type: "single",
     choices: [
@@ -7261,13 +6789,13 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0400",
+    id: "pdf-0374",
     question: "A technician was cleaning a storage closet and found a box of transceivers labeled 8Gbps. Which of the following protocols uses those transceivers?",
     type: "single",
     choices: [
       "Coaxial over Ethernet",
       "Internet Small Computer Systems Interface",
-      "Fibre Channel Your Partner of IT Exam  visit - https://www.exambible.com  \fWe recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+      "Fibre Channel",
       "Gigabit interface converter"
     ],
     correctAnswers: [
@@ -7279,7 +6807,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0401",
+    id: "pdf-0375",
     question: "Which of the following commands can be used to display the IP address, subnet address, gateway address, and DNS address on a Windows computer?",
     type: "single",
     choices: [
@@ -7297,7 +6825,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0402",
+    id: "pdf-0376",
     question: "A company wants to invest in new hardware for the core network infrastructure. The management team requires that the infrastructure be capable of being repaired in less than 60 minutes if any major part fails. Which of the following metrics is MOST likely associated with this requirement?",
     type: "single",
     choices: [
@@ -7315,7 +6843,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0403",
+    id: "pdf-0377",
     question: "Which of the following cloud components can filter inbound and outbound traffic between cloud resources?",
     type: "single",
     choices: [
@@ -7327,13 +6855,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Your Partner of IT Exam",
+    explanation: "Network security groups are cloud components that can filter inbound and outbound traffic between cloud resources based on rules and priorities. Network security groups can be applied to virtual machines, subnets, or network interfaces to control the network access and security. Network security groups can allow or deny traffic based on the source, destination, port, and protocol of the packets. Network security groups are different from NAT gateways, service endpoints, and virtual private clouds, which are other cloud components that have different functions and purposes. References ? 1: Network Security Groups – N10-008 CompTIA Network+ : 3.2 ? 2: CompTIA Network+ N10-008 Certification Study Guide, page 329-330 ? 3: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 17 ? 4: CompTIA Network+ N10-008 Certification Practice Test, question 10",
     topic: "1.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0404",
+    id: "pdf-0378",
     question: "All packets arriving at an interface need to be fully analyzed. Which of me following features should be used to enable monitoring of the packets?",
     type: "single",
     choices: [
@@ -7351,7 +6879,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0405",
+    id: "pdf-0379",
     question: "A company has a geographically remote office. In order to connect to the internet, the company has decided to use a satellite WAN link. Which of the following is the GREATEST concern for this type of connection?",
     type: "single",
     choices: [
@@ -7369,7 +6897,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0406",
+    id: "pdf-0380",
     question: "Which of the following would be used to enforce and schedule critical updates with supervisory approval and include backup plans in case of failure?",
     type: "single",
     choices: [
@@ -7388,7 +6916,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0407",
+    id: "pdf-0381",
     question: "A security team updated a web server to require https:// in the URL. Although the IP address did not change, users report being unable to reach the site. Which of the following should the security team do to allow users to reach the server again?",
     type: "single",
     choices: [
@@ -7406,7 +6934,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0408",
+    id: "pdf-0382",
     question: "A security team would like to use a system in an isolated network to record the actions of potential attackers. Which of the following solutions is the security team implementing?",
     type: "single",
     choices: [
@@ -7424,26 +6952,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0409",
-    question: "Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) A network administrator is installing a new server in the data center. The administrator is concerned the amount of traffic generated will exceed 1GB. and higherthroughput NiCs are not available for installation. Which of the following is the BEST solution for this issue?",
-    type: "single",
-    choices: [
-      "Install an additional NIC and configure LACP.",
-      "Remove some of the applications from the server.",
-      "Configure the NIC to use fun duplex",
-      "Configure port mirroring to send traffic to another server.",
-      "Install a SSD to decrease data processing time."
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "No explanation provided.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0410",
+    id: "pdf-0383",
     question: "A network administrator requires redundant routers on the network, but only one default gateway is configurable on a workstation. Which of the following will allow for redundant routers with a single IP address?",
     type: "single",
     choices: [
@@ -7455,13 +6964,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Virtual Router Redundancy Protocol (VRRP) is a protocol that allows for redundant routers on the network with a single IP address. VRRP works by creating a virtual router that consists of one master router and one or more backup routers. The virtual router has its own IP address and MAC address that are shared among the routers in the group. The master router responds to traffic sent to the virtual router’s IP address, while the backup routers monitor the master router’s status. If the master router fails, one of the backup routers takes over as the new master router and continues to respond to traffic. This way, VRRP provides high availability and fault tolerance for the network. References: (page 230)",
+    explanation: "Virtual Router Redundancy Protocol (VRRP) is a protocol that allows for redundant routers on the network with a single IP address. VRRP works by creating a virtual router that consists of one master router and one or more backup routers. The virtual router has its own IP address and MAC address that are shared among the routers in the group. The master router responds to traffic sent to the virtual router’s IP address, while the backup routers monitor the master router’s status. If the master router fails, one of the backup routers takes over as the new master router and continues to respond to traffic. This way, VRRP provides high availability and fault tolerance for the network. References: https://www.comptia.org/training/books/network-n10-008-study-guide (page 230)",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0411",
+    id: "pdf-0384",
     question: "A network administrator Is looking at switch features and is unsure whether to purchase a model with PoE Which of the following devices that commonly utilize PoE should the administrator consider? (Select TWO)",
     type: "multiple",
     choices: [
@@ -7482,7 +6991,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0412",
+    id: "pdf-0385",
     question: "Which of the following cloud deployment models involves servers that are hosted at a company's property and are only used by that company?",
     type: "single",
     choices: [
@@ -7500,8 +7009,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0413",
-    question: "A network engineer is installing hardware in a newly renovated data center. Major concerns that were addressed during the renovation induded air circulation, building power redundancy, and the need for continuous monitoring. The network engineer IS creating alerts based on the following operation specifications: Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) Which of the following should the network engineer configure?",
+    id: "pdf-0386",
+    question: "A network engineer is installing hardware in a newly renovated data center. Major concerns that were addressed during the renovation induded air circulation, building power redundancy, and the need for continuous monitoring. The network engineer IS creating alerts based on the following operation specifications: Which of the following should the network engineer configure?",
     type: "single",
     choices: [
       "Environmental monitoring alerts for humidity greater than 95%",
@@ -7512,13 +7021,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "The alert that the network engineer should configure based on the operation specifications is SNMP traps to report when the chassis temperature exceeds 95°F (35°C). SNMP (Simple Network Management Protocol) is a protocol that allows network devices to communicate their status and performance information to a central management system, called an SNMP manager. SNMP traps are messages that are sent by network devices to notify the SNMP manager of an event or condition that requires attention, such as an error, a failure, or a threshold violation. In this case, the network engineer should configure SNMP traps on the network devices to send an alert when their chassis temperature exceeds 95°F (35°C), which is the maximum operating temperature specified in the table. This alert would help the network engineer monitor and troubleshoot any overheating issues that could affect the network performance or availability. CompTIA Network+ N10-008 Certification Study Guide, page 228; The Official CompTIA Network+ Student Guide (Exam N10-008), page 8-11.",
+    explanation: "The alert that the network engineer should configure based on the operation specifications is SNMP traps to report when the chassis temperature exceeds 95°F (35°C). SNMP (Simple Network Management Protocol) is a protocol that allows network devices to communicate their status and performance information to a central management system, called an SNMP manager. SNMP traps are messages that are sent by network devices to notify the SNMP manager of an event or condition that requires attention, such as an error, a failure, or a threshold violation. In this case, the network engineer should configure SNMP traps on the network devices to send an alert when their chassis temperature exceeds 95°F (35°C), which is the maximum operating temperature specified in the table. This alert would help the network engineer monitor and troubleshoot any overheating issues that could affect the network performance or availability. References: CompTIA Network+ N10-008 Certification Study Guide, page 228; The Official CompTIA Network+ Student Guide (Exam N10-008), page 8-11.",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0414",
+    id: "pdf-0387",
     question: "A network administrator wants to know which systems on the network are at risk of a known vulnerability. Which of the following should the administrator reference?",
     type: "single",
     choices: [
@@ -7531,31 +7040,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       4
     ],
-    explanation: "A Common Vulnerabilities and Exposures (CVE) is a publicly available database of known security vulnerabilities and exposures that affect various software and hardware products. A CVE entry provides a standardized identifier, a brief description, and references to related sources of information for each vulnerability or exposure. A network administrator can reference the CVE database to check if any of the systems on the network are affected by a known vulnerability, and if so, what are the potential impacts and mitigations. A Service Level Agreement (SLA) is a contract between a service provider and a customer that defines the expected level and quality of service, such as availability, performance, and security. An SLA does not provide information on specific vulnerabilities or exposures affecting the systems or services. A Patch Management Policy is a set of rules and procedures that govern how patches are applied to systems and software to fix bugs, improve functionality, or address security issues. A patch management policy can help prevent or reduce the risk of vulnerabilities or exposures, but it does not provide information on specific vulnerabilities or exposures affecting the systems or software. A Non-Disclosure Agreement (NDA) is a legal contract between two or more parties that prohibits the disclosure of confidential or proprietary information to unauthorized parties. An NDA does not provide information on specific vulnerabilities or exposures affecting the systems or information. A Site Survey Report is a document that summarizes the results of a physical inspection and assessment of a network site, such as the layout, infrastructure, equipment, and environmental conditions. A site survey report can help identify and resolve potential network issues, such as interference, signal strength, or coverage, but it does not provide information on specific vulnerabilities or exposures affecting the network devices or software. What is CVEWhat is a Service Level Agreement (SLA)Guide to Enterprise Patch Management Planning NDA, MSA, SOW and SLA. Confidentiality agreements when you outsource QA Site Survey Report",
+    explanation: "A Common Vulnerabilities and Exposures (CVE) is a publicly available database of known security vulnerabilities and exposures that affect various software and hardware products. A CVE entry provides a standardized identifier, a brief description, and references to related sources of information for each vulnerability or exposure. A network administrator can reference the CVE database to check if any of the systems on the network are affected by a known vulnerability, and if so, what are the potential impacts and mitigations. A Service Level Agreement (SLA) is a contract between a service provider and a customer that defines the expected level and quality of service, such as availability, performance, and security. An SLA does not provide information on specific vulnerabilities or exposures affecting the systems or services. A Patch Management Policy is a set of rules and procedures that govern how patches are applied to systems and software to fix bugs, improve functionality, or address security issues. A patch management policy can help prevent or reduce the risk of vulnerabilities or exposures, but it does not provide information on specific vulnerabilities or exposures affecting the systems or software. A Non-Disclosure Agreement (NDA) is a legal contract between two or more parties that prohibits the disclosure of confidential or proprietary information to unauthorized parties. An NDA does not provide information on specific vulnerabilities or exposures affecting the systems or information. A Site Survey Report is a document that summarizes the results of a physical inspection and assessment of a network site, such as the layout, infrastructure, equipment, and environmental conditions. A site survey report can help identify and resolve potential network issues, such as interference, signal strength, or coverage, but it does not provide information on specific vulnerabilities or exposures affecting the network devices or software. References What is CVE? What is a Service Level Agreement (SLA)? Guide to Enterprise Patch Management Planning NDA, MSA, SOW and SLA. Confidentiality agreements when you outsource QA Site Survey Report",
     topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0415",
-    question: "Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) A network administrator is setting up a new phone system and needs to define the location where VoIP phones can download configuration files. Which of the following DHCP services can be used to accomplish this task?",
-    type: "single",
-    choices: [
-      "Scope options",
-      "Exclusion ranges",
-      "Lease time",
-      "Relay"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "To define the location where VoIP phones can download configuration files, the network administrator can use scope options within the Dynamic Host Configuration Protocol (DHCP) service. Scope options are a set of values that can be configured within a DHCP scope, which defines a range of IP addresses that can be leased to clients on a network. One of the scope options that can be configured is the option for the location of the configuration file server, which specifies the URL or IP address of the server where the configuration files can be downloaded.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0416",
+    id: "pdf-0388",
     question: "A network administrator received a report staling a critical vulnerability was detected on an application that is exposed to the internet. Which of the following Is the appropriate NEXT step?",
     type: "single",
     choices: [
@@ -7573,7 +7064,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0417",
+    id: "pdf-0389",
     question: "A network deployment engineer is deploying a new single-channel 10G optical connection. Which of the following optics should the engineer MOST likely use to satisfy this requirement?",
     type: "single",
     choices: [
@@ -7591,7 +7082,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0418",
+    id: "pdf-0390",
     question: "After installing a series of Cat 8 keystones, a data center architect notices higher than normal interference during tests. Which of the following steps should the architect take to troubleshoot the issue?",
     type: "single",
     choices: [
@@ -7603,14 +7094,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Cat 8 keystones are shielded to prevent interference from external sources, but they also require proper grounding to avoid interference from within the cable. Wrapping the end connections with copper tape before terminating them is one way to ensure a good ground connection and reduce interference. Using passthrough modular crimping plugs, connecting the RX/TX wires to different pins, or running a speed test on a slow device are not relevant or effective steps to troubleshoot the issue. CompTIA Network+ N10-008 Certification Study Guide, page 191 CompTIA Network+ N10-008 Cert Guide, Deluxe Edition, page 362 CAT8 RJ45 Keystone Problem : r/HomeNetworking2 How to Terminate Cat8 Shielded Keystone Jacks3",
+    explanation: "Cat 8 keystones are shielded to prevent interference from external sources, but they also require proper grounding to avoid interference from within the cable. Wrapping the end connections with copper tape before terminating them is one way to ensure a good ground connection and reduce interference. Using passthrough modular crimping plugs, connecting the RX/TX wires to different pins, or running a speed test on a slow device are not relevant or effective steps to troubleshoot the issue. References: ? CompTIA Network+ N10-008 Certification Study Guide, page 191 ? CompTIA Network+ N10-008 Cert Guide, Deluxe Edition, page 362 ? CAT8 RJ45 Keystone Problem : r/HomeNetworking2 ? How to Terminate Cat8 Shielded Keystone Jacks3",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0419",
-    question: "Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As) Following the implementation of a BYOO policy. some users in a high-density environment report slowness over the wireless connection. Some wireless controller reports indicate high latency and airtime contention. Which of the following is the most probable root cause?",
+    id: "pdf-0391",
+    question: "Following the implementation of a BYOO policy. some users in a high-density environment report slowness over the wireless connection. Some wireless controller reports indicate high latency and airtime contention. Which of the following is the most probable root cause?",
     type: "single",
     choices: [
       "The AP is configured with 2.4GHz frequency, which the new personal devices do not support.",
@@ -7622,13 +7113,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Band-steering is a feature that allows an AP to steer dual-band capable clients to the less congested 5GHz frequency, leaving the 2.4GHz frequency for legacy clients. Without band- steering, the AP may have more clients competing for the same channel on the 2.4GHz frequency, resulting in high latency and airtime contention. According to the CompTIA Network+ Certification Exam Objectives, one of the topics covered in the exam is “Given a scenario, use appropriate wireless technologies and configurations”. One of the subtopics is “Band steering” 1. According to the PoliFi: Airtime Policy Enforcement for WiFi paper, “Band steering allows the access point to disable the 2.4 GHz band from probing the client device, so it responds only to the 5 GHz band, reducing the congestion on the 2.4 GHz band while taking advantage of the faster 5GHz band to improve user’s network experience.” 2. According to the Aruba Air Slice Tech Brief, “Air Slice minimizes airtime contention and efficiently groups Wi-Fi 6 and non-Wi-Fi 6 client devices to guarantee bit rate, and provide bounded latency and jitter simultaneously.” 3.",
+    explanation: "Band-steering is a feature that allows an AP to steer dual-band capable clients to the less congested 5GHz frequency, leaving the 2.4GHz frequency for legacy clients. Without band- steering, the AP may have more clients competing for the same channel on the 2.4GHz frequency, resulting in high latency and airtime contention. References: ? According to the CompTIA Network+ Certification Exam Objectives, one of the topics covered in the exam is “Given a scenario, use appropriate wireless technologies and configurations”. One of the subtopics is “Band steering” 1. ? According to the PoliFi: Airtime Policy Enforcement for WiFi paper, “Band steering allows the access point to disable the 2.4 GHz band from probing the client device, so it responds only to the 5 GHz band, reducing the congestion on the 2.4 GHz band while taking advantage of the faster 5GHz band to improve user’s network experience.” 2. ? According to the Aruba Air Slice Tech Brief, “Air Slice minimizes airtime contention and efficiently groups Wi-Fi 6 and non-Wi-Fi 6 client devices to guarantee bit rate, and provide bounded latency and jitter simultaneously.” 3.",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0420",
+    id: "pdf-0392",
     question: "Which of the following can be used to aggregate logs from different devices and would make analysis less difficult?",
     type: "single",
     choices: [
@@ -7640,14 +7131,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "SIEM stands for Security Information and Event Management, and it is a system that collects, normalizes, and analyzes log data from different sources in a centralized platform. SIEM can help identify security incidents, monitor network performance, and generate reports and alerts. SIEM can make log analysis less difficult by providing a unified view of the log data, correlating events across different devices, and applying rules and filters to detect anomalies and patterns12. References: 1: CompTIA Network+ N10-008 Cert Guide - Chapter 14: Network Monitoring32: Log Aggregation: What It Is & How It Works | Datadog4 Passing Certification Exams Made Easy",
+    explanation: "SIEM stands for Security Information and Event Management, and it is a system that collects, normalizes, and analyzes log data from different sources in a centralized platform. SIEM can help identify security incidents, monitor network performance, and generate reports and alerts. SIEM can make log analysis less difficult by providing a unified view of the log data, correlating events across different devices, and applying rules and filters to detect anomalies and patterns12. References: 1: CompTIA Network+ N10-008 Cert Guide - Chapter 14: Network Monitoring32: Log Aggregation: What It Is & How It Works | Datadog4",
     topic: "3.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0421",
-    question: "Which of the following can be used to identify users after an action has occurred? Your Partner of IT Exam visit - https://www.exambible.com We recommend you to try the PREMIUM N10-009 Dumps From Exambible https://www.exambible.com/N10-009-exam/ (111 Q&As)",
+    id: "pdf-0393",
+    question: "Which of the following can be used to identify users after an action has occurred?",
     type: "single",
     choices: [
       "Access control vestibule",
@@ -7658,13 +7149,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Cameras can be used to identify users after an action has occurred by recording their faces, clothing, or other distinctive features. Cameras are often used as a deterrent and a forensic tool for security purposes. Access control vestibules, asset tags, and motion detectors are not effective in identifying users, but rather in controlling access, tracking assets, and detecting movement. CompTIA Network+ N10-008 Certification Exam Objectives, Domain 5.0: Network Security, Subobjective 5.1: Summarize the importance of physical security controls, page 231 CompTIA Network+ Certification All-in-One Exam Guide, Eighth Edition (Exam N10-008), Chapter 18: Network Security, Section: Physical Security, page 7372",
-    topic: "1.4",
+    explanation: "Cameras can be used to identify users after an action has occurred by recording their faces, clothing, or other distinctive features. Cameras are often used as a deterrent and a forensic tool for security purposes. Access control vestibules, asset tags, and motion detectors are not effective in identifying users, but rather in controlling access, tracking assets, and detecting movement. References: CompTIA Network+ N10-008 Certification Exam Objectives, Domain 5.0: Network Security, Subobjective 5.1: Summarize the importance of physical security controls, page 231 CompTIA Network+ Certification All-in-One Exam Guide, Eighth Edition (Exam N10-008), Chapter 18: Network Security, Section: Physical Security, page 7372",
+    topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0422",
+    id: "pdf-0394",
     question: "Which of the following network types is composed of computers that can all communicate with one another with equal permissions and allows users to directly share what is on or attached to their computers?",
     type: "single",
     choices: [
@@ -7682,7 +7173,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0423",
+    id: "pdf-0395",
     question: "While using a secure conference call connection over a corporate VPN, a user moves from a cellular connection to a hotel wireless network. Although the wireless connection and the VPN show a connected status, no network connectivity is present. Which of the following is the most likely cause of this issue?",
     type: "single",
     choices: [
@@ -7700,7 +7191,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0424",
+    id: "pdf-0396",
     question: "A network administrator received complaints of intermittent network connectivity issues. The administrator investigates and finds that the network design contains potential loop scenarios. Which of the following should the administrator do?",
     type: "single",
     choices: [
@@ -7712,13 +7203,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Spanning tree is a protocol that prevents network loops by dynamically disabling or enabling switch ports based on the network topology. Network loops can cause Your Partner of IT Exam",
+    explanation: "Spanning tree is a protocol that prevents network loops by dynamically disabling or enabling switch ports based on the network topology. Network loops can cause intermittent connectivity issues, such as broadcast storms, MAC address table instability, and multiple frame transmission. By enabling spanning tree, the network administrator can ensure that there is only one active path between any two network devices at any given time. References: ? CompTIA Network+ N10-008 Certification Exam Objectives, page 91 ? CompTIA Network+ Cert Guide: Switching and Virtual LANs, page 172",
     topic: "2.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0425",
+    id: "pdf-0397",
     question: "Which of the following situations would require an engineer to configure subinterfaces?",
     type: "single",
     choices: [
@@ -7736,7 +7227,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0426",
+    id: "pdf-0398",
     question: "A technician is equipped with a tablet, a smartphone, and a laptop to troubleshoot a switch with the help of support over the phone. However, the technician is having issues interconnecting all these tools in troubleshooting the switch. Which Of the following should the technician use to gain connectivity?",
     type: "single",
     choices: [
@@ -7754,7 +7245,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0427",
+    id: "pdf-0399",
     question: "A network technician is responding to an issue with a local company. To which of the following documents should the network technician refer to determine the scope of the issue?",
     type: "single",
     choices: [
@@ -7766,13 +7257,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "SLA stands for Service Level Agreement, and it is a contract that defines the expectations and responsibilities between a service provider and a customer. SLA can specify the quality, availability, and performance metrics of the service, as well as the penalties for non-compliance and the procedures for resolving issues. Your Partner of IT Exam",
-    topic: "1.4",
+    explanation: "SLA stands for Service Level Agreement, and it is a contract that defines the expectations and responsibilities between a service provider and a customer. SLA can specify the quality, availability, and performance metrics of the service, as well as the penalties for non-compliance and the procedures for resolving issues. SLA can help the network technician determine the scope of the issue by providing the baseline and target values for the service, the escalation process and contacts, and the service credits or remedies for the customer45. CompTIA Network+ N10-008 Cert Guide - Chapter 15: Network Troubleshooting Methodology35: What is a Service Level Agreement (SLA)? | ITIL | AXELOS",
+    topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0428",
+    id: "pdf-0400",
     question: "A company has been added to an unapproved list because of spam. The network administrator confirmed that a workstation was infected by malware. Which of the following processes did the administrator use to identify the root cause?",
     type: "single",
     choices: [
@@ -7784,13 +7275,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "One possible process that the administrator used to identify the root cause of the spam issue is traffic analysis. Traffic analysis is a technique that monitors and analyzes the network traffic that flows between devices or applications. Traffic analysis can help troubleshoot network problems by identifying the source, destination, volume, frequency, and content of the network packets12. To use traffic analysis to identify the root cause of the spam issue, the administrator could follow these steps: Install a traffic analysis tool on the server or a device that is connected to the same network as the server, such as Wireshark3, tcpdump4, or Microsoft Network Monitor5. Start capturing the network traffic and filter it by using the IP address or hostname of the server, or by using a specific port or protocol that is used by the email service, such as SMTP (port 25), POP3 (port 110), or IMAP (port 143). Analyze the filtered traffic and look for any signs of abnormal or malicious activity, such as high volume of outgoing emails, unknown recipients, suspicious attachments, or spam keywords. Trace back the source of the spam emails to the infected workstation by using its IP address or MAC address. Isolate and clean up the infected workstation by using an antivirus or malware removal tool. The other options are not processes that the administrator used to identify the root cause of the spam issue. Availability monitoring is a technique that measures and reports the uptime and downtime of a network device or service. Availability monitoring can help troubleshoot network problems by detecting any failures or outages that affect the network performance. Baseline metrics are a set of standard measurements that establish the normal behavior or performance of a network device or service. Baseline metrics can help troubleshoot network problems by comparing the current state of the network with the expected state and identifying any deviations or anomalies. Network discovery is a technique that scans and maps the network devices and services that are connected to a network. Network discovery can help troubleshoot network problems by providing a comprehensive and updated view of the network topology and configuration.",
+    explanation: "One possible process that the administrator used to identify the root cause of the spam issue is traffic analysis. Traffic analysis is a technique that monitors and analyzes the network traffic that flows between devices or applications. Traffic analysis can help troubleshoot network problems by identifying the source, destination, volume, frequency, and content of the network packets12. To use traffic analysis to identify the root cause of the spam issue, the administrator could follow these steps: ? Install a traffic analysis tool on the server or a device that is connected to the same network as the server, such as Wireshark3, tcpdump4, or Microsoft Network Monitor5. ? Start capturing the network traffic and filter it by using the IP address or hostname of the server, or by using a specific port or protocol that is used by the email service, such as SMTP (port 25), POP3 (port 110), or IMAP (port 143). ? Analyze the filtered traffic and look for any signs of abnormal or malicious activity, such as high volume of outgoing emails, unknown recipients, suspicious attachments, or spam keywords. ? Trace back the source of the spam emails to the infected workstation by using its IP address or MAC address. ? Isolate and clean up the infected workstation by using an antivirus or malware removal tool. The other options are not processes that the administrator used to identify the root cause of the spam issue. Availability monitoring is a technique that measures and reports the uptime and downtime of a network device or service. Availability monitoring can help troubleshoot network problems by detecting any failures or outages that affect the network performance. Baseline metrics are a set of standard measurements that establish the normal behavior or performance of a network device or service. Baseline metrics can help troubleshoot network problems by comparing the current state of the network with the expected state and identifying any deviations or anomalies. Network discovery is a technique that scans and maps the network devices and services that are connected to a network. Network discovery can help troubleshoot network problems by providing a comprehensive and updated view of the network topology and configuration.",
     topic: "3.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0429",
+    id: "pdf-0401",
     question: "An attacker sends more connection requests than a server can handle, causing the server to crash- Which of the following types of attacks is this an example of?",
     type: "single",
     choices: [
@@ -7802,13 +7293,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "A denial-of-service (DoS) attack is an example of an attack where an attacker sends more connection requests than a server can handle, causing the server to crash. A DoS attack is a type of cyberattack that aims to disrupt the normal functioning of a network service or resource by overwhelming it with excessive or malformed traffic. A DoS attack can prevent legitimate users from accessing the service or resource, resulting in degraded performance, unavailability, or data loss. A DoS attack can target various network layers, protocols, or components, such as servers, routers, firewalls, or applications. References: [CompTIA Network+ Certification Exam Objectives], What Is a Denial-of-Service (DoS) Attack| Cisco",
+    explanation: "A denial-of-service (DoS) attack is an example of an attack where an attacker sends more connection requests than a server can handle, causing the server to crash. A DoS attack is a type of cyberattack that aims to disrupt the normal functioning of a network service or resource by overwhelming it with excessive or malformed traffic. A DoS attack can prevent legitimate users from accessing the service or resource, resulting in degraded performance, unavailability, or data loss. A DoS attack can target various network layers, protocols, or components, such as servers, routers, firewalls, or applications. References: [CompTIA Network+ Certification Exam Objectives], What Is a Denial-of-Service (DoS) Attack? | Cisco",
     topic: "4.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0430",
+    id: "pdf-0402",
     question: "Which of the following is MOST appropriate for enforcing bandwidth limits when the performance of an application is not affected by the use of buffering but is heavily impacted by packet drops?",
     type: "single",
     choices: [
@@ -7826,7 +7317,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0431",
+    id: "pdf-0403",
     question: "Which of the following is most likely responsible for the security and handling of personal data in Europe?",
     type: "single",
     choices: [
@@ -7838,13 +7329,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "GDPR stands for General Data Protection Regulation, which is a European Union regulation on information privacy and security. It applies to any organization that collects or processes personal data of individuals in the EU, and it sets out rules and requirements for data protection, consent, breach notification, and enforcement1 References1:",
+    explanation: "GDPR stands for General Data Protection Regulation, which is a European Union regulation on information privacy and security. It applies to any organization that collects or processes personal data of individuals in the EU, and it sets out rules and requirements for data protection, consent, breach notification, and enforcement1 References1: https://en.wikipedia.org/wiki/General_Data_Protection_Regulation",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0432",
+    id: "pdf-0404",
     question: "A network technician is investigating a trouble ticket for a user who does not have network connectivity. All patch cables between the wall jacks and computers in the building were upgraded over the weekend from Cat 5 to Cat 6. The newly installed cable is crimped with a TIA/EIA 568A on one end and a TIA/EIA 568B on the other end. Which of the following should the technician do to MOST likely fix the issue?",
     type: "single",
     choices: [
@@ -7862,26 +7353,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0433",
-    question: "A user notifies a network administrator about losing access to a remote file server. The network administrator is able to ping the server and verifies the current firewall rules do not block access to the network fileshare. Which of the following tools would help identify which ports are open on the remote file server?",
-    type: "single",
-    choices: [
-      "dig",
-      "nmap",
-      "tracert",
-      "nslookup"
-    ],
-    correctAnswers: [
-      1
-    ],
-    explanation: "nmap is the tool that would help identify which ports are open on the remote file server. nmap stands for Network Mapper, which is a free and open-source tool that can perform various network scanning and discovery tasks. nmap can help identify which ports are open on a remote device by sending probes or packets to different ports and analyzing the responses. nmap can also provide information about the operating system, services, versions, firewalls, or vulnerabilities of the remote device. nmap can be useful for network administrators, security professionals, or hackers to monitor, audit, or attack network devices. [CompTIA Network+ Certification Exam Objectives], Nmap - Free Security Scanner For Network Exploration & Security Audits",
-    topic: "5.5",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0434",
-    question: "The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As) The following DHCP scope was configured for a new VLAN dedicated to a large deployment of 325 loT sensors: The first 244 loT sensors were able to connect to the TFTP server, download the configuration file, and register to an loT management system. The other sensors are being shown as offline. Which of the following should be performed to determine the MOST likely cause of the partial deployment of the sensors?",
+    id: "pdf-0405",
+    question: "The following DHCP scope was configured for a new VLAN dedicated to a large deployment of 325 loT sensors: The first 244 loT sensors were able to connect to the TFTP server, download the configuration file, and register to an loT management system. The other sensors are being shown as offline. Which of the following should be performed to determine the MOST likely cause of the partial deployment of the sensors?",
     type: "single",
     choices: [
       "Check the gateway connectivity to the TFTP server.",
@@ -7898,7 +7371,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0435",
+    id: "pdf-0406",
     question: "Which of the following technologies would MOST likely De used to prevent the loss of connection between a virtual server and network storage devices?",
     type: "single",
     choices: [
@@ -7916,14 +7389,14 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0436",
+    id: "pdf-0407",
     question: "A technician monitors a switch interface and notices it is not forwarding frames on a trunked port. However, the cable and interfaces are in working order. Which of the following is MOST likely the cause of the issue?",
     type: "single",
     choices: [
       "STP policy",
       "Flow control",
       "802.1Q configuration",
-      "Frame size  The Leader of IT Certification  visit - https://www.certleader.com  \f100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)"
+      "Frame size"
     ],
     correctAnswers: [
       2
@@ -7934,7 +7407,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0437",
+    id: "pdf-0408",
     question: "Which of the following combinations of single cables and transceivers will allow a server to have 40GB of network throughput? (Select two).",
     type: "multiple",
     choices: [
@@ -7949,13 +7422,13 @@ export const pdfQuestions: Question[] = [
       2,
       3
     ],
-    explanation: "QSFP+ is a type of transceiver that supports 40 gigabit Ethernet (40GbE) over four lanes of 10 gigabit Ethernet (10GbE) each. QSFP+ stands for quad small formfactor pluggable plus, and it is a compact and hot-swappable module that plugs into a QSFP+ port on a network device. QSFP+ transceivers can support various types of cables and connectors, such as direct attach copper (DAC), active optical cable (AOC), or fiber optic cable. Multimode is a type of fiber optic cable that supports multiple modes of light propagation within the core. Multimode fiber optic cable can carry higher bandwidth and data rates than single-mode fiber optic cable, but over shorter distances. Multimode fiber optic cable is commonly used for short-reach applications, such as within a data center or a campus network. Multimode fiber optic cable can be paired with QSFP+ transceivers to achieve 40GbE connectivity. The other options are not correct because they do not support 40GbE. They are: SFP+. SFP+ is a type of transceiver that supports 10 gigabit Ethernet (10GbE) over a single lane. SFP+ stands for small form-factor pluggable plus, and it is a compact and hot-swappable module that plugs into an SFP+ port on a network device. SFP+ transceivers can support various types of cables and connectors, such as direct attach copper (DAC), active optical cable (AOC), or fiber optic cable. However, SFP+ transceivers cannot support 40GbE by themselves, unless they are used in a breakout configuration with a QSFP+ transceiver. SFP. SFP is a type of transceiver that supports 1 gigabit Ethernet (1GbE) over a single lane. SFP stands for small form-factor pluggable, and it is a compact and hot-swappable module that plugs into an SFP port on a network device. SFP transceivers can support various types of cables and connectors, such as twistedpair copper, coaxial cable, or fiber optic cable. However, SFP transceivers cannot support 40GbE by themselves, unless they are used in a breakout configuration with a QSFP+ transceiver. Cat 6a. Cat 6a is a type of twisted-pair copper cable that supports 10 gigabit Ethernet (10GbE) over distances up to 100 meters. Cat 6a stands for category 6 augmented, and it is an enhanced version of Cat 6 cable that offers better performance and reduced crosstalk. Cat 6a cable can be paired with 10Gbase-T transceivers to achieve 10GbE connectivity. However, Cat 6a cable cannot support 40GbE by itself, unless it is used in a breakout configuration with a QSFP+ transceiver. Cat 5e. Cat 5e is a type of twisted-pair copper cable that supports 1 gigabit Ethernet (1GbE) over distances up to 100 meters. Cat 5e stands for category 5 enhanced, and it is an improved version of Cat 5 cable that offers better performance and reduced crosstalk. Cat 5e cable can be paired with 1000base-T transceivers to achieve 1GbE connectivity. However, Cat 5e cable cannot support 40GbE by itself, unless it is used in a breakout configuration with a QSFP+ transceiver. References1: QSFP+ - an overview | ScienceDirect Topics2: Multimode Fiber - an overview | ScienceDirect Topics3: Network+ (Plus) Certification | CompTIA IT Certifications4: SFP+ - an overview | ScienceDirect Topics5: SFP - an overview | ScienceDirect Topics6: Cat 6a - an overview | ScienceDirect Topics7: [Cat 5e an overview | ScienceDirect Topics]",
+    explanation: "QSFP+ is a type of transceiver that supports 40 gigabit Ethernet (40GbE) over four lanes of 10 gigabit Ethernet (10GbE) each. QSFP+ stands for quad small formfactor pluggable plus, and it is a compact and hot-swappable module that plugs into a QSFP+ port on a network device. QSFP+ transceivers can support various types of cables and connectors, such as direct attach copper (DAC), active optical cable (AOC), or fiber optic cable. Multimode is a type of fiber optic cable that supports multiple modes of light propagation within the core. Multimode fiber optic cable can carry higher bandwidth and data rates than single-mode fiber optic cable, but over shorter distances. Multimode fiber optic cable is commonly used for short-reach applications, such as within a data center or a campus network. Multimode fiber optic cable can be paired with QSFP+ transceivers to achieve 40GbE connectivity. The other options are not correct because they do not support 40GbE. They are: ? SFP+. SFP+ is a type of transceiver that supports 10 gigabit Ethernet (10GbE) over a single lane. SFP+ stands for small form-factor pluggable plus, and it is a compact and hot-swappable module that plugs into an SFP+ port on a network device. SFP+ transceivers can support various types of cables and connectors, such as direct attach copper (DAC), active optical cable (AOC), or fiber optic cable. However, SFP+ transceivers cannot support 40GbE by themselves, unless they are used in a breakout configuration with a QSFP+ transceiver. ? SFP. SFP is a type of transceiver that supports 1 gigabit Ethernet (1GbE) over a single lane. SFP stands for small form-factor pluggable, and it is a compact and hot-swappable module that plugs into an SFP port on a network device. SFP transceivers can support various types of cables and connectors, such as twistedpair copper, coaxial cable, or fiber optic cable. However, SFP transceivers cannot support 40GbE by themselves, unless they are used in a breakout configuration with a QSFP+ transceiver. ? Cat 6a. Cat 6a is a type of twisted-pair copper cable that supports 10 gigabit Ethernet (10GbE) over distances up to 100 meters. Cat 6a stands for category 6 augmented, and it is an enhanced version of Cat 6 cable that offers better performance and reduced crosstalk. Cat 6a cable can be paired with 10Gbase-T transceivers to achieve 10GbE connectivity. However, Cat 6a cable cannot support 40GbE by itself, unless it is used in a breakout configuration with a QSFP+ transceiver. ? Cat 5e. Cat 5e is a type of twisted-pair copper cable that supports 1 gigabit Ethernet (1GbE) over distances up to 100 meters. Cat 5e stands for category 5 enhanced, and it is an improved version of Cat 5 cable that offers better performance and reduced crosstalk. Cat 5e cable can be paired with 1000base-T transceivers to achieve 1GbE connectivity. However, Cat 5e cable cannot support 40GbE by itself, unless it is used in a breakout configuration with a QSFP+ transceiver. References1: QSFP+ - an overview | ScienceDirect Topics2: Multimode Fiber - an overview | ScienceDirect Topics3: Network+ (Plus) Certification | CompTIA IT Certifications4: SFP+ - an overview | ScienceDirect Topics5: SFP - an overview | ScienceDirect Topics6: Cat 6a - an overview | ScienceDirect Topics7: [Cat 5e an overview | ScienceDirect Topics]",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0438",
+    id: "pdf-0409",
     question: "Which of the following DNS records maps an alias to a true name?",
     type: "single",
     choices: [
@@ -7973,7 +7446,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0439",
+    id: "pdf-0410",
     question: "A network administrator is reviewing the network device logs on a syslog server. The messages are normal but the stamps on the messages are incorrect. Which of the following actions should the administrator take to ensure the log message time stamps are correct?",
     type: "single",
     choices: [
@@ -7992,7 +7465,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0440",
+    id: "pdf-0411",
     question: "Network traffic is being compromised by DNS poisoning every time a company's router is connected to the internet. The network team detects a non-authorized DNS server being assigned to the network clients and remediates the incident by setting a trusted DNS server, but the issue occurs again after internet exposure. Which of the following best practices should be implemented on the router?",
     type: "single",
     choices: [
@@ -8010,7 +7483,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0441",
+    id: "pdf-0412",
     question: "Which of the following best describe the functions of Layer 2 of the OSI model? (Select two).",
     type: "multiple",
     choices: [
@@ -8025,13 +7498,13 @@ export const pdfQuestions: Question[] = [
       0,
       3
     ],
-    explanation: "Layer 2 of the OSI model, also known as the data link layer, is responsible for physical addressing and error detecting. Physical addressing refers to the use of MAC addresses to identify and locate devices on a network segment. Error detecting refers to the use of techniques such as checksums and CRCs to identify and correct errors in the data frames. OSI Model | Computer Networking | CompTIA1",
+    explanation: "Layer 2 of the OSI model, also known as the data link layer, is responsible for physical addressing and error detecting. Physical addressing refers to the use of MAC addresses to identify and locate devices on a network segment. Error detecting refers to the use of techniques such as checksums and CRCs to identify and correct errors in the data frames. References: ? OSI Model | Computer Networking | CompTIA1",
     topic: "1.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0442",
+    id: "pdf-0413",
     question: "A technician is investigating why a PC cannot reach a file server with the IP address 192.168.8.129. Given the following TCP/IP network configuration: Which of the following configurations on the PC is incorrect?",
     type: "single",
     choices: [
@@ -8049,7 +7522,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0443",
+    id: "pdf-0414",
     question: "Which of the following describes traffic going in and out of a data center from the internet?",
     type: "single",
     choices: [
@@ -8067,7 +7540,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0444",
+    id: "pdf-0415",
     question: "A network engineer needs to change an entire subnet of SLAAC-configured workstation addresses. Which of the following methods would be the best for the engineer to use?",
     type: "single",
     choices: [
@@ -8085,23 +7558,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0445",
-    question: "The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As) A network technician was recently onboarded to a company. A manager has tasked the technician with documenting the network and has provided the technician With partial information from previous documentation. Instructions: Click on each switch to perform a network discovery by entering commands into the terminal. Fill in the missing information using drop-down menus provided. The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)",
-    type: "single",
-    choices: [
-      "Mastered",
-      "Not Mastered"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "(Note: Ips will be change on each simulation task, so we have given example answer for the understanding) To perform a network discovery by entering commands into the terminal, you can use the following steps: Click on each switch to open its terminal window. Enter the command show ip interface brief to display the IP addresses and statuses of the switch interfaces. Enter the command show vlan brief to display the VLAN configurations and assignments of the switch interfaces. Enter the command show cdp neighbors to display the information about the neighboring devices that are connected to the switch. Fill in the missing information in the diagram using the drop-down menus provided. Here is an example of how to fill in the missing information for Core Switch 1: The IP address of Core Switch 1 is 192.168.1.1. The VLAN configuration of Core Switch 1 is VLAN 1: 192.168.1.0/24, VLAN 2: 192.168.2.0/24, VLAN 3: 192.168.3.0/24. The neighboring devices of Core Switch 1 are Access Switch 1 and Access Switch 2. The interfaces that connect Core Switch 1 to Access Switch 1 are GigabitEthernet0/1 and GigabitEthernet0/2. The interfaces that connect Core Switch 1 to Access Switch 2 are GigabitEthernet0/3 and GigabitEthernet0/4. You can use the same steps to fill in the missing information for Access Switch 1 and Access Switch 2.",
-    topic: "1.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0446",
+    id: "pdf-0416",
     question: "Which of the following should a network administrator configure when adding OT devices to an organization's architecture?",
     type: "single",
     choices: [
@@ -8113,13 +7570,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Network segmentation is the process of dividing a network into smaller subnets or segments, each with its own security policies and access controls. This can help isolate OT devices from IT devices, guest networks, and other potential threats, as well as improve network performance and efficiency. Network segmentation is a recommended security practice for OT environments, as it can limit the attack surface, contain the damage of a breach, and comply with regulatory standards.",
+    explanation: "Network segmentation is the process of dividing a network into smaller subnets or segments, each with its own security policies and access controls. This can help isolate OT devices from IT devices, guest networks, and other potential threats, as well as improve network performance and efficiency. Network segmentation is a recommended security practice for OT environments, as it can limit the attack surface, contain the damage of a breach, and comply with regulatory standards. https://sectrio.com/complete-guide-to-ot-network-segmentation/",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0447",
+    id: "pdf-0417",
     question: "Which of the following would be BEST suited for a long cable run with a 40Gbps bandwidth?",
     type: "single",
     choices: [
@@ -8137,7 +7594,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0448",
+    id: "pdf-0418",
     question: "A network technician recently installed 35 additional workstations. After installation, some users are unable to access network resources. Many of the original workstations that are experiencing the network access issue were offline when the new workstations were turned on. Which of the following is the MOST likely cause of this issue?",
     type: "single",
     choices: [
@@ -8155,7 +7612,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0449",
+    id: "pdf-0419",
     question: "A network engineer is troubleshooting application connectivity issues between a server and a client. The network engineer needs to view the certificate exchange between the two hosts. Which of the following tools should the network engineer use?",
     type: "single",
     choices: [
@@ -8173,8 +7630,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0450",
-    question: "A network technician needs to use an RFC1918 IP space for a new office that only has a single public IP address. Which of the following subnets should the The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As) technician use for the LAN?",
+    id: "pdf-0420",
+    question: "A network technician needs to use an RFC1918 IP space for a new office that only has a single public IP address. Which of the following subnets should the technician use for the LAN?",
     type: "single",
     choices: [
       "10.10.10.0/24",
@@ -8185,31 +7642,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The RFC1918 IP space is a set of private IP addresses that are not routable on the public Internet and can be used for internal networks. The RFC1918 IP space consists of three ranges: 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/161 Out of the four options, only A. 10.10.10.0/24 belongs to one of these ranges, specifically the 10.0.0.0/8 range. Therefore, the technician should use this subnet for the LAN. References1:",
+    explanation: "The RFC1918 IP space is a set of private IP addresses that are not routable on the public Internet and can be used for internal networks. The RFC1918 IP space consists of three ranges: 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/161 Out of the four options, only A. 10.10.10.0/24 belongs to one of these ranges, specifically the 10.0.0.0/8 range. Therefore, the technician should use this subnet for the LAN. References1: https://en.wikipedia.org/wiki/Private_network",
     topic: "1.7",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0451",
-    question: "Which of the following layers of the OSI model has new protocols activated when a user moves from a wireless to a wired connection?",
-    type: "single",
-    choices: [
-      "Data link",
-      "Network",
-      "Transport",
-      "Session"
-    ],
-    correctAnswers: [
-      0
-    ],
-    explanation: "\"The Data Link layer also determines how data is placed on the wire by using an access method. The wired access method, carrier-sense multiple access with collision detection (CSMA/CD), was once used by all wired Ethernet networks, but is automatically disabled on switched full-duplex links, which have been the norm for decades. Carrier- sense multiple access with collision avoidance (CSMA/CA) is used by wireless networks, in a similar fashion.\"",
-    topic: "1.1",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0452",
+    id: "pdf-0421",
     question: "An online gaming company needs a cloud solution that will allow for more virtual resources to be deployed when tournaments are held. The number of users who access the service increases during tournaments. The company also needs the resources to return to baseline levels once the resources are not needed in order to reduce cost. Which of the following cloud concepts would provide the best solution?",
     type: "single",
     choices: [
@@ -8221,14 +7660,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Elasticity is the ability of a cloud service to automatically adjust the amount of resources allocated to meet the changing demand of the users. Elasticity enables a cloud service to scale up or down resources quickly and efficiently, without requiring manual intervention or planning. Elasticity is ideal for scenarios where the demand is unpredictable, dynamic, or seasonal, such as online gaming tournaments. By using elasticity, the online gaming company can ensure optimal performance and user experience during peak times, while also saving costs and avoiding overprovisioning during off-peak times. The other options are not correct because they do not address the specific needs of the online gaming company. They are: •Scalability is the ability of a cloud service to handle an increase or decrease in the demand of the users by adding or removing resources. Scalability is similar to elasticity, but it is more manual, planned, and predictive, while elasticity is automatic, prompt, and reactive. Scalability is suitable for scenarios where the demand is steady, predictable, or gradual, such as a growing business or a long-term project. •Hybrid is a type of cloud model that combines two or more clouds, such as on-premises private, hosted private, or public, that can be centrally managed to enable interoperability for various use cases. Hybrid cloud can offer benefits such as flexibility, security, and cost- efficiency, but it does not directly address the need for dynamic resource allocation for the online gaming company. •Multitenancy is a feature of cloud services that allows multiple users or customers to share the same physical or virtual resources, such as servers, databases, or applications, while maintaining isolation and privacy. Multitenancy can offer benefits such as efficiency, scalability, and cost-effectiveness, but it does not directly address the need for dynamic resource allocation for the online gaming company. 1: Understand cloud concepts | Microsoft Press Store 2: What Is Hybrid Cloud- Cisco 3: Difference between Elasticity and Scalability in Cloud Computing 4: Scalability and Elasticity in Cloud Computing - GeeksforGeeks",
+    explanation: "Elasticity is the ability of a cloud service to automatically adjust the amount of resources allocated to meet the changing demand of the users. Elasticity enables a cloud service to scale up or down resources quickly and efficiently, without requiring manual intervention or planning. Elasticity is ideal for scenarios where the demand is unpredictable, dynamic, or seasonal, such as online gaming tournaments. By using elasticity, the online gaming company can ensure optimal performance and user experience during peak times, while also saving costs and avoiding overprovisioning during off-peak times. The other options are not correct because they do not address the specific needs of the online gaming company. They are: •Scalability is the ability of a cloud service to handle an increase or decrease in the demand of the users by adding or removing resources. Scalability is similar to elasticity, but it is more manual, planned, and predictive, while elasticity is automatic, prompt, and reactive. Scalability is suitable for scenarios where the demand is steady, predictable, or gradual, such as a growing business or a long-term project. •Hybrid is a type of cloud model that combines two or more clouds, such as on-premises private, hosted private, or public, that can be centrally managed to enable interoperability for various use cases. Hybrid cloud can offer benefits such as flexibility, security, and cost- efficiency, but it does not directly address the need for dynamic resource allocation for the online gaming company. •Multitenancy is a feature of cloud services that allows multiple users or customers to share the same physical or virtual resources, such as servers, databases, or applications, while maintaining isolation and privacy. Multitenancy can offer benefits such as efficiency, scalability, and cost-effectiveness, but it does not directly address the need for dynamic resource allocation for the online gaming company. References 1: Understand cloud concepts | Microsoft Press Store 2: What Is Hybrid Cloud? - Cisco 3: Difference between Elasticity and Scalability in Cloud Computing 4: Scalability and Elasticity in Cloud Computing - GeeksforGeeks",
     topic: "1.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0453",
-    question: "The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As) Which of the following disaster recovery metrics describes the average length of time a piece of equipment can be expected to operate normally?",
+    id: "pdf-0422",
+    question: "Which of the following disaster recovery metrics describes the average length of time a piece of equipment can be expected to operate normally?",
     type: "single",
     choices: [
       "RPO",
@@ -8239,13 +7678,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "MTBF is the disaster recovery metric that describes the average length of time a piece of equipment can be expected to operate normally. MTBF stands for mean time between failures, which is a measure of the reliability and availability of a device or system. MTBF is calculated by dividing the total operating time by the number of failures that occurred during that time. MTBF indicates how often a device or system fails and how long it can run without interruption. A higher MTBF means a lower failure rate and a longer operational life span. References: [CompTIA Network+ Certification Exam Objectives], What Is Mean Time Between Failures (MTBF)| Definition & Examples | Forcepoint",
+    explanation: "MTBF is the disaster recovery metric that describes the average length of time a piece of equipment can be expected to operate normally. MTBF stands for mean time between failures, which is a measure of the reliability and availability of a device or system. MTBF is calculated by dividing the total operating time by the number of failures that occurred during that time. MTBF indicates how often a device or system fails and how long it can run without interruption. A higher MTBF means a lower failure rate and a longer operational life span. References: [CompTIA Network+ Certification Exam Objectives], What Is Mean Time Between Failures (MTBF)? | Definition & Examples | Forcepoint",
     topic: "3.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0454",
+    id: "pdf-0423",
     question: "To comply with an industry regulation, all communication destined to a secure server should be logged and archived on a storage device. Which of the Mowing can be configured to fulfill this requirement?",
     type: "single",
     choices: [
@@ -8263,8 +7702,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0455",
-    question: "A network administrator is setting up a web-based application for a company. The application needs to be continually accessible to all end users. Which of the following would best ensure this need is fulfilled? The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)",
+    id: "pdf-0424",
+    question: "A network administrator is setting up a web-based application for a company. The application needs to be continually accessible to all end users. Which of the following would best ensure this need is fulfilled?",
     type: "single",
     choices: [
       "NIC teaming",
@@ -8281,7 +7720,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0456",
+    id: "pdf-0425",
     question: "A technician is investigating packet loss to a device that has varying data bursts throughout the day. Which of the following will the technician MOST likely configure to resolve the issue?",
     type: "single",
     choices: [
@@ -8299,25 +7738,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0457",
+    id: "pdf-0426",
     question: "An infrastructure company is implementing a cabling solution to connect sites on multiple continents. Which of the following cable types should the company use for this project?",
     type: "single",
     choices: [
       "Cat 7",
       "Single-mode",
       "Multimode",
-      "Cat 6  The Leader of IT Certification  visit - https://www.certleader.com  \f100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)"
+      "Cat 6"
     ],
     correctAnswers: [
       1
     ],
-    explanation: "Single-mode fiber is a type of optical fiber that has a small core diameter and allows only one mode of light to propagate. This reduces signal attenuation and increases transmission distance, making it suitable for long-distance communication networks. Single-mode fiber can carry data over thousands of kilometers without requiring repeaters or amplifiers. Single-mode fiber is also immune to electromagnetic interference and has a higher bandwidth than multimode fiber. Therefore, single-mode fiber is the best cable type for connecting sites on multiple continents. References: [CompTIA Network+ Certification Exam Objectives], [Single-mode optical fiber - Wikipedia] Single-mode fiber optic cable uses a single ray of light to transmit data. This allows it to achieve very low attenuation and high bandwidth. Multimode fiber optic cable uses multiple rays of light to transmit data. This results in higher attenuation and lower bandwidth than single-mode cable. Twisted pair copper cable uses two insulated copper wires to transmit data. It is less expensive than fiber optic cable, but it has higher attenuation and lower bandwidth. When choosing a cable type for a long-distance application, it is important to consider the following factors: Attenuation: The amount of signal loss that occurs over the length of the cable. Bandwidth: The amount of data that can be transmitted over the cable per second. Cost: The cost of the cable and installation. Single-mode fiber optic cable is the best choice for long-distance applications because it has the lowest attenuation and highest bandwidth of any cable type. However, it is also the most expensive cable type.",
+    explanation: "Single-mode fiber is a type of optical fiber that has a small core diameter and allows only one mode of light to propagate. This reduces signal attenuation and increases transmission distance, making it suitable for long-distance communication networks. Single-mode fiber can carry data over thousands of kilometers without requiring repeaters or amplifiers. Single-mode fiber is also immune to electromagnetic interference and has a higher bandwidth than multimode fiber. Therefore, single-mode fiber is the best cable type for connecting sites on multiple continents. References: [CompTIA Network+ Certification Exam Objectives], [Single-mode optical fiber - Wikipedia] Single-mode fiber optic cable uses a single ray of light to transmit data. This allows it to achieve very low attenuation and high bandwidth. Multimode fiber optic cable uses multiple rays of light to transmit data. This results in higher attenuation and lower bandwidth than single-mode cable. Twisted pair copper cable uses two insulated copper wires to transmit data. It is less expensive than fiber optic cable, but it has higher attenuation and lower bandwidth. When choosing a cable type for a long-distance application, it is important to consider the following factors: ? Attenuation: The amount of signal loss that occurs over the length of the cable. ? Bandwidth: The amount of data that can be transmitted over the cable per second. ? Cost: The cost of the cable and installation. Single-mode fiber optic cable is the best choice for long-distance applications because it has the lowest attenuation and highest bandwidth of any cable type. However, it is also the most expensive cable type.",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0458",
+    id: "pdf-0427",
     question: "A network technician is troubleshooting a connection to a web server. The Technician Is unable to ping the server but is able to verify connectivity to the web service using Tenet. Which of the following protocols is being blocked by me firewall?",
     type: "single",
     choices: [
@@ -8335,7 +7774,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0459",
+    id: "pdf-0428",
     question: "A technician is concerned about unauthorized personnel moving assets that are installed in a data center server rack. The technician installs a networked sensor that sends an alert when the server rack door is opened. Which of the following did the technician install?",
     type: "single",
     choices: [
@@ -8347,13 +7786,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Tamper detection is a physical security feature that can alert the technician when someone opens the server rack door without authorization. Tamper detection sensors can be installed inside the equipment or on the rack itself, and they can send an alert via email, SMS, or other methods. Tamper detection can help prevent unauthorized access, theft, or damage to the network assets. Physical Security – N10-008 CompTIA Network+ : 4.51",
+    explanation: "Tamper detection is a physical security feature that can alert the technician when someone opens the server rack door without authorization. Tamper detection sensors can be installed inside the equipment or on the rack itself, and they can send an alert via email, SMS, or other methods. Tamper detection can help prevent unauthorized access, theft, or damage to the network assets. References: ? Physical Security – N10-008 CompTIA Network+ : 4.51",
     topic: "1.8",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0460",
+    id: "pdf-0429",
     question: "A technician is consolidating a topology with multiple SSlDs into one unique SSiD deployment. Which of the following features will be possible after this new configuration?",
     type: "single",
     choices: [
@@ -8371,8 +7810,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0461",
-    question: "The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As) A network technician is investigating why a core switch is logging excessive amounts of data to the syslog server. The running configuration of the switch showed the following logging information: ip ssh logging events logging level debugging logging host 192.168.1.100 logging synchronous Which of the following changes should the technician make to best fix the issue?",
+    id: "pdf-0430",
+    question: "A network technician is investigating why a core switch is logging excessive amounts of data to the syslog server. The running configuration of the switch showed the following logging information: ip ssh logging events logging level debugging logging host 192.168.1.100 logging synchronous Which of the following changes should the technician make to best fix the issue?",
     type: "single",
     choices: [
       "Update the logging host IP.",
@@ -8383,13 +7822,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "The logging level debugging is the highest level of logging, which means that the switch will log every possible event, including low-priority and verbose messages. This can result in excessive amounts of data being sent to the syslog server, which can affect the performance and storage of the server. To fix the issue, the technician should adjust the logging level to a lower value, such as informational, warning, or error, depending on the desired level of detail and severity. This will reduce the amount of log data generated by the switch and only send the relevant and necessary messages to the syslog server.",
+    explanation: "The logging level debugging is the highest level of logging, which means that the switch will log every possible event, including low-priority and verbose messages. This can result in excessive amounts of data being sent to the syslog server, which can affect the performance and storage of the server. To fix the issue, the technician should adjust the logging level to a lower value, such as informational, warning, or error, depending on the desired level of detail and severity. This will reduce the amount of log data generated by the switch and only send the relevant and necessary messages to the syslog server. https://betterstack.com/community/guides/logging/log-levels-explained/",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0462",
+    id: "pdf-0431",
     question: "Which of the following protocols should be used when Layer 3 availability is of the highest concern?",
     type: "single",
     choices: [
@@ -8401,13 +7840,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "FHRP stands for First Hop Redundancy Protocol, which is a group of protocols that allow routers or switches to provide backup or failover for the default gateway in a network. FHRP ensures that the network traffic can reach its destination even if the primary gateway fails or becomes unavailable. Some examples of FHRP protocols are HSRP, VRRP, and GLBP. 1: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 18 2: CompTIA Network+ N10-008 Certification Practice Test, question 9 3: CompTIA Network+ Study Guide: Exam N10-008, 5th Edition, page 263 4: CompTIA Network+ (N10-008) Practice Exam w/PBQ & Solution, question 5 5: What’s on the CompTIA Network+ 008 certification| CompTIA, section 3.1",
+    explanation: "FHRP stands for First Hop Redundancy Protocol, which is a group of protocols that allow routers or switches to provide backup or failover for the default gateway in a network. FHRP ensures that the network traffic can reach its destination even if the primary gateway fails or becomes unavailable. Some examples of FHRP protocols are HSRP, VRRP, and GLBP. References ? 1: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 18 ? 2: CompTIA Network+ N10-008 Certification Practice Test, question 9 ? 3: CompTIA Network+ Study Guide: Exam N10-008, 5th Edition, page 263 ? 4: CompTIA Network+ (N10-008) Practice Exam w/PBQ & Solution, question 5 ? 5: What’s on the CompTIA Network+ 008 certification? | CompTIA, section 3.1",
     topic: "2.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0463",
+    id: "pdf-0432",
     question: "Which of the following most likely occurs when an attacker is between the target and a legitimate server?",
     type: "single",
     choices: [
@@ -8419,13 +7858,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "An on-path attack (also known as a man-in-the-middle attack) is a type of security attack where the attacker places themselves between two devices (often a web browser and a web server) and intercepts or modifies communications between the two1. The attacker can then collect information as well as impersonate either of the two agents. For example, an on-path attacker could capture login credentials, redirect traffic to malicious sites, or inject malware into legitimate web pages. The other options are not correct because they describe different types of attacks: •IP spoofing is the practice of forging the source IP address of a packet to make it appear as if it came from a trusted or authorized source2. •VLAN hopping is a technique that allows an attacker to access a VLAN that they are not authorized to access by sending packets with a modified VLAN tag3. •Rogue DHCP is a scenario where an unauthorized DHCP server offers IP configuration parameters to clients on a network, potentially causing network disruption or redirection to malicious sites4. 2: Understanding Targeted Attacks: What is a Targeted Attack3: Types of attacks - Security on the web | MDN 1: What is an on-path attacker| Cloudflare 4: [What is a Rogue DHCP Server- Definition from Techopedia]",
+    explanation: "An on-path attack (also known as a man-in-the-middle attack) is a type of security attack where the attacker places themselves between two devices (often a web browser and a web server) and intercepts or modifies communications between the two1. The attacker can then collect information as well as impersonate either of the two agents. For example, an on-path attacker could capture login credentials, redirect traffic to malicious sites, or inject malware into legitimate web pages. The other options are not correct because they describe different types of attacks: •IP spoofing is the practice of forging the source IP address of a packet to make it appear as if it came from a trusted or authorized source2. •VLAN hopping is a technique that allows an attacker to access a VLAN that they are not authorized to access by sending packets with a modified VLAN tag3. •Rogue DHCP is a scenario where an unauthorized DHCP server offers IP configuration parameters to clients on a network, potentially causing network disruption or redirection to malicious sites4. References 2: Understanding Targeted Attacks: What is a Targeted Attack? 3: Types of attacks - Security on the web | MDN 1: What is an on-path attacker? | Cloudflare 4: [What is a Rogue DHCP Server? - Definition from Techopedia]",
     topic: "4.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0464",
+    id: "pdf-0433",
     question: "A business purchased redundant internet connectivity from two separate ISPs. Which of the following is the business MOST likely implementing?",
     type: "single",
     choices: [
@@ -8437,13 +7876,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Multipathing is a technique that allows a device to use more than one path to communicate with another device. This provides redundancy, load balancing, and fault tolerance for network connections. A business that purchased redundant internet connectivity from two separate ISPs is most likely implementing multipathing to ensure continuous access to the internet in case one ISP fails or becomes congested. References: CompTIA Network+ N10-008 Certification Study Guide, page 437; The Official CompTIA Network+ Student Guide (Exam N10-008), page 16-8. The Leader of IT Certification",
+    explanation: "Multipathing is a technique that allows a device to use more than one path to communicate with another device. This provides redundancy, load balancing, and fault tolerance for network connections. A business that purchased redundant internet connectivity from two separate ISPs is most likely implementing multipathing to ensure continuous access to the internet in case one ISP fails or becomes congested. References: CompTIA Network+ N10-008 Certification Study Guide, page 437; The Official CompTIA Network+ Student Guide (Exam N10-008), page 16-8.",
     topic: "2.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0465",
+    id: "pdf-0434",
     question: "A user reports that a crucial fileshare is unreachable following a network upgrade that was completed the night before. A network technician confirms the problem exists. Which of the following troubleshooting Steps should the network technician perform NEXT?",
     type: "single",
     choices: [
@@ -8461,7 +7900,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0466",
+    id: "pdf-0435",
     question: "A technician is contracted to install a redundant cluster of devices from the ISP In case of a hardware failure within the network. Which of the following would provide the BEST redundant solution in Layer 2 devices?",
     type: "single",
     choices: [
@@ -8479,7 +7918,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0467",
+    id: "pdf-0436",
     question: "Which of the following is a characteristic of the application layer?",
     type: "single",
     choices: [
@@ -8491,13 +7930,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The application layer is the highest layer of the OSI model, and it provides the interface between the user and the network. It does not handle the details of packet delivery, such as addressing, routing, error checking, or encryption. Those functions are performed by the lower layers of the OSI model. The application layer only focuses on the format, content, and presentation of the data. Understanding the OSI Model – N10-008 CompTIA Network+ : 1.11 CompTIA Network+ Certification Exam Objectives, page 92",
+    explanation: "The application layer is the highest layer of the OSI model, and it provides the interface between the user and the network. It does not handle the details of packet delivery, such as addressing, routing, error checking, or encryption. Those functions are performed by the lower layers of the OSI model. The application layer only focuses on the format, content, and presentation of the data. References: ? Understanding the OSI Model – N10-008 CompTIA Network+ : 1.11 ? CompTIA Network+ Certification Exam Objectives, page 92",
     topic: "1.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0468",
+    id: "pdf-0437",
     question: "Which of the following would be used to indicate when unauthorized access to physical internal hardware has occurred?",
     type: "single",
     choices: [
@@ -8509,13 +7948,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A tamper evident seal is a device or material that provides a visible indication of unauthorized access to physical internal hardware. Tamper evident seals can be stickers, labels, tapes, locks, or seals that are designed to break, tear, or change color when someone tries to open, remove, or tamper with them. Tamper evident seals can help deter and detect physical security breaches, such as theft, vandalism, or sabotage of hardware devices12. Tamper evident seals can also provide evidence for forensic analysis and legal action3. 1 - What Is Hardware SecurityDefinition, Threats, and Best Practices 2 - Device Physical Security Guideline | Information Security Office 3 - What is unauthorized physical access– Heimduo",
+    explanation: "A tamper evident seal is a device or material that provides a visible indication of unauthorized access to physical internal hardware. Tamper evident seals can be stickers, labels, tapes, locks, or seals that are designed to break, tear, or change color when someone tries to open, remove, or tamper with them. Tamper evident seals can help deter and detect physical security breaches, such as theft, vandalism, or sabotage of hardware devices12. Tamper evident seals can also provide evidence for forensic analysis and legal action3. References 1 - What Is Hardware Security? Definition, Threats, and Best Practices 2 - Device Physical Security Guideline | Information Security Office 3 - What is unauthorized physical access? – Heimduo",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0469",
+    id: "pdf-0438",
     question: "An organization has experienced an increase in malicious spear-phishing campaigns and wants to mitigate the risk of hyperlinks from inbound emails. Which of the following appliances would best enable this capability?",
     type: "single",
     choices: [
@@ -8528,13 +7967,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "An email protection gateway is an appliance that can filter and block malicious emails and attachments before they reach the recipients. An email protection gateway can mitigate the risk of hyperlinks from inbound emails by scanning the links for malicious content, rewriting the links to point to a safe domain, or blocking the links altogether. An email protection gateway can also perform other functions such as spam filtering, antivirus scanning, encryption, and data loss prevention. A DNS server, a proxy server, an endpoint email client, and a sandbox are not appliances that can enable this capability, as they have different purposes and functions. 1: CompTIA Network+ N10-008 Certification Study Guide, page 304 2: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 15 3: CompTIA Network+ N10-008 Certification Practice Test, question 5 4: Email Protection Gateway – N10-008 CompTIA Network+ : 3.2",
+    explanation: "An email protection gateway is an appliance that can filter and block malicious emails and attachments before they reach the recipients. An email protection gateway can mitigate the risk of hyperlinks from inbound emails by scanning the links for malicious content, rewriting the links to point to a safe domain, or blocking the links altogether. An email protection gateway can also perform other functions such as spam filtering, antivirus scanning, encryption, and data loss prevention. A DNS server, a proxy server, an endpoint email client, and a sandbox are not appliances that can enable this capability, as they have different purposes and functions. References ? 1: CompTIA Network+ N10-008 Certification Study Guide, page 304 ? 2: CompTIA Network+ N10-008 Exam Subnetting Quiz, question 15 ? 3: CompTIA Network+ N10-008 Certification Practice Test, question 5 ? 4: Email Protection Gateway – N10-008 CompTIA Network+ : 3.2",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0470",
+    id: "pdf-0439",
     question: "A technician is troubleshooting a user's connectivity issues and finds that the computer's IP address was changed to 169.254.0.1. Which of the following is the most likely reason?",
     type: "single",
     choices: [
@@ -8552,8 +7991,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0471",
-    question: "The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As) A network administrator is reviewing north-south traffic to determine whether a security threat exists. Which of the following explains the type of traffic the administrator is reviewing?",
+    id: "pdf-0440",
+    question: "A network administrator is reviewing north-south traffic to determine whether a security threat exists. Which of the following explains the type of traffic the administrator is reviewing?",
     type: "single",
     choices: [
       "Data flowing between application servers",
@@ -8565,12 +8004,12 @@ export const pdfQuestions: Question[] = [
       2
     ],
     explanation: "North-south traffic is any communication between components of a data center and another system, which is physically out of the boundary of the data center. It is also referred to as client-server traffic, as it usually involves requests from end users or external applications to the data center resources. For example, when a user accesses a web application hosted in a data center, the traffic between the user’s browser and the web server is considered north-south traffic.",
-    topic: "1.4",
+    topic: "1.6",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0472",
+    id: "pdf-0441",
     question: "A network technician is selecting new network hardware, and availability is the main concern. Which of the following availability concepts should the technician consider?",
     type: "single",
     choices: [
@@ -8588,7 +8027,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0473",
+    id: "pdf-0442",
     question: "A network administrator is testing performance improvements by configuring channel bonding on an 802.Hac AP. Although a site survey detected the majority of the 5GHz frequency spectrum was idle, being used only by the company's WLAN and a nearby government radio system, the AP is not allowing the administrator to manually configure a large portion of the 5GHz frequency range. Which of the following would be BEST to configure for the WLAN being tested?",
     type: "single",
     choices: [
@@ -8607,7 +8046,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0474",
+    id: "pdf-0443",
     question: "A network technician needs to install patch cords from the UTP patch panel to the access switch for a newly occupied set of offices. The patch panel is not labeled for easy jack identification. Which of the following tools provides the easiest way to identify the appropriate patch panel port?",
     type: "single",
     choices: [
@@ -8619,13 +8058,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A toner is a tool that generates an audible signal that can be traced by a probe. A network technician can use a toner to identify the appropriate patch panel port by connecting the toner to one end of the patch cord and using the probe to scan the patch panel until the signal is detected. A toner is the easiest way to identify the patch panel port when the patch panel is not labeled, as it does not require a laptop, a cable tester, or a visual fault locator. A toner can also be used to locate breaks or shorts in a cable, or to verify continuity. Using a Toner and Probe - CompTIA Network+ Certification (N10-008): The Total Course Video CompTIA Network+ Certification Exam Objectives, page 141",
+    explanation: "A toner is a tool that generates an audible signal that can be traced by a probe. A network technician can use a toner to identify the appropriate patch panel port by connecting the toner to one end of the patch cord and using the probe to scan the patch panel until the signal is detected. A toner is the easiest way to identify the patch panel port when the patch panel is not labeled, as it does not require a laptop, a cable tester, or a visual fault locator. A toner can also be used to locate breaks or shorts in a cable, or to verify continuity. References: ? Using a Toner and Probe - CompTIA Network+ Certification (N10-008): The Total Course Video ? CompTIA Network+ Certification Exam Objectives, page 141",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0475",
+    id: "pdf-0444",
     question: "Which of the following is a document that states what the minimum performance expectations are within a network?",
     type: "single",
     choices: [
@@ -8643,7 +8082,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0476",
+    id: "pdf-0445",
     question: "Which of the following ports should be used to securely receive mail that is synchronized across multiple devices?",
     type: "single",
     choices: [
@@ -8661,7 +8100,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0477",
+    id: "pdf-0446",
     question: "A network manager wants to view network traffic for devices connected to a switch. A network engineer connects an appliance to a free port on the switch and needs to configure the switch port connected to the appliance. Which of the following is the best option for the engineer to enable?",
     type: "single",
     choices: [
@@ -8673,19 +8112,19 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "Port mirroring is a feature that allows a switch to copy the traffic from one or more ports to another port, where a network analyzer or a monitoring device can capture and analyze the traffic. Port mirroring is useful for troubleshooting and security purposes, as it allows the network engineer to see the traffic that is passing through the switch without affecting the normal operation of the network. 1: Port Mirroring - CompTIA Network+ Certification (N10-008): The Total Course [Video] 2: CompTIA Network+ Certification Exam Objectives, page 5 3: CompTIA Network+ N10-005: 2.1 – Port Mirroring - Professor Messer IT Certification Training Courses 4: CompTIA Network+ N10-005: 1.4 – Port Mirroring",
+    explanation: "Port mirroring is a feature that allows a switch to copy the traffic from one or more ports to another port, where a network analyzer or a monitoring device can capture and analyze the traffic. Port mirroring is useful for troubleshooting and security purposes, as it allows the network engineer to see the traffic that is passing through the switch without affecting the normal operation of the network. References ? 1: Port Mirroring - CompTIA Network+ Certification (N10-008): The Total Course [Video] ? 2: CompTIA Network+ Certification Exam Objectives, page 5 ? 3: CompTIA Network+ N10-005: 2.1 – Port Mirroring - Professor Messer IT Certification Training Courses ? 4: CompTIA Network+ N10-005: 1.4 – Port Mirroring",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0478",
+    id: "pdf-0447",
     question: "A newly installed multifunction copier needs to be set up so scanned documents can be emailed to recipients. Which of the following ports from the copier's IP address should be allowed?",
     type: "single",
     choices: [
       "22",
       "25",
-      "53 The Leader of IT Certification  visit - https://www.certleader.com  \f100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)",
+      "53",
       "80"
     ],
     correctAnswers: [
@@ -8697,7 +8136,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0479",
+    id: "pdf-0448",
     question: "A systems administrator wants to use the least amount of equipment to segment two departments that nave cables terminating in the same room. Which of the following would allow this to occur?",
     type: "single",
     choices: [
@@ -8717,7 +8156,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0480",
+    id: "pdf-0449",
     question: "A company is deploying a SAN at headquarters and a branch office 1, 000ml (1,609km) away that w« access small amounts of data. Which of the following types of connections would be MOST cost effective to implement?",
     type: "single",
     choices: [
@@ -8735,7 +8174,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0481",
+    id: "pdf-0450",
     question: "Which of the following will reduce routing table lookups by performing packet forwarding decisions independently of the network layer header?",
     type: "single",
     choices: [
@@ -8753,7 +8192,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0482",
+    id: "pdf-0451",
     question: "A technician needs to set up a wireless connection that utilizes MIMO on non-overlapping channels. Which of the following would be the best choice?",
     type: "single",
     choices: [
@@ -8771,7 +8210,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0483",
+    id: "pdf-0452",
     question: "Which of the following OSI model layers are responsible for handling packets from the sources to the destination and checking for errors? (Select two).",
     type: "multiple",
     choices: [
@@ -8792,25 +8231,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0484",
-    question: "Which of the following routing protocols is BEST suited for use on a perimeter router? The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)",
-    type: "single",
-    choices: [
-      "OSPF",
-      "RIPv2",
-      "EIGRP",
-      "BGP"
-    ],
-    correctAnswers: [
-      3
-    ],
-    explanation: "BGP stands for Border Gateway Protocol and it is used to exchange routing information between autonomous systems (AS) on the Internet. A perimeter router is a router that connects an AS to another AS or to the Internet. Therefore, BGP is the best suited routing protocol for a perimeter router. References: Network+ Study Guide Objective 2.4: Compare and contrast the characteristics of network topologies, types and technologies.",
-    topic: "2.1",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0485",
+    id: "pdf-0453",
     question: "A global company has acquired a local company. The companies are geographically separate. The IP address ranges for the two companies are as follows: · Global company: 10.0.0.0/16 · Local company: 10.0.0.0/24 Which of the following can the network engineer do to quickly connect the two companies?",
     type: "single",
     choices: [
@@ -8822,13 +8243,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Assigning a new IP address range to the local company is the best option to quickly connect the two companies without causing any IP address conflicts or overlaps. This option requires reconfiguring the local company’s network devices and updating the routing tables on both sides, but it avoids the need for any NAT or static routing solutions that may introduce additional complexity, cost, or performance issues12 References1: Connecting Networks with Overlapping IP Ranges 2: What Is Network Address Translation (NAT)",
+    explanation: "Assigning a new IP address range to the local company is the best option to quickly connect the two companies without causing any IP address conflicts or overlaps. This option requires reconfiguring the local company’s network devices and updating the routing tables on both sides, but it avoids the need for any NAT or static routing solutions that may introduce additional complexity, cost, or performance issues12 References1: Connecting Networks with Overlapping IP Ranges 2: What Is Network Address Translation (NAT)?",
     topic: "2.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0486",
+    id: "pdf-0454",
     question: "Which of the following most likely determines the size of a rack for installation? {Select two).",
     type: "multiple",
     choices: [
@@ -8849,7 +8270,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0487",
+    id: "pdf-0455",
     question: "A security engineer is installing a new IOS on the network. The engineer has asked a network administrator to ensure all traffic entering and leaving the router interface is available for the IDS. Which of the following should the network administrator do?",
     type: "single",
     choices: [
@@ -8868,8 +8289,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0488",
-    question: "Given the following Information: The Leader of IT Certification visit - https://www.certleader.com 100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As) Which of the following would cause performance degradation between PC A and PC B'?",
+    id: "pdf-0456",
+    question: "Given the following Information: Which of the following would cause performance degradation between PC A and PC B'?",
     type: "single",
     choices: [
       "Attenuation",
@@ -8881,12 +8302,12 @@ export const pdfQuestions: Question[] = [
       3
     ],
     explanation: "No explanation provided.",
-    topic: "1.4",
+    topic: "5.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0489",
+    id: "pdf-0457",
     question: "A network administrator is planning to implement device monitoring to enhance network visibility. The security team requires that the solution provides authentication and encryption. Which of the following meets these requirements?",
     type: "single",
     choices: [
@@ -8898,13 +8319,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "SNMPv3 is a protocol that allows network administrators to monitor and manage network devices such as routers, switches, servers, printers, and more. SNMPv3 provides authentication and encryption features that ensure the security and integrity of the data exchanged between the management station and the network devices. SNMPv3 uses a user-based security model (USM) that supports three levels of security: noAuthNoPriv, authNoPriv, and authPriv. The noAuthNoPriv level provides no authentication or encryption, the authNoPriv level provides authentication but no encryption, and the authPriv level provides both authentication and encryption12. SNMP is one of the common network monitoring protocols covered in Objective 3.1 of the CompTIA Network+ N10-008 certification exam3. SNMPv3 provides authentication and encryption features for network monitoring12. SNMPv3 uses a user-based security model with three levels of security12. 1: SNMP - N10-008 CompTIA Network+ : 3.1 - Professor Messer IT Certification Training Courses 2: CompTIA Network+ N10-008 Cert Guide, Chapter 13, page 413 3: CompTIA Network+ Certification Exam Objectives, page 7",
+    explanation: "SNMPv3 is a protocol that allows network administrators to monitor and manage network devices such as routers, switches, servers, printers, and more. SNMPv3 provides authentication and encryption features that ensure the security and integrity of the data exchanged between the management station and the network devices. SNMPv3 uses a user-based security model (USM) that supports three levels of security: noAuthNoPriv, authNoPriv, and authPriv. The noAuthNoPriv level provides no authentication or encryption, the authNoPriv level provides authentication but no encryption, and the authPriv level provides both authentication and encryption12. References ? SNMP is one of the common network monitoring protocols covered in Objective 3.1 of the CompTIA Network+ N10-008 certification exam3. ? SNMPv3 provides authentication and encryption features for network monitoring12. ? SNMPv3 uses a user-based security model with three levels of security12. 1: SNMP - N10-008 CompTIA Network+ : 3.1 - Professor Messer IT Certification Training Courses 2: CompTIA Network+ N10-008 Cert Guide, Chapter 13, page 413 3: CompTIA Network+ Certification Exam Objectives, page 7",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0490",
+    id: "pdf-0458",
     question: "A switch is connected to another switch. Incompatible hardware causes a surge in traffic on both switches. Which of the following configurations will cause traffic to pause, allowing the switches to drain buffers?",
     type: "single",
     choices: [
@@ -8922,7 +8343,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0491",
+    id: "pdf-0459",
     question: "A client utilizes mobile tablets to view high-resolution images and videos via Wi-Fi within a corporate office building. The previous administrator installed multiple high-density APs with Wi-Fi 5, providing maximum coverage, but the measured performance is still below expected levels. Which of the following would provide the best solution?",
     type: "single",
     choices: [
@@ -8934,13 +8355,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Channel bonding is a technique that allows two or more adjacent channels to be combined into a wider channel, increasing the data rate and throughput of the wireless network. Channel bonding can improve the performance of the Wi-Fi network by utilizing more of the available spectrum and reducing interference from",
+    explanation: "Channel bonding is a technique that allows two or more adjacent channels to be combined into a wider channel, increasing the data rate and throughput of the wireless network. Channel bonding can improve the performance of the Wi-Fi network by utilizing more of the available spectrum and reducing interference from other devices. Channel bonding is supported by Wi-Fi 5 (802.11ac) and Wi-Fi 6 (802.11ax) standards. References: CompTIA Network+ N10-008 Cert Guide, Chapter 4, Section 4.2",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0492",
+    id: "pdf-0460",
     question: "Which of the following uses the link-state routing algorithm and operates within a single autonomous system?",
     type: "single",
     choices: [
@@ -8958,7 +8379,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0493",
+    id: "pdf-0461",
     question: "An administrator wants to increase the availability of a server that is connected to the office network. Which of the following allows for multiple NICs to share a single IP address and offers maximum performance while providing fault tolerance in the event of a NIC failure?",
     type: "single",
     choices: [
@@ -8970,13 +8391,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "No explanation provided.",
-    topic: "2.1",
+    explanation: "Reference: https://docs.oracle.com/cd/E19455-01/806-6547/6jffv7oma/index.html",
+    topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0494",
+    id: "pdf-0462",
     question: "A network contains 25 access points. Which of the following devices would be best to change configurations on all the devices remotely?",
     type: "single",
     choices: [
@@ -8994,7 +8415,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0495",
+    id: "pdf-0463",
     question: "A software developer changed positions within a company and is now a sales engineer. The security team discovered that the former software developer had been modifying code to implement small features requested by customers. Which of the following would be the best thing for the security administrator to implement to prevent this from happening?",
     type: "single",
     choices: [
@@ -9006,13 +8427,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "A role-based access control (RBAC) policy is a security measure that assigns permissions and privileges to users based on their roles and responsibilities within an organization. RBAC helps to enforce the principle of least privilege, which states that users should only have the minimum level of access required to perform their tasks. RBAC also helps to prevent unauthorized access, modification, or misuse of sensitive data or resources by limiting the scope and impact of user actions. A software patching policy, firewalls on the software development servers, and longer and more complex password requirements are all good security practices, but they do not directly address the issue of preventing the former software developer from modifying code. A software patching policy ensures that software is updated regularly to fix bugs and vulnerabilities, but it does not prevent a user from introducing new code changes. Firewalls on the software development servers protect the servers from external attacks, but they do not prevent a user from accessing the servers internally. Longer and more complex password requirements make it harder for attackers to guess or crack passwords, but they do not prevent a user from using their own valid credentials. 1: Role-Based Access Control (RBAC) - Definition and Examples 2: Network+ (Plus) Certification | CompTIA IT Certifications 3: [What is the Principle of Least Privilege- Definition from Techopedia]",
+    explanation: "A role-based access control (RBAC) policy is a security measure that assigns permissions and privileges to users based on their roles and responsibilities within an organization. RBAC helps to enforce the principle of least privilege, which states that users should only have the minimum level of access required to perform their tasks. RBAC also helps to prevent unauthorized access, modification, or misuse of sensitive data or resources by limiting the scope and impact of user actions. A software patching policy, firewalls on the software development servers, and longer and more complex password requirements are all good security practices, but they do not directly address the issue of preventing the former software developer from modifying code. A software patching policy ensures that software is updated regularly to fix bugs and vulnerabilities, but it does not prevent a user from introducing new code changes. Firewalls on the software development servers protect the servers from external attacks, but they do not prevent a user from accessing the servers internally. Longer and more complex password requirements make it harder for attackers to guess or crack passwords, but they do not prevent a user from using their own valid credentials. References 1: Role-Based Access Control (RBAC) - Definition and Examples 2: Network+ (Plus) Certification | CompTIA IT Certifications 3: [What is the Principle of Least Privilege? - Definition from Techopedia]",
     topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0496",
+    id: "pdf-0464",
     question: "Two network technicians are installing a fiber-optic link between routers. The technicians used a light meter to verify the correct fibers However, when they connect the fibers to the router interface the link does not connect. Which of the following would explain the issue? (Select TWO).",
     type: "multiple",
     choices: [
@@ -9033,25 +8454,25 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0497",
+    id: "pdf-0465",
     question: "An administrator would like to have two servers at different geographical locations provide fault tolerance and high performance while appearing as one URL to users. Which of the following should the administrator implement?",
     type: "single",
     choices: [
       "Load balancing",
       "Multipathing",
       "NIC teaming",
-      "Warm site  The Leader of IT Certification  visit - https://www.certleader.com  \f100% Valid and Newest Version N10-009 Questions & Answers shared by Certleader https://www.certleader.com/N10-009-dumps.html (111 Q&As)"
+      "Warm site"
     ],
     correctAnswers: [
       1
     ],
     explanation: "Load balancing is a technique that can be used to provide fault tolerance and high performance while appearing as one URL to users. It is achieved by distributing the workload across multiple servers, which are usually located in different geographical locations. This allows for high performance and fault tolerance, as if one server fails, the other will take its place. Additionally, the multiple servers appear as one URL to the users, eliminating the need for the users to switch between servers.",
-    topic: "1.4",
+    topic: "2.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0498",
+    id: "pdf-0466",
     question: "A network engineer needs to enable device monitoring using authentication and encryption. Which of the following protocols offers this option?",
     type: "single",
     choices: [
@@ -9063,13 +8484,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "SNMPv3 is a protocol that offers device monitoring using authentication and encryption. SNMP stands for Simple Network Management Protocol, and it is a standard way of collecting and organizing information about network devices, such as routers, switches, servers, printers, and so on. SNMPv3 is the latest version of SNMP, and it provides enhanced security features, such as data integrity, data origin authentication, data confidentiality, and access control. SNMPv3 can use different algorithms to encrypt and authenticate the communication between the network management system and the network devices12. Network Monitoring Tools – CompTIA Network+ N10-006 – 2.12 CompTIA Network+ N10-008 Certification Exam Objectives, page 93",
+    explanation: "SNMPv3 is a protocol that offers device monitoring using authentication and encryption. SNMP stands for Simple Network Management Protocol, and it is a standard way of collecting and organizing information about network devices, such as routers, switches, servers, printers, and so on. SNMPv3 is the latest version of SNMP, and it provides enhanced security features, such as data integrity, data origin authentication, data confidentiality, and access control. SNMPv3 can use different algorithms to encrypt and authenticate the communication between the network management system and the network devices12. References: ? Network Monitoring Tools – CompTIA Network+ N10-006 – 2.12 ? CompTIA Network+ N10-008 Certification Exam Objectives, page 93",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0499",
+    id: "pdf-0467",
     question: "A network engineer is interested in using wireless technologies in densely forested areas. Which of the following frequencies would be best for this use?",
     type: "single",
     choices: [
@@ -9081,13 +8502,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "2.4GHz frequency has better penetration and range than higher frequencies in forested environments, where there are many obstacles and interference sources. Wireless in The Woods: Experimental Evaluation of IEEE 802.11a/b/g in Forested Environments1 High-Speed Wireless Access in Forested Rural Areas Using Analog Radio Over Fiber2",
+    explanation: "2.4GHz frequency has better penetration and range than higher frequencies in forested environments, where there are many obstacles and interference sources. References: ? Wireless in The Woods: Experimental Evaluation of IEEE 802.11a/b/g in Forested Environments1 ? High-Speed Wireless Access in Forested Rural Areas Using Analog Radio Over Fiber2",
     topic: "2.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0500",
+    id: "pdf-0468",
     question: "Users ate moving back into an office that had been vacant for awhile. Ten workstations are hooked up in the office, but one workstation cannot obtain a link with (he switch. A network engineer checks the documentation and cable labeling, and everything is hooked up as expected. The engineer moves the connection lo a different switchport. but a link still cannot be obtained. When the engineer puts a tone generator on (he infrastructure cable, no tone is heard at the far end. Which of the following issues is the engineer MOST likely trying to find?",
     type: "single",
     choices: [
@@ -9105,25 +8526,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0501",
-    question: "A network administrator needs to create an SVI on a Layer 3-capable device to separate voice and data traffic. Which of the following best explains this use case?",
-    type: "single",
-    choices: [
-      "A physical interface used for trunking logical ports",
-      "A physical interface used for management access",
-      "A logical interface used for the routing of VLANs",
-      "A logical interface used when the number of physical ports is insufficient"
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "An SVI, or switched virtual interface, is a logical interface that is created on a Layer 3- capable device, such as a multilayer switch or a router. An SVI is associated with a VLAN and can be used to route traffic between different VLANs on the same device or across multiple devices. An SVI can also provide management access, security features, and quality of service (QoS) for the VLAN. An SVI is different from a physical interface, which is a port that connects to a physical device or network. A physical interface can be used for trunking, which is a method of carrying multiple VLANs over a single link, or for connecting to a single VLAN. An SVI is also different from a subinterface, which is a logical division of a physical interface that can be assigned to different VLANs. VLANs and Trunking – N10-008 CompTIA Network+ : 2.11 Switched Virtual Interfaces – N10-008 CompTIA Network+ : 2.22",
-    topic: "2.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0502",
+    id: "pdf-0469",
     question: "Which of the following is the best action to take before sending a network router to be recycled as electronic waste?",
     type: "single",
     choices: [
@@ -9141,25 +8544,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0503",
-    question: "A technician monitors a switch interface and notices it is not forwarding frames on a trunked port. However, the cable and interfaces are in working order. Which of Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) the following is MOST likely the cause of the issue?",
-    type: "single",
-    choices: [
-      "STP policy",
-      "Flow control",
-      "802.1Q configuration",
-      "Frame size"
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "802.1Q configuration is the most likely cause of the issue where a switch interface is not forwarding frames on a trunked port. 802.1Q is a standard that defines how to create and manage virtual LANs (VLANs) on a switched network. VLANs are logical segments of a network that group devices based on criteria such as function, department, or security level. VLANs can improve network performance, security, and manageability by reducing broadcast domains, isolating traffic, and enforcing policies. A trunked port is a switch port that can carry traffic from multiple VLANs over a single physical link by adding a VLAN tag to each frame. A VLAN tag is a 4-byte header that identifies the VLAN ID and priority of each frame. A trunked port requires 802.1Q configuration to specify which VLANs are allowed or disallowed on the port, and which VLAN is the native or untagged VLAN. If the 802.1Q configuration is incorrect or mismatched between switches, frames may be dropped or misrouted on the trunked port. References: [CompTIA Network+ Certification Exam Objectives], VLAN Trunking Protocol (VTP) Explained | NetworkLessons.com",
-    topic: "2.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0504",
+    id: "pdf-0470",
     question: "While troubleshooting a network, a VoIP systems engineer discovers a significant inconsistency in the amount of time required for data to reach its destination and return. Which of the following terms best describes this issue?",
     type: "single",
     choices: [
@@ -9171,13 +8556,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Jitter is the variation in the delay of data packets over a network. It is caused by factors such as network congestion, routing changes, packet loss, or improper queuing. Jitter affects the quality of VoIP calls because it can cause gaps, distortion, or out-of-order delivery of voice data. Jitter can be measured by the difference between the expected and actual arrival times of packets2. To reduce jitter, VoIP systems use buffers to store and reorder packets before playing them back. However, too much buffering can also increase latency, which is the total time it takes for data to travel from one point to another3. References2 - VoIP Troubleshooting: 5 Fixes for Common Connection Issues - Nextiva3 - Troubleshooting VoIP — Is it You or the Network- PingPlotter",
+    explanation: "Jitter is the variation in the delay of data packets over a network. It is caused by factors such as network congestion, routing changes, packet loss, or improper queuing. Jitter affects the quality of VoIP calls because it can cause gaps, distortion, or out-of-order delivery of voice data. Jitter can be measured by the difference between the expected and actual arrival times of packets2. To reduce jitter, VoIP systems use buffers to store and reorder packets before playing them back. However, too much buffering can also increase latency, which is the total time it takes for data to travel from one point to another3. References2 - VoIP Troubleshooting: 5 Fixes for Common Connection Issues - Nextiva3 - Troubleshooting VoIP — Is it You or the Network? - PingPlotter",
     topic: "5.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0505",
+    id: "pdf-0471",
     question: "Which of the following is used to elect an STP root?",
     type: "single",
     choices: [
@@ -9195,8 +8580,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0506",
-    question: "A bank installed a new smart TV to stream online video services, but the smart TV was not able to connect to the branch Wi-Fi. The next day. a technician was able to connect the TV to the Wi-Fi, but a bank laptop lost network access at the same time. Which of the following is the MOST likely cause? Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions)",
+    id: "pdf-0472",
+    question: "A bank installed a new smart TV to stream online video services, but the smart TV was not able to connect to the branch Wi-Fi. The next day. a technician was able to connect the TV to the Wi-Fi, but a bank laptop lost network access at the same time. Which of the following is the MOST likely cause?",
     type: "single",
     choices: [
       "DHCP scope exhaustion",
@@ -9207,31 +8592,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "DHCP scope exhaustion is the situation when a DHCP server runs out of available IP addresses to assign to clients. DHCP stands for Dynamic Host Configuration Protocol, which is a network protocol that automatically assigns IP addresses and other configuration parameters to clients on a network. A DHCP scope is a range of IP addresses that a DHCP server can distribute to clients. If the DHCP scope is exhausted, new clients will not be able to obtain an IP address and connect to the network. This can explain why the smart TV was not able to connect to the branch Wi-Fi on the first day, and why the bank laptop lost network access on the next day when the TV was connected. The technician should either increase the size of the DHCP scope or reduce the lease time of the IP addresses to avoid DHCP scope exhaustion. References: [CompTIA Network+ Certification Exam Objectives], DHCP Scope Exhaustion - What Is ItHow Do You Fix It",
-    topic: "1.4",
+    explanation: "DHCP scope exhaustion is the situation when a DHCP server runs out of available IP addresses to assign to clients. DHCP stands for Dynamic Host Configuration Protocol, which is a network protocol that automatically assigns IP addresses and other configuration parameters to clients on a network. A DHCP scope is a range of IP addresses that a DHCP server can distribute to clients. If the DHCP scope is exhausted, new clients will not be able to obtain an IP address and connect to the network. This can explain why the smart TV was not able to connect to the branch Wi-Fi on the first day, and why the bank laptop lost network access on the next day when the TV was connected. The technician should either increase the size of the DHCP scope or reduce the lease time of the IP addresses to avoid DHCP scope exhaustion. References: [CompTIA Network+ Certification Exam Objectives], DHCP Scope Exhaustion - What Is It? How Do You Fix It?",
+    topic: "3.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0507",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) Users are reporting performance issues when attempting to access the main fileshare server. Which of the following steps should a network administrator perform next based on the network troubleshooting methodology?",
-    type: "single",
-    choices: [
-      "Implement a fix to resolve the connectivity issues.",
-      "Determine if anything has changed.",
-      "Establish a theory of probable cause.",
-      "Document all findings, actions, and lessons learned."
-    ],
-    correctAnswers: [
-      1
-    ],
-    explanation: "According to the network troubleshooting methodology, the first step is to identify the problem and gather information about the current state of the network using the network troubleshooting tools that are available1. The next step is to determine if anything has changed in the network configuration, environment, or usage that could have caused or contributed to the performance issues1. This step helps to narrow down the possible causes and eliminate irrelevant factors. For example, the network administrator could check if there were any recent updates, patches, or modifications to the fileshare server or the network devices that connect to it. They could also check if there was an increase in network traffic or demand for the fileshare server resources2. The other options are not correct because they are not the next steps in the network troubleshooting methodology. Implementing a fix to resolve the connectivity issues (A) is premature without determining the root cause of the problem. Establishing a theory of probable cause © is a later step that requires testing and verification. Documenting all findings, actions, and lessons learned (D) is the final step that should be done after resolving the problem and restoring normal network operations1.",
-    topic: "5.1",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0508",
+    id: "pdf-0473",
     question: "A company has multiple offices around the world. The computer rooms in some office locations are too warm Dedicated sensors are in each room, but the process of checking each sensor takes a long time. Which of the following options can the company put In place to automate temperature readings with internal resources?",
     type: "single",
     choices: [
@@ -9249,8 +8616,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0509",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) Which of the following redundant devices creates broadcast storms when connected together on a high-availability network?",
+    id: "pdf-0474",
+    question: "Which of the following redundant devices creates broadcast storms when connected together on a high-availability network?",
     type: "single",
     choices: [
       "Switches",
@@ -9262,30 +8629,12 @@ export const pdfQuestions: Question[] = [
       0
     ],
     explanation: "Switches are devices that forward data based on MAC addresses. They create separate collision domains for each port, which reduces the chance of collisions on the network. However, if multiple switches are connected together without proper configuration, they can create broadcast storms, which are situations where broadcast frames are endlessly forwarded between switches, consuming network bandwidth and resources. Broadcast storms can be prevented by using protocols such as Spanning Tree Protocol (STP), which eliminates loops in the network topology. References: CompTIA Network+ N10-008 Certification Study Guide, page 67; The Official CompTIA Network+ Student Guide (Exam N10-008), page 2-14.",
-    topic: "1.4",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0510",
-    question: "An IT intern moved the location of a WAP from one conference room to another. The WAP was unable to boot following the move. Which of the following should be used to fix the issue?",
-    type: "single",
-    choices: [
-      "Antenna",
-      "WLAN controller",
-      "Media converter",
-      "PoE injector"
-    ],
-    correctAnswers: [
-      3
-    ],
-    explanation: "A PoE injector is a device that provides power over Ethernet (PoE) to a WAP or other network device that does not have a built-in power supply. A PoE injector connects to a power outlet and an Ethernet cable, and sends both power and data to the WAP. If the WAP was moved to a location where there is no power outlet or PoE switch, it would need a PoE injector to boot up. Part 3 of the current page talks about PoE and PoE injectors as a way to power WAPs. [This article] explains how PoE injectors work and how to use them.",
-    topic: "5.2",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0511",
+    id: "pdf-0475",
     question: "A network administrator is preparing new switches that will be deployed to support a network extension project. The lead network engineer has already provided documentation to ensure the switches are set up properly Which of the following did the engineer most likely provide?",
     type: "single",
     choices: [
@@ -9297,13 +8646,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Baseline configurations are the standard settings and parameters that are applied to network devices, such as switches, routers, firewalls, etc., to ensure consistent performance, security, and functionality across the network. Baseline configurations can include aspects such as IP addresses, VLANs, passwords, protocols, access lists, firmware versions, etc. Baseline configurations are usually documented and updated regularly to reflect any changes or modifications made to the network devices. The lead network engineer most likely provided baseline configurations to the network administrator to ensure that the new switches are set up properly and in accordance with the network design and policies. Baseline configurations can help to simplify the deployment process, reduce errors and inconsistencies, and facilitate troubleshooting and maintenance. The other options are not correct because they are not the most likely documentation that the lead network engineer provided to the network administrator. They are: Physical network diagram. A physical network diagram is a graphical representation of the physical layout and connections of the network devices and components, such as cables, ports, switches, routers, servers, etc. A physical network diagram can help to visualize the network topology, identify the locations and distances of the devices, and plan for cabling and power requirements. However, a physical network diagram does not provide the specific settings and parameters that need to be configured on the network devices, such as the switches. Site survey reports. A site survey report is a document that summarizes the findings and recommendations of a site survey, which is a process of assessing the suitability and readiness of a location for installing and operating network devices and components. A site survey report can include aspects such as environmental conditions, power and cooling availability, security and safety measures, interference and noise sources, signal coverage and quality, etc. A site survey report can help to identify and resolve any potential issues or challenges that may affect the network performance and reliability. However, a site survey report does not provide the specific settings and parameters that need to be configured on the network devices, such as the switches. Logical network diagram. A logical network diagram is a graphical representation of the logical structure and functionality of the network devices and Passing Certification Exams Made Easy",
+    explanation: "Baseline configurations are the standard settings and parameters that are applied to network devices, such as switches, routers, firewalls, etc., to ensure consistent performance, security, and functionality across the network. Baseline configurations can include aspects such as IP addresses, VLANs, passwords, protocols, access lists, firmware versions, etc. Baseline configurations are usually documented and updated regularly to reflect any changes or modifications made to the network devices. The lead network engineer most likely provided baseline configurations to the network administrator to ensure that the new switches are set up properly and in accordance with the network design and policies. Baseline configurations can help to simplify the deployment process, reduce errors and inconsistencies, and facilitate troubleshooting and maintenance. The other options are not correct because they are not the most likely documentation that the lead network engineer provided to the network administrator. They are: ? Physical network diagram. A physical network diagram is a graphical representation of the physical layout and connections of the network devices and components, such as cables, ports, switches, routers, servers, etc. A physical network diagram can help to visualize the network topology, identify the locations and distances of the devices, and plan for cabling and power requirements. However, a physical network diagram does not provide the specific settings and parameters that need to be configured on the network devices, such as the switches. ? Site survey reports. A site survey report is a document that summarizes the findings and recommendations of a site survey, which is a process of assessing the suitability and readiness of a location for installing and operating network devices and components. A site survey report can include aspects such as environmental conditions, power and cooling availability, security and safety measures, interference and noise sources, signal coverage and quality, etc. A site survey report can help to identify and resolve any potential issues or challenges that may affect the network performance and reliability. However, a site survey report does not provide the specific settings and parameters that need to be configured on the network devices, such as the switches. ? Logical network diagram. A logical network diagram is a graphical representation of the logical structure and functionality of the network devices and components, such as subnets, IP addresses, VLANs, protocols, routing, firewall rules, etc. A logical network diagram can help to understand the network design, architecture, and policies, as well as the data flow and communication paths between the devices. However, a logical network diagram does not provide the specific settings and parameters that need to be configured on the network devices, such as the switches. References1: Network+ (Plus) Certification | CompTIA IT Certifications2: What is a Baseline Configuration? - Definition from Techopedia3: What is a Physical Network Diagram? - Definition from Techopedia4: What is a Site Survey? - Definition from Techopedia5: [What is a Logical Network Diagram? - Definition from Techopedia]",
     topic: "3.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0512",
+    id: "pdf-0476",
     question: "A wireless technician is working to upgrade the wireless infrastructure for a company. The company currently uses the 802.11g wireless standard on all access points. The company requires backward compatibility and is requesting the least expensive solution. Which of the following should the technician recommend to the company?",
     type: "single",
     choices: [
@@ -9321,14 +8670,14 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0513",
+    id: "pdf-0477",
     question: "Which of the following is the most secure connection used to inspect and provide controlled internet access when remote employees are connected to the corporate network?",
     type: "single",
     choices: [
       "Site-to-site VPN",
       "Full-tunnel VPN",
       "Split-tunnel VPN",
-      "SSH Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions)"
+      "SSH"
     ],
     correctAnswers: [
       1
@@ -9339,25 +8688,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0514",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) Which of the following should a network administrator configure when adding OT devices to an organization's architecture?",
-    type: "single",
-    choices: [
-      "Honeynet",
-      "Data-at-rest encryption",
-      "Time-based authentication",
-      "Network segmentation"
-    ],
-    correctAnswers: [
-      3
-    ],
-    explanation: "Network segmentation is the process of dividing a network into smaller subnets or segments, each with its own security policies and access controls. This can help isolate OT devices from IT devices, guest networks, and other potential threats, as well as improve network performance and efficiency. Network segmentation is a recommended security practice for OT environments, as it can limit the attack surface, contain the damage of a breach, and comply with regulatory standards.",
-    topic: "4.1",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0515",
+    id: "pdf-0478",
     question: "Which of the following network cables involves bouncing light off of protective cladding?",
     type: "single",
     choices: [
@@ -9369,20 +8700,20 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Multimode fiber optic cables use multiple paths of light that bounce off the cladding, which is a layer of glass or plastic that surrounds the core of the cable.",
+    explanation: "Multimode fiber optic cables use multiple paths of light that bounce off the cladding, which is a layer of glass or plastic that surrounds the core of the cable. https://www.explainthatstuff.com/fiberoptics.html",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0516",
+    id: "pdf-0479",
     question: "During an annual review of policy documents, a company decided to adjust its recovery time frames. The company agreed that critical applications can be down for no more than six hours, and the acceptable amount of data loss is no more than two hours. Which of the following should be documented as the RPO?",
     type: "single",
     choices: [
       "Two hours",
       "Four hours",
       "Six hours",
-      "Eight hours  Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions)"
+      "Eight hours"
     ],
     correctAnswers: [
       0
@@ -9393,7 +8724,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0517",
+    id: "pdf-0480",
     question: "A network administrator is in the process of installing 35 PoE security cameras. After the administrator installed and tested the new cables, the administrator installed the cameras. However, a small number of the cameras do not work. Which of the following is the most likely reason?",
     type: "single",
     choices: [
@@ -9405,14 +8736,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "The power budget is the total amount of power that a PoE switch or injector can provide to the connected PoE devices. If the power budget is exceeded, some of the PoE devices may not receive enough power to function properly. To troubleshoot this issue, the network administrator should check the power consumption of each PoE device and the power capacity of the PoE switch or injector. PoE Troubleshooting: The Common PoE Errors and Solutions1 Security Camera Won’t Work - Top 10 Solutions to Fix2 CompTIA Network+ N10-008 Exam Objectives",
+    explanation: "The power budget is the total amount of power that a PoE switch or injector can provide to the connected PoE devices. If the power budget is exceeded, some of the PoE devices may not receive enough power to function properly. To troubleshoot this issue, the network administrator should check the power consumption of each PoE device and the power capacity of the PoE switch or injector. References: ? PoE Troubleshooting: The Common PoE Errors and Solutions1 ? Security Camera Won’t Work - Top 10 Solutions to Fix2 ? CompTIA Network+ N10-008 Exam Objectives https://www.comptia.org/certifications/network#examdetails",
     topic: "5.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0518",
-    question: "A network technician is troubleshooting an issue that involves connecting to a server via SSH. The server has one network interface that does not support subinterfaces. The technician runs a command on the server and receives the following output: On the host, the technician runs another command and receives the following: Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) Which of the following best explains the issue?",
+    id: "pdf-0481",
+    question: "A network technician is troubleshooting an issue that involves connecting to a server via SSH. The server has one network interface that does not support subinterfaces. The technician runs a command on the server and receives the following output: On the host, the technician runs another command and receives the following: Which of the following best explains the issue?",
     type: "single",
     choices: [
       "A firewall is blocking access to the server.",
@@ -9429,43 +8760,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0519",
-    question: "A network engineer is installing hardware in a newly renovated data center. Major concerns that were addressed during the renovation induded air circulation, building power redundancy, and the need for continuous monitoring. The network engineer IS creating alerts based on the following operation specifications: Which of the following should the network engineer configure?",
-    type: "single",
-    choices: [
-      "Environmental monitoring alerts for humidity greater than 95%",
-      "SIEM to parse syslog events for a failed power supply",
-      "SNMP traps to report when the chassis temperature exceeds 950F (3500)",
-      "UPS monitoring to report when input voltage drops below 220VAC"
-    ],
-    correctAnswers: [
-      2
-    ],
-    explanation: "The alert that the network engineer should configure based on the operation specifications is SNMP traps to report when the chassis temperature exceeds 95°F (35°C). SNMP (Simple Network Management Protocol) is a protocol that allows network devices to communicate their status and performance information to a central management system, called an SNMP manager. SNMP traps are messages that are sent by network devices to notify the SNMP manager of an event or condition that requires attention, such as an error, a failure, or a threshold violation. In this case, the network engineer should configure SNMP traps on the network devices to send an alert when their chassis temperature exceeds 95°F (35°C), which is the maximum operating temperature specified in the table. This alert would help the network engineer monitor and troubleshoot any overheating issues that could affect the network performance or availability. CompTIA Network+ N10-008 Certification Study Guide, page 228; The Official CompTIA Network+ Student Guide (Exam N10-008), page 8-11.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0520",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) An engineer needs to verity the external record tor SMTP traffic. The engineer logged in to the server and entered the nslookup command. Which of the following commands should the engineer send before entering the DNS name?",
-    type: "single",
-    choices: [
-      "set type=A",
-      "is -d company-mail.com",
-      "set domain=company.mail.com",
-      "set querytype=Mx"
-    ],
-    correctAnswers: [
-      3
-    ],
-    explanation: "No explanation provided.",
-    topic: "1.4",
-    corrected: false,
-    correctionNote: null
-  },
-  {
-    id: "pdf-0521",
+    id: "pdf-0482",
     question: "A technician uses a badge to enter a security checkpoint on a corporate campus. An unknown individual quickly walks in behind the technician without speaking. Which of the following types of attacks did the technician experience?",
     type: "single",
     choices: [
@@ -9483,7 +8778,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0522",
+    id: "pdf-0483",
     question: "Which of the following describes when an active exploit is used to gain access to a network?",
     type: "single",
     choices: [
@@ -9496,13 +8791,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Penetration testing is a type of security testing that is used to assess the security of a system or network by actively exploiting known vulnerabilities. It is used to simulate an attack on the system and identify any weaknesses that may be exploited by malicious actors. As stated in the CompTIA Security+ Study Guide, \"penetration testing is a type of security assessment that attempts to gain unauthorized access to networks and systems by exploiting security vulnerabilities.\" Passing Certification Exams Made Easy",
+    explanation: "Penetration testing is a type of security testing that is used to assess the security of a system or network by actively exploiting known vulnerabilities. It is used to simulate an attack on the system and identify any weaknesses that may be exploited by malicious actors. As stated in the CompTIA Security+ Study Guide, \"penetration testing is a type of security assessment that attempts to gain unauthorized access to networks and systems by exploiting security vulnerabilities.\"",
     topic: "1.8",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0523",
+    id: "pdf-0484",
     question: "A coffee shop owner hired a network consultant to provide recommendations for installing a new wireless network. The coffee shop customers expect high speeds even when the network is congested. Which of the following standards should the consultant recommend?",
     type: "single",
     choices: [
@@ -9520,11 +8815,11 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0524",
+    id: "pdf-0485",
     question: "A user wants to avoid using a password to access a third-party website. Which of the following does the user need in order to allow this type of access to the thirdparty website?",
     type: "single",
     choices: [
-      "Multifactor Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions)",
+      "Multifactor",
       "RADIUS",
       "SSO",
       "Local authentication"
@@ -9533,12 +8828,12 @@ export const pdfQuestions: Question[] = [
       2
     ],
     explanation: "No explanation provided.",
-    topic: "1.4",
+    topic: "4.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0525",
+    id: "pdf-0486",
     question: "After a firewall replacement, some alarms and metrics related to network availability stopped updating on a monitoring system relying on SNMP. Which of the following should the network administrator do first?",
     type: "single",
     choices: [
@@ -9556,7 +8851,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0526",
+    id: "pdf-0487",
     question: "Clients have reported slowness between a branch and a hub location. The senior engineer suspects asymmetrical routing is causing the issue. Which of the following should the engineer run on both the source and the destination network devices to validate this theory?",
     type: "single",
     choices: [
@@ -9574,7 +8869,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0527",
+    id: "pdf-0488",
     question: "A network engineer has added a new route on a border router and is trying to determine if traffic is using the new route. Which of the following commands should the engineer use?",
     type: "single",
     choices: [
@@ -9586,13 +8881,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "The tracert command is a network diagnostic tool that traces the route of packets from the source host to the destination host. It displays the IP addresses and hostnames of the routers along the path, as well as the time taken for each hop. The tracert command can be used to determine if traffic is using the new route by comparing the output before and after adding the route. If the new route is effective, the tracert command should show a different or shorter path to the destination host. ReferencesNetworking Commands For Troubleshooting Windows - GeeksforGeeksNine Switch Commands Every Cisco Network Engineer Needs to Know Passing Certification Exams Made Easy",
+    explanation: "The tracert command is a network diagnostic tool that traces the route of packets from the source host to the destination host. It displays the IP addresses and hostnames of the routers along the path, as well as the time taken for each hop. The tracert command can be used to determine if traffic is using the new route by comparing the output before and after adding the route. If the new route is effective, the tracert command should show a different or shorter path to the destination host. ReferencesNetworking Commands For Troubleshooting Windows - GeeksforGeeksNine Switch Commands Every Cisco Network Engineer Needs to Know",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0528",
+    id: "pdf-0489",
     question: "A medical building offers patients Wi-Fi in the waiting room. Which of the following security features would be the BEST solution to provide secure connections and keep the medical data protected?",
     type: "single",
     choices: [
@@ -9610,7 +8905,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0529",
+    id: "pdf-0490",
     question: "A technician is installing the Wi-Fi infrastructure for legacy industrial machinery at a warehouse. The equipment only supports 802.11a and 802.11b standards. Speed of transmission is the top business requirement. Which of the following is the correct maximum speed for this scenario?",
     type: "single",
     choices: [
@@ -9628,7 +8923,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0530",
+    id: "pdf-0491",
     question: "A Fortune 500 firm is deciding On the kind or data center equipment to install given its five- year budget Outlook. The Chief Information comparing equipment based on the life expectancy Of different models. Which Of the following concepts BEST represents this metric?",
     type: "single",
     choices: [
@@ -9646,7 +8941,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0531",
+    id: "pdf-0492",
     question: "A network administrator needs to change where the outside DNS records are hosted. Which of the following records should the administrator change at the registrar to accomplish this task?",
     type: "single",
     choices: [
@@ -9658,13 +8953,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "NS stands for Name Server, and it is a DNS record that specifies which servers are authoritative for a domain. The registrar is the entity that manages the domain registration and delegation, and it maintains the NS records for each domain. To change where the outside DNS records are hosted, the network administrator needs to change the NS records at the registrar to point to the new DNS servers that will host the outside DNS records. DNS Record Types – N10-008 CompTIA Network+ : 1.61 CompTIA Network+ N10-008 Cert Guide, page 1472",
+    explanation: "NS stands for Name Server, and it is a DNS record that specifies which servers are authoritative for a domain. The registrar is the entity that manages the domain registration and delegation, and it maintains the NS records for each domain. To change where the outside DNS records are hosted, the network administrator needs to change the NS records at the registrar to point to the new DNS servers that will host the outside DNS records. References: ? DNS Record Types – N10-008 CompTIA Network+ : 1.61 ? CompTIA Network+ N10-008 Cert Guide, page 1472",
     topic: "3.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0532",
+    id: "pdf-0493",
     question: "A network administrator is getting reports of some internal users who cannot connect to network resources. The users slate they were able to connect last week, but not today. No changes have been configured on the network devices or server during the last few weeks. Which of the following is the MOST likely cause of the issue?",
     type: "single",
     choices: [
@@ -9683,7 +8978,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0533",
+    id: "pdf-0494",
     question: "An attacker targeting a large company was able to inject malicious A records into internal name resolution servers. Which of the following attack types was MOST likely used?",
     type: "single",
     choices: [
@@ -9701,7 +8996,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0534",
+    id: "pdf-0495",
     question: "A technician is configuring a bandwidth-monitoring tool that supports payloads of 1,600 bytes. Which of the following should the technician configure for this tool?",
     type: "single",
     choices: [
@@ -9713,13 +9008,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "Jumbo frames are Ethernet frames that can carry more than the standard 1,500 bytes of payload data. Jumbo frames can support payloads of up to 9,000 bytes, depending on the network device and configuration. Jumbo frames can improve network performance by reducing the overhead of packet headers and increasing the efficiency of data transmission. Jumbo frames can also reduce the CPU utilization of the sender and receiver devices, as they require fewer interrupts and processing cycles. However, jumbo frames also have some drawbacks, such as increased latency, fragmentation, and compatibility issues. Therefore, jumbo frames should be used with caution and only in networks that support them end-to-end. A technician who is configuring a bandwidth-monitoring tool that supports payloads of 1,600 bytes should enable jumbo frames for this tool, as this would allow the tool to capture and analyze more data per frame and provide more accurate and detailed results. However, the technician should also ensure that the network devices and interfaces that the tool is connected to also support jumbo frames, and that the MTU (maximum transmission unit) is set to the same value across the network path. ReferencesWhat are Jumbo FramesHow to Enable Jumbo FramesCompTIA Network+ Certification All-in-One Exam Guide, Eighth Edition (Exam N10-008)",
+    explanation: "Jumbo frames are Ethernet frames that can carry more than the standard 1,500 bytes of payload data. Jumbo frames can support payloads of up to 9,000 bytes, depending on the network device and configuration. Jumbo frames can improve network performance by reducing the overhead of packet headers and increasing the efficiency of data transmission. Jumbo frames can also reduce the CPU utilization of the sender and receiver devices, as they require fewer interrupts and processing cycles. However, jumbo frames also have some drawbacks, such as increased latency, fragmentation, and compatibility issues. Therefore, jumbo frames should be used with caution and only in networks that support them end-to-end. A technician who is configuring a bandwidth-monitoring tool that supports payloads of 1,600 bytes should enable jumbo frames for this tool, as this would allow the tool to capture and analyze more data per frame and provide more accurate and detailed results. However, the technician should also ensure that the network devices and interfaces that the tool is connected to also support jumbo frames, and that the MTU (maximum transmission unit) is set to the same value across the network path. ReferencesWhat are Jumbo Frames?How to Enable Jumbo FramesCompTIA Network+ Certification All-in-One Exam Guide, Eighth Edition (Exam N10-008)",
     topic: "2.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0535",
+    id: "pdf-0496",
     question: "Which of the following best describes what an organization would use port address translation for?",
     type: "single",
     choices: [
@@ -9731,13 +9026,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "The best answer is B. Public address on the perimeter router. Port address translation (PAT) is a function that allows multiple users within a private network to make use of a minimal number of IP addresses. Its basic function is to share a single IP public address between multiple clients who need to use the Internet publicly. It is an extension of network address translation (NAT)1. PAT works by creating dynamic NAT mapping, in which a global (public) IP address and a unique port number are selected. The router keeps a NAT table entry for every unique combination of the private IP address and port, with translation to the global address and a unique port number2. Therefore, an organization would use PAT for having a public address on the perimeter router, which can be shared by many hosts on the private network using different port numbers. This can reduce the bandwidth consumption and cost of the organization’s internet connection, as well as provide some security benefits by hiding the internal network structure3. The other options are not correct because: Passing Certification Exams Made Easy",
+    explanation: "The best answer is B. Public address on the perimeter router. Port address translation (PAT) is a function that allows multiple users within a private network to make use of a minimal number of IP addresses. Its basic function is to share a single IP public address between multiple clients who need to use the Internet publicly. It is an extension of network address translation (NAT)1. PAT works by creating dynamic NAT mapping, in which a global (public) IP address and a unique port number are selected. The router keeps a NAT table entry for every unique combination of the private IP address and port, with translation to the global address and a unique port number2. Therefore, an organization would use PAT for having a public address on the perimeter router, which can be shared by many hosts on the private network using different port numbers. This can reduce the bandwidth consumption and cost of the organization’s internet connection, as well as provide some security benefits by hiding the internal network structure3. The other options are not correct because: ? VLANs on the perimeter are not related to PAT, as they are used to segment the network into logical groups based on different criteria, such as function, security, or performance4. ? Non-routable address on the perimeter router would not allow the organization to access the Internet or the cloud, as non-routable addresses are not valid on the public network and cannot be translated by PAT5. ? Servers on the perimeter are not a reason to use PAT, as servers usually have static IP addresses and do not need to share a public address with other hosts. Servers on the perimeter may use NAT, but not PAT, to map their private IP addresses to a public IP address2.",
     topic: "2.1",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0536",
+    id: "pdf-0497",
     question: "A new student is given credentials to log on to the campus Wi-Fi. The student stores the password in a laptop and is able to connect; however, the student is not able to connect with a phone when only a short distance from the laptop. Given the following information: Which of the following is MOST likely causing this connection failure?",
     type: "single",
     choices: [
@@ -9755,7 +9050,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0537",
+    id: "pdf-0498",
     question: "A network administrator is preparing answers for an annual risk assessment that is required for compliance purposes. Which of the following would be an example of an internal threat?",
     type: "single",
     choices: [
@@ -9773,7 +9068,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0538",
+    id: "pdf-0499",
     question: "An application is not working. When the log files are reviewed, the application continuously tries to reach the following destination: Which of the following is most likely associated with this IP address?",
     type: "single",
     choices: [
@@ -9785,13 +9080,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "The IP address ::1/128 is the loopback address of the local host in IPv6, which is the equivalent of the 127.0.0.1 in IPv4. The loopback address is a virtual interface",
+    explanation: "The IP address ::1/128 is the loopback address of the local host in IPv6, which is the equivalent of the 127.0.0.1 in IPv4. The loopback address is a virtual interface that loops all traffic back to itself, the local host. The loopback address is used for testing and troubleshooting purposes, such as checking the connectivity and configuration of the network stack. If an application tries to reach the loopback address, it means that it is not communicating with any external network or server, but only with itself. The other options are not correct because they are not associated with the IP address ::1/128. They are: ? APIPA. APIPA stands for Automatic Private IP Addressing, which is a feature that allows a device to assign itself a private IPv4 address in the range of 169.254.0.0/16 when no DHCP server is available. APIPA does not apply to IPv6 addresses, and it is not related to the loopback address. ? Default gateway. The default gateway is the IP address of the router or device that connects a local network to other networks. The default gateway is usually the first or last usable IP address in a subnet, and it is not the same as the loopback address. ? Link local. Link local addresses are IPv6 addresses that are used for communication within a single network segment or link. Link local addresses have the prefix fe80::/10, and they are not routable or reachable from other networks. Link local addresses are not the same as the loopback address. References1: Loopback Address - ::1/128 - ipUpTime.net2: Network+ (Plus) Certification | CompTIA IT Certifications3: Reserved IP addresses - Wikipedia",
     topic: "1.7",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0539",
+    id: "pdf-0500",
     question: "A public, wireless ISP mounts its access points on top of traffic signal poles. Fiber-optic cables are installed from a fiber switch through the ground and up the pole to a fiber-copper media converter, and then connected to the AP. In one location, the switchport is showing sporadic link loss to the attached AP. A similar link loss is not seen at the AP interface. The fiber-optic cable is moved to another unused switchport with a similar result. Which of the following steps should the assigned technician complete NEXT?",
     type: "single",
     choices: [
@@ -9809,7 +9104,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0540",
+    id: "pdf-0501",
     question: "Which or the following devices and encapsulations are found at me data link layer? (Select TWO)",
     type: "multiple",
     choices: [
@@ -9830,7 +9125,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0541",
+    id: "pdf-0502",
     question: "A network administrator needs to provide remote clients with access to an internal web application. Which of the following methods provides the highest flexibility and compatibility while encrypting only the connection to the web application?",
     type: "single",
     choices: [
@@ -9848,14 +9143,14 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0542",
+    id: "pdf-0503",
     question: "A cafeteria is lacing lawsuits related to criminal internet access that was made over its guest network. The marketing team, however, insists on keeping the cafeteria phone number as the wireless passphrase. Which of the following actions would Improve wireless security while accommodating the marketing team and accepting the terms of use?",
     type: "single",
     choices: [
       "Setting WLAN security to use EAP-TLS",
       "Deploying a captive portal tor user authentication",
       "Using geofencing to limit the area covered by the WLAN",
-      "Configuring guest network isolation Passing Certification Exams Made Easy  visit - https://www.surepassexam.com  \fRecommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions)"
+      "Configuring guest network isolation"
     ],
     correctAnswers: [
       1
@@ -9866,7 +9161,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0543",
+    id: "pdf-0504",
     question: "Which of the following is an example of on-demand scalable hardware that is typically housed in the vendor's data center?",
     type: "single",
     choices: [
@@ -9878,13 +9173,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "IaaS is an example of on-demand scalable hardware that is typically housed in the vendor’s data center. IaaS stands for Infrastructure as a Service, which is a cloud computing model that provides virtualized computing resources over the internet. IaaS allows customers to rent servers, storage, network devices, and other hardware components from a cloud service provider, rather than purchasing and maintaining them on-premise. IaaS offers advantages such as scalability, flexibility, cost-effectiveness, and reliability. Customers can adjust their hardware resources according to their needs and pay only for what they use. Customers can also access their hardware resources from anywhere via a web browser or an API. References: [CompTIA Network+ Certification Exam Objectives], What Is Infrastructure as a Service (IaaS)| IBM",
+    explanation: "IaaS is an example of on-demand scalable hardware that is typically housed in the vendor’s data center. IaaS stands for Infrastructure as a Service, which is a cloud computing model that provides virtualized computing resources over the internet. IaaS allows customers to rent servers, storage, network devices, and other hardware components from a cloud service provider, rather than purchasing and maintaining them on-premise. IaaS offers advantages such as scalability, flexibility, cost-effectiveness, and reliability. Customers can adjust their hardware resources according to their needs and pay only for what they use. Customers can also access their hardware resources from anywhere via a web browser or an API. References: [CompTIA Network+ Certification Exam Objectives], What Is Infrastructure as a Service (IaaS)? | IBM",
     topic: "1.3",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0544",
+    id: "pdf-0505",
     question: "Which of the following requires network devices to be managed ustng a different set of IP addresses?",
     type: "single",
     choices: [
@@ -9902,7 +9197,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0545",
+    id: "pdf-0506",
     question: "A technician is tasked with setting up a mail server and a DNS server. The mail port should be secured and have the ability to transfer large files. Which of the following ports should be opened? (Select TWO).",
     type: "multiple",
     choices: [
@@ -9923,7 +9218,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0546",
+    id: "pdf-0507",
     question: "A technician is assisting a user who cannot connect to a website. The technician attempts to ping the default gateway and DNS server of the workstation. According to troubleshooting methodology, this is an example of:",
     type: "single",
     choices: [
@@ -9941,8 +9236,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0547",
-    question: "A company’s VolP phone connection is cutting in and out. Which of the following should be configured to resolve this issue? Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions)",
+    id: "pdf-0508",
+    question: "A company’s VolP phone connection is cutting in and out. Which of the following should be configured to resolve this issue?",
     type: "single",
     choices: [
       "802.1 Q tagging",
@@ -9959,7 +9254,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0548",
+    id: "pdf-0509",
     question: "A network manager wants to set up a remote access system for the engineering staff. Access to this system will be over a public IP and secured with an ACL. Which of the following best describes this system?",
     type: "single",
     choices: [
@@ -9971,13 +9266,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "A jump server is a system that allows remote access to internal devices through a single, secure device on the public network. A jump server can be configured with an access control list (ACL) to limit who can access the system and what devices they can connect to. A jump server can also use secure protocols such as SSH or VPN to encrypt the communication between the remote user and the internal device. A jump server is different from a VPN, which creates a virtual private network between the remote user and the internal network. A jump server is also different from a secure shell, which is a protocol that allows remote command execution and file transfer. An API is an application programming interface that allows software components to interact with each other. Other Network Appliances – SY0-601 CompTIA Security+ : 3.31",
+    explanation: "A jump server is a system that allows remote access to internal devices through a single, secure device on the public network. A jump server can be configured with an access control list (ACL) to limit who can access the system and what devices they can connect to. A jump server can also use secure protocols such as SSH or VPN to encrypt the communication between the remote user and the internal device. A jump server is different from a VPN, which creates a virtual private network between the remote user and the internal network. A jump server is also different from a secure shell, which is a protocol that allows remote command execution and file transfer. An API is an application programming interface that allows software components to interact with each other. References: ? Other Network Appliances – SY0-601 CompTIA Security+ : 3.31",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0549",
+    id: "pdf-0510",
     question: "A security engineer wants to provide a secure, dedicated, alternate access method into an IT network infrastructure to administer connected devices and IT assets. Which of the following is the engineer most likely to implement?",
     type: "single",
     choices: [
@@ -9995,7 +9290,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0550",
+    id: "pdf-0511",
     question: "A customer called the help desk to report a network issue. The customer recently added a hub between the switch and the router in order to duplicate the traffic flow to a logging device. After adding the hub, all the Other network components that were connected to the switch slowed more than expected. Which Of the following is the MOST likely cause Of the issue?",
     type: "single",
     choices: [
@@ -10007,14 +9302,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "A duplex mismatch is a situation where two devices on a network have different duplex settings, such as full-duplex or half-duplex. Full-duplex means that a device can send and receive data simultaneously, while half-duplex means that a device can only send or receive data at a time. A duplex mismatch can cause performance issues, such as collisions, errors, or slow throughput. In this scenario, the customer added a hub between the switch and the router. A hub is a device that operates at half-duplex and broadcasts all traffic to all ports. A switch and a router are devices that operate at full-duplex and forward traffic to specific ports. Therefore, adding a hub between the switch and the router can cause a duplex mismatch and slow down all the other network components that were connected to the switch.",
-    topic: "2.2",
+    explanation: "A duplex mismatch is a situation where two devices on a network have different duplex settings, such as full-duplex or half-duplex. Full-duplex means that a device can send and receive data simultaneously, while half-duplex means that a device can only send or receive data at a time. A duplex mismatch can cause performance issues, such as collisions, errors, or slow throughput. In this scenario, the customer added a hub between the switch and the router. A hub is a device that operates at half-duplex and broadcasts all traffic to all ports. A switch and a router are devices that operate at full-duplex and forward traffic to specific ports. Therefore, adding a hub between the switch and the router can cause a duplex mismatch and slow down all the other network components that were connected to the switch. References: https://www.comparitech.com/net-admin/hub-vs-switch-vs-router/ https://www.cisco.com/c/en/us/support/docs/lan-switching/ethernet/10561-3.html",
+    topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0551",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) A network engineer turned on logging to assist with troubleshooting a suspected configuration issue informative log information?",
+    id: "pdf-0512",
+    question: "A network engineer turned on logging to assist with troubleshooting a suspected configuration issue informative log information?",
     type: "single",
     choices: [
       "FATAL",
@@ -10026,12 +9321,12 @@ export const pdfQuestions: Question[] = [
       2
     ],
     explanation: "DEBUG is the log level that provides the most informative log information for troubleshooting a suspected configuration issue. Logging is a feature that allows network devices to record events and messages related to their operation and status. Logging can help network engineers to monitor, diagnose, and resolve network problems. Log levels are categories that indicate the severity or importance of a log message. Different log levels provide different amounts of detail and verbosity. DEBUG is the lowest log level, which means it provides the most detailed and verbose information about every action and event that occurs on a network device. DEBUG can help network engineers to identify configuration errors, misbehaving processes, or unexpected outcomes. However, DEBUG can also generate a lot of noise and overhead, which can affect the performance and availability of the network device. Therefore, DEBUG should be used sparingly and only when necessary. References: [CompTIA Network+ Certification Exam Objectives], Understanding Logging Levels - Cisco",
-    topic: "1.8",
+    topic: "3.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0552",
+    id: "pdf-0513",
     question: "Which of the following does OSPF use to communicate routing updates?",
     type: "single",
     choices: [
@@ -10049,7 +9344,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0553",
+    id: "pdf-0514",
     question: "Which of the following is the MOST effective security control to keep a company's physical perimeter protected against intrusions leveraged by social-engineering techniques?",
     type: "single",
     choices: [
@@ -10061,13 +9356,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "The most effective security control to keep a company’s physical perimeter protected against intrusions leveraged by social-engineering techniques is employee training. Employee training is a process of educating and raising awareness among staff members about security policies, procedures, and best practices. Employee training can help prevent social-engineering attacks, which are attempts to manipulate or deceive people into revealing sensitive information or granting unauthorized access to resources. Social-engineering techniques can include phishing, impersonation, tailgating, dumpster diving, or baiting. CompTIA Network+ N10-008 Certification Study Guide, page 343; The Official CompTIA Network+ Student Guide (Exam N10-008), page 13-8.",
+    explanation: "The most effective security control to keep a company’s physical perimeter protected against intrusions leveraged by social-engineering techniques is employee training. Employee training is a process of educating and raising awareness among staff members about security policies, procedures, and best practices. Employee training can help prevent social-engineering attacks, which are attempts to manipulate or deceive people into revealing sensitive information or granting unauthorized access to resources. Social-engineering techniques can include phishing, impersonation, tailgating, dumpster diving, or baiting. References: CompTIA Network+ N10-008 Certification Study Guide, page 343; The Official CompTIA Network+ Student Guide (Exam N10-008), page 13-8.",
     topic: "4.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0554",
+    id: "pdf-0515",
     question: "Which of the following needs to be tested to achieve a Cat 6a certification for a company's data cawing?",
     type: "single",
     choices: [
@@ -10085,8 +9380,8 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0555",
-    question: "Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) A network engineer receives the following when connecting to a switch to configure a port: Which of the following is the MOST likely cause for the failure?",
+    id: "pdf-0516",
+    question: "A network engineer receives the following when connecting to a switch to configure a port: Which of the following is the MOST likely cause for the failure?",
     type: "single",
     choices: [
       "The network engineer is using the wrong protocol",
@@ -10103,7 +9398,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0556",
+    id: "pdf-0517",
     question: "A technician is troubleshooting intermittent connectivity between devices and viewing the following syslog entries from a switch: Which of the following are these entries indicative of?",
     type: "single",
     choices: [
@@ -10115,14 +9410,14 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       3
     ],
-    explanation: "The syslog entries are indicative of link flapping, which is when a switch port rapidly transitions between the up and down states. This can cause intermittent connectivity issues, network instability, and increased CPU utilization on the switch. Link flapping can be caused by various factors, such as faulty cables, misconfigured interfaces, duplex mismatches, or network attacks. To troubleshoot link flapping, the technician should check the physical layer, verify the interface settings, and monitor the network traffic for anomalies. What is Link Flapping- CompTIA1 Troubleshooting Switch Port and Interface Problems - Cisco2 Network Troubleshooting - N10-008 CompTIA Network+ : 4.1 - YouTube3",
+    explanation: "The syslog entries are indicative of link flapping, which is when a switch port rapidly transitions between the up and down states. This can cause intermittent connectivity issues, network instability, and increased CPU utilization on the switch. Link flapping can be caused by various factors, such as faulty cables, misconfigured interfaces, duplex mismatches, or network attacks. To troubleshoot link flapping, the technician should check the physical layer, verify the interface settings, and monitor the network traffic for anomalies. References: ? What is Link Flapping? - CompTIA1 ? Troubleshooting Switch Port and Interface Problems - Cisco2 ? Network Troubleshooting - N10-008 CompTIA Network+ : 4.1 - YouTube3",
     topic: "5.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0557",
-    question: "To find the best subnet mask that meets the requirement of six usable IP addresses, we need to calculate the number of host bits and the number of host addresses for each option. The number of host bits is the number of 0s in the binary representation of the subnet mask, and the number of host addresses is Passing Certification Exams Made Easy visit - https://www.surepassexam.com Recommend!! Get the Full N10-009 dumps in VCE and PDF From SurePassExam https://www.surepassexam.com/N10-009-exam-dumps.html (272 New Questions) 2^host bits - 2 (the -2 is to exclude the network address and the broadcast address). The option that has the smallest number of host addresses that is greater than or equal to six is the best choice. Here are the calculations for each option:",
+    id: "pdf-0518",
+    question: "To find the best subnet mask that meets the requirement of six usable IP addresses, we need to calculate the number of host bits and the number of host addresses for each option. The number of host bits is the number of 0s in the binary representation of the subnet mask, and the number of host addresses is 2^host bits - 2 (the -2 is to exclude the network address and the broadcast address). The option that has the smallest number of host addresses that is greater than or equal to six is the best choice. Here are the calculations for each option:",
     type: "single",
     choices: [
       "255.255.255.128Binary: 11111111.11111111.11111111.10000000Host bits: 7Host addresses: 2^7 - 2 = 126 - 2 = 124This option has too many host addresses for the requirement.",
@@ -10133,13 +9428,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "This subnet mask will allow you to have six usable IP addresses in each subnet, with a minimum of wasted addresses. You can use the following formula to calculate the number of subnets and the subnet ID for each subnet: Number of subnets = 2^network bits Subnet ID = (subnet number - 1) x number of host addresses + network address The network bits are the number of 1s in the binary representation of the subnet mask, and the network address is the first address in the range. For example, if your range is 192.168.1.0/27, then the network bits are 27, the network address is 192.168.1.0, and the number of host addresses is 30. Therefore, the number of subnets is 2^27, and the subnet ID for the first subnet is (1 - 1) x 30 + 192.168.1.0 = 192.168.1.0. The subnet ID for the second subnet is (2 - 1) x 30 + 192.168.1.0 = 192.168.1.32, and so on. Subnet masks are covered in Objective 1.4 of the CompTIA Network+ N10-008 certification exam1. Subnet masks can be calculated based on binary and CIDR-block notations2. Subnet masks can be used to determine the number of host bits and host addresses3. 1: CompTIA Network+ Certification Exam Objectives, page 4 2: IPv4 Subnet Masks – N10- 008 CompTIA Network+ : 1.41 3: Calculating IPv4 Subnets and Hosts – N10-008 CompTIA Network+ : 1.44",
+    explanation: "This subnet mask will allow you to have six usable IP addresses in each subnet, with a minimum of wasted addresses. You can use the following formula to calculate the number of subnets and the subnet ID for each subnet: Number of subnets = 2^network bits Subnet ID = (subnet number - 1) x number of host addresses + network address The network bits are the number of 1s in the binary representation of the subnet mask, and the network address is the first address in the range. For example, if your range is 192.168.1.0/27, then the network bits are 27, the network address is 192.168.1.0, and the number of host addresses is 30. Therefore, the number of subnets is 2^27, and the subnet ID for the first subnet is (1 - 1) x 30 + 192.168.1.0 = 192.168.1.0. The subnet ID for the second subnet is (2 - 1) x 30 + 192.168.1.0 = 192.168.1.32, and so on. References ? Subnet masks are covered in Objective 1.4 of the CompTIA Network+ N10-008 certification exam1. ? Subnet masks can be calculated based on binary and CIDR-block notations2. ? Subnet masks can be used to determine the number of host bits and host addresses3. 1: CompTIA Network+ Certification Exam Objectives, page 4 2: IPv4 Subnet Masks – N10- 008 CompTIA Network+ : 1.41 3: Calculating IPv4 Subnets and Hosts – N10-008 CompTIA Network+ : 1.44",
     topic: "1.7",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0558",
+    id: "pdf-0519",
     question: "A company ranis out a largo event space and includes wireless internet access for each tenant. Tenants reserve a two-hour window from the company each week, which includes a tenant-specific SSID However, all users share the company's network hardware. The network support team is receiving complaints from tenants that some users are unable to connect to the wireless network Upon investigation, the support teams discovers a pattern indicating that after a tenant with a particularly large attendance ends its sessions, tenants throughout the day are unable to connect. The following settings are common lo all network configurations: Which of the following actions would MOST likely reduce this Issue? (Select TWO).",
     type: "single",
     choices: [
@@ -10159,7 +9454,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0559",
+    id: "pdf-0520",
     question: "Which of the following BEST describes a spirt-tunnel client-to-server VPN connection?",
     type: "single",
     choices: [
@@ -10171,13 +9466,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       2
     ],
-    explanation: "Passing Certification Exams Made Easy",
+    explanation: "In a split-tunnel VPN, the client can access both the local network and the remote network simultaneously, with some network traffic sent through the VPN tunnel and other traffic sent to the local gateway. This approach allows for more efficient use of bandwidth and reduces the load on the VPN server. It also allows the client to continue accessing local resources while connected to the remote network.",
     topic: "1.2",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0560",
+    id: "pdf-0521",
     question: "A network technician is installing a wireless network in an office building. After performing a site survey, the technician determines the area is very saturated on the 2.4GHz and the 5GHz bands. Which of the following wireless standards should the network technician implement?",
     type: "single",
     choices: [
@@ -10189,13 +9484,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       1
     ],
-    explanation: "* 802.11 ax is the latest wireless standard that operates in both the 2.4GHz and the 5GHz bands. It offers higher throughput, lower latency, and improved efficiency compared to previous standards. It also uses technologies such as OFDMA and MU-MIMO to reduce interference and increase capacity in dense environments. Therefore, 802.11 ax is the best choice for a wireless network in an office building with high saturation on both bands. Part 3 of current page talks about the benefits of 802.11 ax and how it improves network performance in congested areas1. CompTIA Network+ N10-008 Exam Cram covers the wireless standards and their characteristics in Chapter 5. It also provides practice questions and explanations for the exam.",
+    explanation: "* 802.11 ax is the latest wireless standard that operates in both the 2.4GHz and the 5GHz bands. It offers higher throughput, lower latency, and improved efficiency compared to previous standards. It also uses technologies such as OFDMA and MU-MIMO to reduce interference and increase capacity in dense environments. Therefore, 802.11 ax is the best choice for a wireless network in an office building with high saturation on both bands. References ? Part 3 of current page talks about the benefits of 802.11 ax and how it improves network performance in congested areas1. ? CompTIA Network+ N10-008 Exam Cram covers the wireless standards and their characteristics in Chapter 5. It also provides practice questions and explanations for the exam.",
     topic: "1.5",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0561",
+    id: "pdf-0522",
     question: "A network administrator needs to configure a server to use the most accurate NTP reference available. Which of the following NTP devices should the administrator select?",
     type: "single",
     choices: [
@@ -10207,13 +9502,13 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "Stratum 1 devices are the most accurate ntp time sources accessible via a network connection. A Stratum 1 device would normally be synchronised via a Stratum 0 reference clock.",
+    explanation: "Stratum 1 devices are the most accurate ntp time sources accessible via a network connection. A Stratum 1 device would normally be synchronised via a Stratum 0 reference clock. Reference: https://endruntechnologies.com/products/ntp-time-servers/stratum1",
     topic: "1.4",
     corrected: false,
     correctionNote: null
   },
   {
-    id: "pdf-0562",
+    id: "pdf-0523",
     question: "A user is tricked into providing log-in credentials to an attacker over the telephone. Which of the following attacks is this an example of?",
     type: "single",
     choices: [
@@ -10231,7 +9526,7 @@ export const pdfQuestions: Question[] = [
     correctionNote: null
   },
   {
-    id: "pdf-0563",
+    id: "pdf-0524",
     question: "Which of the following demarcation connections would be MOST appropriate to use with a cable modem being installed in a SOHO situation?",
     type: "single",
     choices: [
@@ -10243,7 +9538,7 @@ export const pdfQuestions: Question[] = [
     correctAnswers: [
       0
     ],
-    explanation: "RG6 is a type of coaxial cable that is commonly used for cable TV and internet services. A cable modem is a device that modulates and demodulates signals over a coaxial cable network to provide broadband internet access. A SOHO situation refers to a small office/home office environment that typically has a single cable modem connected to a single coaxial cable outlet. Therefore, RG6 is the most appropriate demarcation connection for a cable modem in a SOHO situation. References: [CompTIA Network+ Certification Exam Objectives], What Is RG6 Cable| Techwalla",
+    explanation: "RG6 is a type of coaxial cable that is commonly used for cable TV and internet services. A cable modem is a device that modulates and demodulates signals over a coaxial cable network to provide broadband internet access. A SOHO situation refers to a small office/home office environment that typically has a single cable modem connected to a single coaxial cable outlet. Therefore, RG6 is the most appropriate demarcation connection for a cable modem in a SOHO situation. References: [CompTIA Network+ Certification Exam Objectives], What Is RG6 Cable? | Techwalla",
     topic: "1.5",
     corrected: false,
     correctionNote: null

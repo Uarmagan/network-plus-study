@@ -40,9 +40,49 @@ interface ParsedQuestion {
 }
 
 // ── PDF Text Extraction ─────────────────────────────────────────────
+const AD_LINE_PATTERNS: RegExp[] = [
+  /Passing Certification Exams Made Easy/i,
+  /Your Partner of IT Exam/i,
+  /Guaranteed success with Our exam guides/i,
+  /The Leader of IT Certification/i,
+  /visit\s*-\s*https?:\/\/\S+/i,
+  /Welcome to download the Newest .*? dumps/i,
+  /Recommend!!\s*Get the Full .*? dumps/i,
+  /We recommend you to try the PREMIUM .*? dumps/i,
+  /100%\s*Valid and Newest Version .*? Questions?\s*&\s*Answers/i,
+  /offering 100%\s*pass ensure .*? dumps/i,
+  /\bN10-009\b.*\bdumps?\b/i,
+  /\bN10-009\b.*\bQ&As?\b/i,
+  /\bN10-009\b.*\bQuestions?\s*&\s*Answers\b/i,
+  /https?:\/\/\S+\s*\(\d+\s+(?:New Questions|Q&As?)\)/i,
+  /https?:\/\/\S*(?:n10-009|dumps?)[^\s]*/i,
+  /THANKS FOR TRYING THE DEMO OF OUR PRODUCT/i,
+  /N10-009 Product From:/i,
+  /\bN10-009 Practice Test Questions\b/i,
+  /Powered by TCPDF/i,
+]
+
+function stripPromotionalText(text: string): string {
+  const normalized = text
+    .replace(/\r\n/g, '\n')
+    .replace(/\f/g, '\n')
+
+  const cleanedLines = normalized.split('\n').filter(line => {
+    const candidate = line.trim()
+    if (!candidate) return true
+    return !AD_LINE_PATTERNS.some(pattern => pattern.test(candidate))
+  })
+
+  return cleanedLines
+    .join('\n')
+    .replace(/\n{4,}/g, '\n\n\n')
+    .trim()
+}
+
 function extractText(pdfPath: string): string {
   try {
-    return execSync(`pdftotext "${pdfPath}" -`, { maxBuffer: 10 * 1024 * 1024 }).toString()
+    const rawText = execSync(`pdftotext "${pdfPath}" -`, { maxBuffer: 10 * 1024 * 1024 }).toString()
+    return stripPromotionalText(rawText)
   } catch {
     console.error(`Failed to extract text from ${pdfPath}`)
     return ''
@@ -86,15 +126,10 @@ function parseQuestions(text: string, source: string): RawQuestion[] {
     if (!answerLetters) continue
 
     // Extract explanation
-    const explanationMatch = answerAndExplanation.match(/\nExplanation[:\s]*([\s\S]*?)(?=\n\n|$)/i)
+    const explanationMatch = answerAndExplanation.match(/(?:^|\n)Explanation[:\s]*([\s\S]*)$/i)
     let explanation = ''
     if (explanationMatch) {
-      explanation = explanationMatch[1]
-        .replace(/https?:\/\/\S+/g, '') // Remove URLs
-        .replace(/\?\s*/g, '')           // Remove stray question marks from formatting
-        .replace(/References?:?\s*$/gm, '')
-        .replace(/\n{3,}/g, '\n\n')
-        .trim()
+      explanation = explanationMatch[1].trim()
     }
 
     // Parse question text and choices
